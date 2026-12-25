@@ -33,3 +33,6 @@ for event in ET.fromstring(sys.stdin.buffer.read()).iter("event"):
  if event.get("package")=="com.xiaomi.mico.romupdate":
   print("Usage event",event.get("class"),event.get("type"))'
 done
+# Read exclusively fixed lifecycle/status tokens. Never export raw app logs.
+readfs 'cat /media/0/Android/data/com.xiaomi.mico.romupdate/files/log/MicoRomUpdate.log' |
+ strings |grep -oE 'CheckUpdateActivity on(Create|Resume|Pause|Destroy|Stop|Start)|romUpdateServiceConnection.onServiceConnected|RomUpdateEngineCallback.onStatusUpdate, status = [0-9-]+|Network is not available|handleCheckUpdate|onProcessStartup|MSG_CHECK_UPDATE will be sent after [0-9]+ ms|MSG_[A-Z_]+|RomUpdateService: process startup|RemoteException|Network becomes available' || true

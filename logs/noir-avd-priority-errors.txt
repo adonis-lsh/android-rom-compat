@@ -1,0 +1,186 @@
+/dev/shm/x10-inspect-FS04Wc: recovering journal
+/dev/shm/x10-inspect-FS04Wc: Clearing orphaned inode 1201 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/x10-inspect-FS04Wc: clean, 1444/96000 files, 34383/384000 blocks
+appops.xml battery-saver batterystats.bin cachequota.xml device_policies.xml display-manager-state.xml dropbox entropy.dat graphicsstats heapdump ifw inputmethod install_sessions job last-fstrim last-header.txt locksettings.db log-files.xml ndebugsocket netpolicy.xml netstats notification_log.db notification_log.db-shm notification_log.db-wal notification_policy.xml overlays.xml package_cache packages.list packages.xml procstats screen_on_time sensor_service shortcut_service.xml slice sync uiderrors.txt usagestats users watchlist_report.db watchlist_report.db-shm watchlist_report.db-wal watchlist_settings.xml
+system_server_wtf@1798225597322.txt
+Process: system_server
+Subject: SystemServerTiming
+android.util.Log$TerribleFailure: SystemServer init took too long. uptimeMillis=166895
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.SystemServer.run(SystemServer.java:468)
+	at com.android.server.SystemServer.main(SystemServer.java:305)
+system_app_anr@1798225720464.txt
+Process: com.android.systemui
+Subject: executing service com.android.systemui/.SystemUIService
+system_app_anr@1798225809959.txt
+Process: com.android.systemui
+Subject: executing service com.android.systemui/.SystemUIService
+system_server_wtf@1798225812396.txt
+Process: system_server
+Subject: ActivityManager
+android.util.Log$TerribleFailure: Timeout waiting for provider com.xiaomi.micovoip/10048 for provider com.xiaomi.micovoip.provider providerRunning=false
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.am.ActivityManagerService.getContentProviderImpl(ActivityManagerService.java:12700)
+	at com.android.server.am.ActivityManagerService.getContentProvider(ActivityManagerService.java:12797)
+system_app_native_crash@1798225812751.txt
+Process: com.xiaomi.mico.provision
+system_app_crash@1798225813998.txt
+Process: com.xiaomi.mico.romupdate
+java.lang.RuntimeException: Unable to create service com.xiaomi.mico.romupdate.RomUpdateService: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android.os.IUpdateEngine.bind(android.os.IUpdateEngineCallback)' on a null object reference
+system_app_crash@1798225827078.txt
+Process: android.process.media
+android.database.sqlite.SQLiteException: no such column: drm_right_valid (code 1 SQLITE_ERROR): , while compiling: SELECT lastmod AS last_modified_timestamp, OMA_Download, is_visib
+	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:903)
+	at android.database.sqlite.SQLiteConnection.prepare(SQLiteConnection.java:514)
+	at android.database.sqlite.SQLiteSession.prepare(SQLiteSession.java:588)
+	at android.database.sqlite.SQLiteDatabase.validateSql(SQLiteDatabase.java:1795)
+system_app_native_crash@1798225869550.txt
+Process: com.xiaomi.mico.provision
+system_app_anr@1798225910434.txt
+Process: com.android.systemui
+Subject: executing service com.android.systemui/.SystemUIService
+system_app_crash@1798225932844.txt
+Process: com.xiaomi.mico.romupdate
+java.lang.RuntimeException: Unable to create service com.xiaomi.mico.romupdate.RomUpdateService: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android.os.IUpdateEngine.bind(android.os.IUpdateEngineCallback)' on a null object reference
+system_app_crash@1798225961304.txt
+Process: com.xiaomi.mico.romupdate
+java.lang.RuntimeException: Unable to create service com.xiaomi.mico.romupdate.RomUpdateService: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android.os.IUpdateEngine.bind(android.os.IUpdateEngineCallback)' on a null object reference
+system_app_crash@1798225794222.txt
+Process: com.xiaomi.mico.romupdate
+java.lang.RuntimeException: Unable to create service com.xiaomi.mico.romupdate.RomUpdateService: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android.os.IUpdateEngine.bind(android.os.IUpdateEngineCallback)' on a null object reference
+system_server_wtf@1798225608294.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_crash@1798225854403.txt
+Process: com.xiaomi.mico.romupdate
+java.lang.RuntimeException: Unable to create service com.xiaomi.mico.romupdate.RomUpdateService: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android.os.IUpdateEngine.bind(android.os.IUpdateEngineCallback)' on a null object reference
+system_app_anr@1798225852466.txt.gz
+Process: android.process.media
+Subject: Broadcast of Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///storage/emulated/0 flg=0x5000010 cmp=com.android.providers.downloads/.DownloadReceiver (has extra
+  at android.os.MessageQueue.nativePollOnce(Native method)
+  at android.os.MessageQueue.next(MessageQueue.java:326)
+  at android.os.Looper.loop(Looper.java:160)
+  at com.android.server.SystemServer.run(SystemServer.java:475)
+  at com.android.server.SystemServer.main(SystemServer.java:305)
+system_app_native_crash@1798225836710.txt
+Process: com.xiaomi.mico.provision
+system_app_anr@1798225643775.txt
+Process: com.android.systemui
+Subject: executing service com.android.systemui/.SystemUIService
+system_app_crash@1798225923806.txt
+Process: com.xiaomi.mico.romupdate
+java.lang.RuntimeException: Unable to create service com.xiaomi.mico.romupdate.RomUpdateService: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'boolean android.os.IUpdateEngine.bind(android.os.IUpdateEngineCallback)' on a null object reference
+system_app_native_crash@1798225964531.txt
+Process: com.xiaomi.mico.provision
+system_server_wtf@1798225585323.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798225607994.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798225661279.txt
+Process: system_server
+Subject: SystemServerTiming
+android.util.Log$TerribleFailure: finishUserBoot took too long. uptimeSeconds=231
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.am.UserController.finishUserBoot(UserController.java:349)
+	at com.android.server.am.UserController.sendBootCompleted(UserController.java:1615)
+/dev/shm/x10-stacks-1JPgGf: recovering journal
+/dev/shm/x10-stacks-1JPgGf: Clearing orphaned inode 1201 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/x10-stacks-1JPgGf: clean, 1444/96000 files, 34383/384000 blocks
+pid: 1591, tid: 1657, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to choose config, error = EGL_NOT_INITIALIZED'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 00152ae5  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::loadConfigs()+436)
+    #03 pc 00152a87  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::loadConfigs()+342)
+    #04 pc 00152329  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+316)
+    #05 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #06 pc 0046648f  /system/lib/libhwui.so (android::uirenderer::skiapipeline::SkiaOpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, a
+pid: 1753, tid: 1812, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to choose config, error = EGL_NOT_INITIALIZED'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 00152ae5  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::loadConfigs()+436)
+    #03 pc 00152a87  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::loadConfigs()+342)
+    #04 pc 00152329  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+316)
+    #05 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #06 pc 0046648f  /system/lib/libhwui.so (android::uirenderer::skiapipeline::SkiaOpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, a
+pid: 1853, tid: 1875, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to choose config, error = EGL_NOT_INITIALIZED'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 00152ae5  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::loadConfigs()+436)
+    #03 pc 00152a87  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::loadConfigs()+342)
+    #04 pc 00152329  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+316)
+    #05 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #06 pc 0046648f  /system/lib/libhwui.so (android::uirenderer::skiapipeline::SkiaOpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, a
+pid: 1941, tid: 2086, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to choose config, error = EGL_NOT_INITIALIZED'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 00152ae5  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::loadConfigs()+436)
+    #03 pc 00152a87  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::loadConfigs()+342)
+    #04 pc 00152329  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+316)
+    #05 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #06 pc 0046648f  /system/lib/libhwui.so (android::uirenderer::skiapipeline::SkiaOpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, a
+Registered updater count 1

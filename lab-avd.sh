@@ -4,7 +4,7 @@ set -euo pipefail
 source ./env
 d=$(mktemp -d /dev/shm/x10-avd.XXXXXX)
 cleanup() {
- for f in "$d"/audio_param/*.xml "$d"/egl32-*.so "$d"/{vendor.img,battery.cil,vendor_app_file,dirlabel,dirlabel-lib,dirlabel-egl,features.xml,mtk-impl,mtk-intf,manifest.xml,prop,commands,config,rc,fstab,vendor_file,vendor_configs_file,same_process_hal_file,egl-list};do
+ for f in "$d"/audio_param/*.xml "$d"/egl32-*.so "$d"/{vendor.img,battery.cil,ota.cil,eth.xml,vendor_app_file,dirlabel,dirlabel-lib,dirlabel-egl,features.xml,mtk-impl,mtk-intf,manifest.xml,prop,commands,config,rc,fstab,vendor_file,vendor_configs_file,same_process_hal_file,egl-list};do
   if [[ -f $f ]];then unlink "$f";fi
  done
  if [[ -d $d/audio_param ]];then rmdir "$d/audio_param";fi
@@ -109,6 +109,15 @@ PYTHON
   cil=/etc/selinux/vendor_sepolicy.cil
   cp "cache/sf/extract$cil" "$d/battery.cil"
   grep '^[(]genfscon sysfs /devices/platform/a040000.goldfish_battery/power_supply ' "cache/sf/extract$cil" |sed 's@/a040000.goldfish_battery/@/bf100000.battery/@' >>"$d/battery.cil"
+  if [[ ${X10_OTA_POLICY:-0} = 1 ]];then
+   # Retain only the exact OEM update-engine IPC entries for the original platform.
+   [[ ${AVD_ENGINE:-0} = 1 && ${CHECK_PROBE:-0} = 1 ]]
+   debugfs -R "cat $cil" cache/x10a/vendor.img |
+    grep -Ex '\(allow (platform_app_28_0 update_engine_service_28_0 \(service_manager \(find\)\)|platform_app_28_0 update_engine_28_0 \(binder \((call|transfer)\)\)|update_engine_28_0 platform_app_28_0 \(binder \(call\)\))\)' > "$d/ota.cil"
+   [[ $(sort -u "$d/ota.cil" |wc -l) = 4 ]]
+   cat "$d/ota.cil" >&2
+   cat "$d/ota.cil" >>"$d/battery.cil"
+  fi
   echo "rm $cil"
   add "$d/battery.cil" "$cil" vendor_configs_file
  fi
@@ -118,6 +127,10 @@ PYTHON
   echo 'set_inode_field /app mode 040755'
   add cache/check-probe.apk /app/CheckProbe.apk vendor_app_file
   echo "ea_set -f $d/vendor_app_file /app security.selinux"
+ fi
+ if [[ ${AVD_ETHERNET:-0} = 1 ]];then
+  printf '%s\n' '<permissions><feature name="android.hardware.ethernet"/></permissions>' >"$d/eth.xml"
+  add "$d/eth.xml" /etc/permissions/android.hardware.ethernet.xml vendor_configs_file
  fi
  echo 'rm /build.prop'
  add "$d/prop" /build.prop vendor_file
