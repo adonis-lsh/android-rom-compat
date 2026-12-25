@@ -1,0 +1,14 @@
+https://cdn.cnbj1.fds.api.mi-img.com/xiaoqiang/rom/x10a/payload_2.11.3_0a62c.bin
+range 0 24 fdcc123c0741bd41c4707c35c9c7ff84ff1810db33d3d6516fe7456bf3bce698
+range 24 101451 f893c18dcf9741526f951ce7faec78f881d867c6bf3d671767e17c9e980852ad
+partitions ['boot', 'dtbo', 'system', 'vendor', 'vbmeta', 'logo', 'lk', 'tee', 'preloader']
+range 14020293 26804 a5ad80fad690f3221f0e040313a1d12ef2ecb907271559f364017f35dfe4d48a
+range 14047097 390296 566537844a7f0ecce53acf6446d6558e3060608a5144eeeaf578249634fd1f92
+range 337953737 784284 3d1f94860d991a79f8b3eb275be32bfe839cfc817bc6bcaa05dc8397ede31dbf
+build.prop sha256 57df660a2f90c4e4b3a4d9148fb973e114e27a675b6fc64d7ebc6fffa1975c14
+ro.build.version.sdk=28
+ro.build.version.release=9
+ro.build.date.utc=1673276320
+ro.product.model=X10A
+ro.build.fingerprint=XiaoAiTongXue/mico_x10a/mico_x10a:9/PPR1.180610.011/114:user/release-keys
+received 1302859

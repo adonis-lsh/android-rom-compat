@@ -1,0 +1,845 @@
+12122 blocks
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x414fd0b1]
+[    0.000000] Linux version 6.1.0-50-arm64 (debian-kernel@lists.debian.org) (gcc-12 (Debian 12.2.0-14+deb12u1) 12.2.0, GNU ld (GNU Binutils for Debian) 2.40) #1 SMP Debian 6.1.176-1 (2026-07-02)
+[    0.000000] random: crng init done
+[    0.000000] Machine model: linux,dummy-virt
+[    0.000000] efi: UEFI not found.
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0xbfbee380-0xbfbf0fff]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] cma: Reserved 64 MiB at 0x00000000b9a00000
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 31 pages/cpu s87208 r8192 d31576 u126976
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: Hardware dirty bit management
+[    0.000000] CPU features: detected: Spectre-v4
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000] CPU features: detected: Broken broadcast TLBI completion
+[    0.000000] CPU features: detected: SSBS not fully self-synchronizing
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Fallback order for Node 0: 0
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 516096
+[    0.000000] Policy zone: DMA
+[    0.000000] Kernel command line: console=ttyAMA0 loglevel=7 panic=1 security=selinux lsm=capability,selinux
+[    0.000000] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000] Memory: 98324K/2097152K available (13248K kernel code, 2806K rwdata, 9504K rodata, 6464K init, 627K bss, 80236K reserved, 65536K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000] ftrace: allocating 44174 entries in 173 pages
+[    0.000000] ftrace: allocated 173 pages with 5 groups
+[    0.000000] trace event string verifier disabled
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=256 to nr_cpu_ids=2.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000074] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.013130] Console: colour dummy device 80x25
+[    0.017816] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.018193] pid_max: default: 32768 minimum: 301
+[    0.019889] LSM: Security Framework initializing
+[    0.019995] LSM: security= is ignored because it is superseded by lsm=
+[    0.020690] SELinux:  Initializing.
+[    0.023625] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.023695] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.082294] cblist_init_generic: Setting adjustable number of callback queues.
+[    0.082352] cblist_init_generic: Setting shift to 1 and lim to 1.
+[    0.082971] cblist_init_generic: Setting adjustable number of callback queues.
+[    0.082987] cblist_init_generic: Setting shift to 1 and lim to 1.
+[    0.085821] rcu: Hierarchical SRCU implementation.
+[    0.085915] rcu: 	Max phase no-delay instances is 1000.
+[    0.103244] EFI services will not be available.
+[    0.115610] smp: Bringing up secondary CPUs ...
+[    0.132094] Detected PIPT I-cache on CPU1
+[    0.134223] CPU1: Booted secondary processor 0x0000000001 [0x414fd0b1]
+[    0.138521] smp: Brought up 1 node, 2 CPUs
+[    0.138607] SMP: Total of 2 processors activated.
+[    0.138708] CPU features: detected: 32-bit EL0 Support
+[    0.138761] CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+[    0.138812] CPU features: detected: Common not Private translations
+[    0.138821] CPU features: detected: CRC32 instructions
+[    0.138829] CPU features: detected: Data cache clean to Point of Persistence
+[    0.138935] CPU features: detected: RCpc load-acquire (LDAPR)
+[    0.138943] CPU features: detected: LSE atomic instructions
+[    0.138951] CPU features: detected: Privileged Access Never
+[    0.138958] CPU features: detected: RAS Extension Support
+[    0.139037] CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+[    0.159550] CPU: All CPU(s) started at EL1
+[    0.162640] alternatives: applying system-wide alternatives
+[    0.306598] node 0 deferred pages initialised in 48ms
+[    0.335482] devtmpfs: initialized
+[    0.361973] Registered cp15_barrier emulation handler
+[    0.362114] Registered setend emulation handler
+[    0.363980] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.364570] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.372176] pinctrl core: initialized pinctrl subsystem
+[    0.387275] DMI not present or invalid.
+[    0.400796] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.420394] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[    0.422191] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.423168] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.423677] audit: initializing netlink subsys (disabled)
+[    0.428969] audit: type=2000 audit(0.332:1): state=initialized audit_enabled=0 res=1
+[    0.437553] thermal_sys: Registered thermal governor 'fair_share'
+[    0.437659] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.437674] thermal_sys: Registered thermal governor 'step_wise'
+[    0.437682] thermal_sys: Registered thermal governor 'user_space'
+[    0.437690] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.438389] cpuidle: using governor ladder
+[    0.438792] cpuidle: using governor menu
+[    0.440490] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.441688] ASID allocator initialised with 32768 entries
+[    0.445563] Serial: AMBA PL011 UART driver
+[    0.496425] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 13, base_baud = 0) is a PL011 rev1
+[    0.517625] printk: console [ttyAMA0] enabled
+[    0.534149] KASLR enabled
+[    0.566183] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.566547] HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.566655] HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.566745] HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[    0.566829] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.566948] HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.567172] HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[    0.567263] HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[    0.591238] ACPI: Interpreter disabled.
+[    0.596268] iommu: Default domain type: Translated
+[    0.596551] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.598723] pps_core: LinuxPPS API ver. 1 registered
+[    0.598970] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.599313] PTP clock support registered
+[    0.599695] EDAC MC: Ver: 3.0.0
+[    0.621647] NetLabel: Initializing
+[    0.621925] NetLabel:  domain hash size = 128
+[    0.622054] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.623604] NetLabel:  unlabeled traffic allowed by default
+[    0.625694] vgaarb: loaded
+[    0.633759] clocksource: Switched to clocksource arch_sys_counter
+[    0.757714] VFS: Disk quotas dquot_6.6.0
+[    0.758096] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.762015] pnp: PnP ACPI: disabled
+[    0.804800] NET: Registered PF_INET protocol family
+[    0.807610] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.819879] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    0.820880] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.821551] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.822554] TCP bind hash table entries: 16384 (order: 7, 524288 bytes, linear)
+[    0.823186] TCP: Hash tables configured (established 16384 bind 16384)
+[    0.826332] MPTCP token hash table entries: 2048 (order: 4, 49152 bytes, linear)
+[    0.827109] UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    0.827626] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    0.830439] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.831256] NET: Registered PF_XDP protocol family
+[    0.831654] PCI: CLS 0 bytes, default 64
+[    0.838213] Trying to unpack rootfs image as initramfs...
+[    0.849441] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.852021] kvm [1]: HYP mode not available
+[    0.858487] Initialise system trusted keyrings
+[    0.861153] Key type blacklist registered
+[    0.866475] workingset: timestamp_bits=42 max_order=19 bucket_order=0
+[    0.884789] zbud: loaded
+[    0.890935] Freeing initrd memory: 6060K
+[    0.895426] integrity: Platform Keyring initialized
+[    0.895890] integrity: Machine keyring initialized
+[    0.895997] Key type asymmetric registered
+[    0.896236] Asymmetric key parser 'x509' registered
+[    0.932293] alg: self-tests for CTR-KDF (hmac(sha256)) passed
+[    0.933088] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 247)
+[    0.936276] io scheduler mq-deadline registered
+[    0.958536] pl061_gpio 9030000.pl061: PL061 GPIO chip registered
+[    0.960931] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[    0.962296] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[    0.963293] pci-host-generic 4010000000.pcie:       IO 0x003eff0000..0x003effffff -> 0x0000000000
+[    0.964184] pci-host-generic 4010000000.pcie:      MEM 0x0010000000..0x003efeffff -> 0x0010000000
+[    0.964376] pci-host-generic 4010000000.pcie:      MEM 0x8000000000..0xffffffffff -> 0x8000000000
+[    0.965446] pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+[    0.966294] pci-host-generic 4010000000.pcie: ECAM at [mem 0x4010000000-0x401fffffff] for [bus 00-ff]
+[    0.968055] pci-host-generic 4010000000.pcie: PCI host bridge to bus 0000:00
+[    0.968444] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.968592] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    0.968716] pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff]
+[    0.968996] pci_bus 0000:00: root bus resource [mem 0x8000000000-0xffffffffff]
+[    0.971370] pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000
+[    0.976136] pci 0000:00:01.0: [1af4:1050] type 00 class 0x038000
+[    0.976554] pci 0000:00:01.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.976788] pci 0000:00:01.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.978099] pci 0000:00:02.0: [1af4:1000] type 00 class 0x020000
+[    0.978442] pci 0000:00:02.0: BAR 0 [io  0x0000-0x001f]
+[    0.978684] pci 0000:00:02.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.978805] pci 0000:00:02.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.979497] pci 0000:00:03.0: [1af4:1001] type 00 class 0x010000
+[    0.979658] pci 0000:00:03.0: BAR 0 [io  0x0000-0x007f]
+[    0.979743] pci 0000:00:03.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.979884] pci 0000:00:03.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.980350] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000
+[    0.980464] pci 0000:00:04.0: BAR 0 [io  0x0000-0x007f]
+[    0.980547] pci 0000:00:04.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.980742] pci 0000:00:04.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.981583] pci 0000:00:05.0: [1af4:1001] type 00 class 0x010000
+[    0.981715] pci 0000:00:05.0: BAR 0 [io  0x0000-0x007f]
+[    0.981801] pci 0000:00:05.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.981972] pci 0000:00:05.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.984634] pci 0000:00:01.0: BAR 4 [mem 0x8000000000-0x8000003fff 64bit pref]: assigned
+[    0.985069] pci 0000:00:02.0: BAR 4 [mem 0x8000004000-0x8000007fff 64bit pref]: assigned
+[    0.985681] pci 0000:00:03.0: BAR 4 [mem 0x8000008000-0x800000bfff 64bit pref]: assigned
+[    0.985867] pci 0000:00:04.0: BAR 4 [mem 0x800000c000-0x800000ffff 64bit pref]: assigned
+[    0.985996] pci 0000:00:05.0: BAR 4 [mem 0x8000010000-0x8000013fff 64bit pref]: assigned
+[    0.986141] pci 0000:00:01.0: BAR 1 [mem 0x10000000-0x10000fff]: assigned
+[    0.986249] pci 0000:00:02.0: BAR 1 [mem 0x10001000-0x10001fff]: assigned
+[    0.986347] pci 0000:00:03.0: BAR 1 [mem 0x10002000-0x10002fff]: assigned
+[    0.986445] pci 0000:00:04.0: BAR 1 [mem 0x10003000-0x10003fff]: assigned
+[    0.986595] pci 0000:00:05.0: BAR 1 [mem 0x10004000-0x10004fff]: assigned
+[    0.986710] pci 0000:00:03.0: BAR 0 [io  0x1000-0x107f]: assigned
+[    0.986821] pci 0000:00:04.0: BAR 0 [io  0x1080-0x10ff]: assigned
+[    0.986945] pci 0000:00:05.0: BAR 0 [io  0x1100-0x117f]: assigned
+[    0.987035] pci 0000:00:02.0: BAR 0 [io  0x1180-0x119f]: assigned
+[    1.008275] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    1.016125] Serial: AMBA driver
+[    1.016324] SuperH (H)SCI(F) driver initialized
+[    1.018573] msm_serial: driver initialized
+[    1.028886] mousedev: PS/2 mouse device common for all mice
+[    1.036740] rtc-pl031 9010000.pl031: registered as rtc0
+[    1.038439] rtc-pl031 9010000.pl031: setting system clock to 2026-12-25T17:18:32 UTC (1798219112)
+[    1.046626] ledtrig-cpu: registered to indicate activity on CPUs
+[    1.118558] NET: Registered PF_INET6 protocol family
+[    1.136613] Segment Routing with IPv6
+[    1.137036] In-situ OAM (IOAM) with IPv6
+[    1.138143] mip6: Mobile IPv6
+[    1.138526] NET: Registered PF_PACKET protocol family
+[    1.140586] mpls_gso: MPLS GSO support
+[    1.144090] registered taskstats version 1
+[    1.144698] Loading compiled-in X.509 certificates
+[    1.216545] Loaded X.509 cert 'Build time autogenerated kernel key: e15d7c2f27e6115d3eddefe889ed9204ab4c8f27'
+[    1.225606] zswap: loaded using pool lzo/zbud
+[    1.231780] Key type .fscrypt registered
+[    1.233620] Key type fscrypt-provisioning registered
+[    1.255590] Key type encrypted registered
+[    1.256952] ima: No TPM chip found, activating TPM-bypass!
+[    1.257643] ima: Allocated hash algorithm: sha256
+[    1.260106] ima: No architecture policies found
+[    1.261550] evm: Initialising EVM extended attributes:
+[    1.261774] evm: security.selinux
+[    1.261941] evm: security.SMACK64 (disabled)
+[    1.262097] evm: security.SMACK64EXEC (disabled)
+[    1.262163] evm: security.SMACK64TRANSMUTE (disabled)
+[    1.262262] evm: security.SMACK64MMAP (disabled)
+[    1.262359] evm: security.apparmor
+[    1.262409] evm: security.ima
+[    1.262471] evm: security.capability
+[    1.262539] evm: HMAC attrs: 0x1
+[    1.624692] clk: Disabling unused clocks
+[    1.629134] uart-pl011 9000000.pl011: no DMA platform data
+[    1.696417] Freeing unused kernel memory: 6464K
+[    1.765136] Checked W+X mappings: passed, no W+X pages found
+[    1.767779] Run /init as init process
+[    2.006862] virtio-pci 0000:00:01.0: enabling device (0000 -> 0002)
+[    2.015520] virtio-pci 0000:00:02.0: enabling device (0000 -> 0003)
+[    2.021898] virtio-pci 0000:00:03.0: enabling device (0000 -> 0003)
+[    2.026613] virtio-pci 0000:00:04.0: enabling device (0000 -> 0003)
+[    2.031587] virtio-pci 0000:00:05.0: enabling device (0000 -> 0003)
+[    2.069552] virtio_blk virtio2: 2/0/0 default/read/poll queues
+[    2.089149] virtio_blk virtio2: [vda] 6291456 512-byte logical blocks (3.22 GB/3.00 GiB)
+[    2.112728] virtio_blk virtio3: 2/0/0 default/read/poll queues
+[    2.118952] virtio_blk virtio3: [vdb] 1048576 512-byte logical blocks (537 MB/512 MiB)
+[    2.128000] virtio_blk virtio4: 2/0/0 default/read/poll queues
+[    2.130651] virtio_blk virtio4: [vdc] 4194304 512-byte logical blocks (2.15 GB/2.00 GiB)
+[    2.622579] [drm] pci: virtio-gpu-pci detected at 0000:00:01.0
+[    2.623337] [drm] features: -virgl +edid -resource_blob -host_visible
+[    2.623377] [drm] features: -context_init
+[    2.626114] [drm] number of scanouts: 1
+[    2.626513] [drm] number of cap sets: 0
+[    2.638856] [drm] Initialized virtio_gpu 0.1.0 0 for 0000:00:01.0 on minor 0
+[    2.687130] virtio-pci 0000:00:01.0: [drm] drm_plane_enable_fb_damage_clips() not called
+[    2.694535] Console: switching to colour frame buffer device 100x80
+[    2.712218] virtio-pci 0000:00:01.0: [drm] fb0: virtio_gpudrmfb frame buffer device
+[    2.769866] EXT4-fs (vda): mounted filesystem without journal. Quota mode: none.
+[    2.789811] EXT4-fs (vdb): mounted filesystem without journal. Quota mode: none.
+ro.build.version.sdk=28
+ro.product.model=X10A
+ro.product.device=mico_x10a
+ro.vendor.build.fingerprint=XiaoAiTongXue/mico_x10a/mico_x10a:9/PPR1.180610.011/114:user/release-keys
+ro.board.platform=mt8168
+vendor policy 28.0
+[    3.024993] EXT4-fs (vdc): mounted filesystem with ordered data mode. Quota mode: none.
+/dev/vdc /rom/data ext4 rw,nosuid,nodev,relatime 0 0
+#subsys_name	hierarchy	num_cgroups	enabled
+cpuset	0	1	1
+cpu	0	1	1
+cpuacct	0	1	1
+blkio	0	1	1
+memory	0	1	1
+devices	0	1	1
+freezer	0	1	1
+net_cls	0	1	1
+perf_event	0	1	1
+net_prio	0	1	1
+hugetlb	0	1	1
+pids	0	1	1
+rdma	0	1	1
+misc	0	1	1
+1: lo: <LOOPBACK> mtu 65536 qdisc noop qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: eth0: <NO-CARRIER,BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel qlen 1000
+    link/ether 52:54:00:12:34:56 brd ff:ff:ff:ff:ff:ff
+=== Android PID 1 ===
+[    3.436142] init: init first stage started!
+[    3.442031] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    3.443965] init: First stage mount skipped (missing/incompatible fstab in device tree)
+[    3.446515] init: Skipped setting INIT_AVB_VERSION (not in recovery mode)
+[    3.448470] init: Loading SELinux policy
+[    3.474253] IPv6: ADDRCONF(NETDEV_CHANGE): eth0: link becomes ready
+[    3.564903] SELinux:  Class process2 not defined in policy.
+[    3.565569] SELinux:  Permission watch in class filesystem not defined in policy.
+[    3.565875] SELinux:  Permission watch in class file not defined in policy.
+[    3.566071] SELinux:  Permission watch_mount in class file not defined in policy.
+[    3.566265] SELinux:  Permission watch_sb in class file not defined in policy.
+[    3.566454] SELinux:  Permission watch_with_perm in class file not defined in policy.
+[    3.566647] SELinux:  Permission watch_reads in class file not defined in policy.
+[    3.566876] SELinux:  Permission watch in class dir not defined in policy.
+[    3.567047] SELinux:  Permission watch_mount in class dir not defined in policy.
+[    3.567375] SELinux:  Permission watch_sb in class dir not defined in policy.
+[    3.567551] SELinux:  Permission watch_with_perm in class dir not defined in policy.
+[    3.567726] SELinux:  Permission watch_reads in class dir not defined in policy.
+[    3.567965] SELinux:  Permission watch in class lnk_file not defined in policy.
+[    3.568152] SELinux:  Permission watch_mount in class lnk_file not defined in policy.
+[    3.568333] SELinux:  Permission watch_sb in class lnk_file not defined in policy.
+[    3.568522] SELinux:  Permission watch_with_perm in class lnk_file not defined in policy.
+[    3.568732] SELinux:  Permission watch_reads in class lnk_file not defined in policy.
+[    3.568966] SELinux:  Permission watch in class chr_file not defined in policy.
+[    3.569154] SELinux:  Permission watch_mount in class chr_file not defined in policy.
+[    3.569769] SELinux:  Permission watch_sb in class chr_file not defined in policy.
+[    3.570010] SELinux:  Permission watch_with_perm in class chr_file not defined in policy.
+[    3.570216] SELinux:  Permission watch_reads in class chr_file not defined in policy.
+[    3.570427] SELinux:  Permission watch in class blk_file not defined in policy.
+[    3.570615] SELinux:  Permission watch_mount in class blk_file not defined in policy.
+[    3.570815] SELinux:  Permission watch_sb in class blk_file not defined in policy.
+[    3.571025] SELinux:  Permission watch_with_perm in class blk_file not defined in policy.
+[    3.571233] SELinux:  Permission watch_reads in class blk_file not defined in policy.
+[    3.571437] SELinux:  Permission watch in class sock_file not defined in policy.
+[    3.571604] SELinux:  Permission watch_mount in class sock_file not defined in policy.
+[    3.571800] SELinux:  Permission watch_sb in class sock_file not defined in policy.
+[    3.572016] SELinux:  Permission watch_with_perm in class sock_file not defined in policy.
+[    3.572219] SELinux:  Permission watch_reads in class sock_file not defined in policy.
+[    3.572427] SELinux:  Permission watch in class fifo_file not defined in policy.
+[    3.572613] SELinux:  Permission watch_mount in class fifo_file not defined in policy.
+[    3.572810] SELinux:  Permission watch_sb in class fifo_file not defined in policy.
+[    3.573014] SELinux:  Permission watch_with_perm in class fifo_file not defined in policy.
+[    3.573214] SELinux:  Permission watch_reads in class fifo_file not defined in policy.
+[    3.573912] SELinux:  Permission perfmon in class capability2 not defined in policy.
+[    3.574112] SELinux:  Permission bpf in class capability2 not defined in policy.
+[    3.574286] SELinux:  Permission checkpoint_restore in class capability2 not defined in policy.
+[    3.574550] SELinux:  Permission perfmon in class cap2_userns not defined in policy.
+[    3.574748] SELinux:  Permission bpf in class cap2_userns not defined in policy.
+[    3.574982] SELinux:  Permission checkpoint_restore in class cap2_userns not defined in policy.
+[    3.575205] SELinux:  Permission name_connect in class sctp_socket not defined in policy.
+[    3.575411] SELinux:  Permission association in class sctp_socket not defined in policy.
+[    3.575811] SELinux:  Class infiniband_pkey not defined in policy.
+[    3.575998] SELinux:  Class infiniband_endport not defined in policy.
+[    3.576169] SELinux:  Class xdp_socket not defined in policy.
+[    3.576313] SELinux:  Class mctp_socket not defined in policy.
+[    3.576445] SELinux:  Class perf_event not defined in policy.
+[    3.576577] SELinux:  Class anon_inode not defined in policy.
+[    3.576706] SELinux:  Class io_uring not defined in policy.
+[    3.576828] SELinux:  Class user_namespace not defined in policy.
+[    3.577063] SELinux: the above unknown classes and permissions will be denied
+[    3.599093] SELinux:  policy capability network_peer_controls=1
+[    3.599420] SELinux:  policy capability open_perms=1
+[    3.599553] SELinux:  policy capability extended_socket_class=1
+[    3.599714] SELinux:  policy capability always_check_network=0
+[    3.599893] SELinux:  policy capability cgroup_seclabel=0
+[    3.600029] SELinux:  policy capability nnp_nosuid_transition=0
+[    3.600179] SELinux:  policy capability genfs_seclabel_symlinks=0
+[    3.600331] SELinux:  policy capability ioctl_skip_cloexec=0
+[    3.868111] audit: type=1403 audit(1798219115.324:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+[    3.874216] selinux: SELinux: Loaded policy from /vendor/etc/selinux/precompiled_sepolicy
+[    3.874216]
+[    3.878746] audit: type=1404 audit(1798219115.336:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+[    4.000512] selinux: SELinux: Loaded file_contexts
+[    4.000512]
+[    4.070120] init: init second stage started!
+[    4.565749] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    4.632805] selinux: SELinux: Loaded file_contexts
+[    4.632805]
+[    4.633977] init: Running restorecon...
+[    4.693706] selinux: SELinux:  Could not stat /dev/block: No such file or directory.
+[    4.693706]
+[    4.701886] init: waitid failed: No child processes
+[    4.706772] init: Couldn't load property file '/system/ro.prop': open() failed: No such file or directory: No such file or directory
+[    4.708045] init: Couldn't load property file '/vendor/ro.prop': open() failed: No such file or directory: No such file or directory
+[    4.719403] init: PropSet [security.perf_harden]=[1] Done
+[    4.722784] init: PropSet [dalvik.vm.image-dex2oat-Xms]=[64m] Done
+[    5.371218] audit: type=1400 audit(1798219116.828:4): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    5.373043] audit: type=1400 audit(1798219116.828:5): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    5.375184] audit: type=1400 audit(1798219116.836:6): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    5.376127] audit: type=1400 audit(1798219116.836:7): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    5.410148] ueventd: ueventd started!
+[    5.439965] selinux: SELinux: Loaded file_contexts
+[    5.439965]
+[    5.442432] ueventd: Parsing file /ueventd.rc...
+[    5.455318] ueventd: Parsing file /vendor/ueventd.rc...
+[    5.459928] ueventd: Parsing file /odm/ueventd.rc...
+[    5.460939] ueventd: Unable to read config file '/odm/ueventd.rc': open() failed: No such file or directory
+[    5.463325] ueventd: Parsing file /ueventd.unknown.rc...
+[    5.464211] ueventd: Unable to read config file '/ueventd.unknown.rc': open() failed: No such file or directory
+[    5.470756] ueventd: [libfs_mgr]fs_mgr_read_fstab_default(): failed to find device default fstab
+[    5.472385] ueventd: [libfs_mgr]fs_mgr_read_fstab_dt(): failed to read fstab from dt
+[    6.748177] cgroup: Unknown subsys name 'schedtune'
+[    6.920651] Registered swp emulation handler
+[    7.196165] audit: type=1400 audit(1798219118.652:8): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    7.196960] audit: type=1400 audit(1798219118.652:9): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    7.198129] audit: type=1400 audit(1798219118.656:10): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    7.198714] audit: type=1400 audit(1798219118.656:11): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    7.232497] audit: type=1400 audit(1798219118.688:12): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    7.233573] audit: type=1400 audit(1798219118.688:13): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    7.234179] audit: type=1400 audit(1798219118.692:14): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    7.234632] audit: type=1400 audit(1798219118.692:15): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    7.252320] audit: type=1400 audit(1798219118.708:16): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    7.252931] audit: type=1400 audit(1798219118.708:17): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    8.507023] logd.auditd: start
+[    8.529683] type=1400 audit(1798219119.984:64): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    9.115929] init: SVC_EXEC pid 156 (uid 0 gid 0+0 context default) started; waiting...
+[    9.194054] init: PropSet [hwservicemanager.ready]=[true] Done
+[    9.734728] init: PropSet [vold.has_adoptable]=[1] Done
+[    9.742098] init: PropSet [vold.has_quota]=[1] Done
+[    9.744734] type=1400 audit(1798219120.508:72): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[    9.745580] type=1400 audit(1798219121.196:83): avc: denied { dac_read_search } for pid=149 comm="Binder:149_1" capability=2 scontext=u:r:vold:s0 tcontext=u:r:vold:s0 tclass=capability permissive=0
+[    9.761127] init: PropSet [vold.has_reserved]=[0] Done
+[    9.826557] type=1400 audit(1798219121.204:86): avc: denied { dac_read_search } for pid=149 comm="Binder:149_1" capability=2 scontext=u:r:vold:s0 tcontext=u:r:vold:s0 tclass=capability permissive=0 duplicate messages suppressed
+[    9.827504] type=1400 audit(1798219121.280:87): avc: denied { read } for pid=147 comm="android.hardwar" name="u:object_r:default_prop:s0" dev="tmpfs" ino=66 scontext=u:r:hal_bootctl_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+[   10.235526] init: Service 'vendor.keymaster-3-0' (pid 148) exited with status 1
+[   10.236455] init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 148) process group...
+[   10.243004] libprocessgroup: Successfully killed process cgroup uid 1000 pid 148 in 5ms
+[   10.246688] init: Service 'exec 2 (/system/bin/vdc --wait cryptfs init_user0)' (pid 156) exited with status 0 waiting took 1.167000 seconds
+[   10.419421] init: Command 'restorecon --recursive --skip-ce /data' action=post-fs-data (/init.rc:547) took 171ms and succeeded
+[   11.282485] type=1400 audit(1798219121.280:87): avc: denied { read } for pid=147 comm="android.hardwar" name="u:object_r:default_prop:s0" dev="tmpfs" ino=66 scontext=u:r:hal_bootctl_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+[   11.283501] type=1400 audit(1798219122.736:230): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   11.356605] type=1400 audit(1798219122.744:233): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   11.357714] type=1400 audit(1798219122.812:234): avc: denied { dac_read_search } for pid=135 comm="init" capability=2 scontext=u:r:vendor_init:s0 tcontext=u:r:vendor_init:s0 tclass=capability permissive=0
+[   12.463282] audit_log_lost: 52 callbacks suppressed
+[   12.463582] audit: audit_lost=198 audit_rate_limit=5 audit_backlog_limit=64
+[   12.464320] audit: rate limit exceeded
+[   13.504357] audit: audit_lost=225 audit_rate_limit=5 audit_backlog_limit=64
+[   13.504559] audit: rate limit exceeded
+[   14.130645] init: starting service 'mtkcodecservice-1-1'...
+[   14.330298] init: starting service 'nvram-hidl-1-1'...
+[   14.550732] init: starting service 'power-hal-2-0'...
+[   14.647738] audit: audit_lost=244 audit_rate_limit=5 audit_backlog_limit=64
+[   14.648057] audit: rate limit exceeded
+[   14.741816] init: Command 'class_start hal' action=boot (/init.rc:676) took 2913ms and succeeded
+[   14.822947] init: starting service 'vendor.keymaster-3-0'...
+[   14.973132] init: Service 'logd-reinit' (pid 169) exited with status 0
+[   15.083176] init: starting service 'audioserver'...
+[   15.319484] init: starting service 'bootlogoupdater'...
+[   15.552925] init: starting service 'lmkd'...
+[   15.656462] audit: audit_lost=256 audit_rate_limit=5 audit_backlog_limit=64
+[   15.656814] audit: rate limit exceeded
+[   15.811518] init: Created socket '/dev/socket/lmkd', mode 660, user 1000, group 1000
+[   16.001723] healthd: No battery devices found
+[   16.218396] android.hardware.health@2.0-impl: wakealarm_init: timerfd_create failed
+[   16.221226] healthd: battery none chg=
+[   16.904818] type=1400 audit(1798219128.092:371): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   16.907077] type=1400 audit(1798219128.360:372): avc: denied { read write } for pid=179 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   17.010705] audit: audit_lost=266 audit_rate_limit=5 audit_backlog_limit=64
+[   17.011079] audit: rate limit exceeded
+[   17.595808] type=1400 audit(1798219128.360:372): avc: denied { read write } for pid=179 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   17.596836] type=1400 audit(1798219129.052:387): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   17.933897] wlan_drv_gen4_mt7663_prealloc: disagrees about version of symbol module_layout
+[   18.178501] audit: audit_lost=280 audit_rate_limit=5 audit_backlog_limit=64
+[   18.178825] audit: rate limit exceeded
+[   18.904145] type=1400 audit(1798219130.344:403): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   18.904831] type=1400 audit(1798219130.352:404): avc: denied { dac_read_search } for pid=198 comm="lmkd" capability=2 scontext=u:r:lmkd:s0 tcontext=u:r:lmkd:s0 tclass=capability permissive=0
+[   19.202928] wlan_drv_gen4_mt7663: disagrees about version of symbol module_layout
+[   19.207313] init: Command 'insmod /vendor/lib/modules/wlan_drv_gen4_mt7663.ko' action=boot (/vendor/etc/init/init.wlan_mt7663_drv.rc:3) took 241ms and failed: finit_module for "/vendor/lib/modules/wlan_drv_gen4_mt7663.ko" failed: Exec format error
+[   19.209499] init: processing action (enable_property_trigger) from (<Builtin Action>:0)
+[   19.278112] init: processing action (security.perf_harden=1) from (/init.rc:735)
+[   20.893939] init: starting service 'surfaceflinger'...
+[   20.961640] type=1400 audit(1798219130.352:404): avc: denied { dac_read_search } for pid=198 comm="lmkd" capability=2 scontext=u:r:lmkd:s0 tcontext=u:r:lmkd:s0 tclass=capability permissive=0
+[   20.962340] type=1400 audit(1798219132.416:410): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   21.211583] init: Failed to bind socket 'pdx/system/vr/display/client': No such file or directory
+[   21.292555] init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+[   21.433796] init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+[   24.528166] init: Service 'fuelgauged' (pid 201) exited with status 0
+[   24.529016] init: Sending signal 9 to service 'fuelgauged' (pid 201) process group...
+[   24.536131] libprocessgroup: Successfully killed process cgroup uid 1000 pid 201 in 6ms
+[   24.624550] init: starting service 'fuelgauged'...
+[   24.778840] audit: audit_lost=293 audit_rate_limit=5 audit_backlog_limit=64
+[   24.779238] audit: rate limit exceeded
+[   24.908976] init: Service 'vendor.keymaster-3-0' (pid 195) exited with status 1
+[   24.910140] init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 195) process group...
+[   24.912293] libprocessgroup: Successfully killed process cgroup uid 1000 pid 195 in 1ms
+[   24.997161] init: starting service 'vendor.keymaster-3-0'...
+[   25.959442] type=1400 audit(1798219136.232:419): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   25.960349] type=1400 audit(1798219137.416:428): avc: denied { read write } for pid=204 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   26.295666] init: Service 'vendor.ir-hal-2-0' (pid 206) exited with status 1
+[   26.296150] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 206) process group...
+[   26.299342] type=1400 audit(1798219137.416:428): avc: denied { read write } for pid=204 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   26.299810] type=1400 audit(1798219137.752:429): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   26.483076] type=1400 audit(1798219137.764:431): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   26.483805] type=1400 audit(1798219137.936:432): avc: denied { read write } for pid=205 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   26.511949] audit: audit_lost=301 audit_rate_limit=5 audit_backlog_limit=64
+[   26.512441] audit: rate limit exceeded
+[   27.045085] type=1400 audit(1798219137.936:432): avc: denied { read write } for pid=205 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   27.046585] type=1400 audit(1798219138.500:455): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   27.605577] audit: audit_lost=337 audit_rate_limit=5 audit_backlog_limit=64
+[   27.605777] audit: rate limit exceeded
+[   28.780425] audit: audit_lost=361 audit_rate_limit=5 audit_backlog_limit=64
+[   28.780764] audit: rate limit exceeded
+[   29.156111] type=1400 audit(1798219139.792:495): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   29.156554] type=1400 audit(1798219140.612:507): avc: denied { read } for pid=197 comm="boot_logo_updat" name="cmdline" dev="proc" ino=4026531982 scontext=u:r:boot_logo_updater:s0 tcontext=u:object_r:proc_cmdline:s0 tclass=file permissive=0
+[   29.739411] init: starting service 'fuelgauged'...
+[   29.794705] audit: audit_lost=366 audit_rate_limit=5 audit_backlog_limit=64
+[   29.794979] audit: rate limit exceeded
+[   30.002179] init: Service 'vendor.ir-hal-2-0' (pid 218) exited with status 1
+[   30.002954] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 218) process group...
+[   30.005217] libprocessgroup: Successfully killed process cgroup uid 1000 pid 218 in 1ms
+[   30.099995] init: Service 'bootlogoupdater' (pid 197) exited with status 0
+[   31.295666] init: Service 'vendor.keymaster-3-0' (pid 217) exited with status 1
+[   31.296334] init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 217) process group...
+[   31.300209] libprocessgroup: Successfully killed process cgroup uid 1000 pid 217 in 3ms
+[   31.323714] init: starting service 'vendor.keymaster-3-0'...
+[   31.434854] audit: audit_lost=373 audit_rate_limit=5 audit_backlog_limit=64
+[   31.435213] audit: rate limit exceeded
+[   31.597917] init: starting service 'vendor.ir-hal-2-0'...
+[   32.626045] type=1400 audit(1798219142.888:524): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   32.627011] type=1400 audit(1798219144.080:531): avc: denied { module_request } for pid=223 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   33.764310] type=1400 audit(1798219144.508:533): avc: denied { module_request } for pid=223 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0 duplicate messages suppressed
+[   33.765773] type=1400 audit(1798219145.220:534): avc: denied { read write } for pid=228 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   34.047590] type=1400 audit(1798219145.220:534): avc: denied { read write } for pid=228 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   34.048601] type=1400 audit(1798219145.504:535): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   34.060335] audit: audit_lost=379 audit_rate_limit=5 audit_backlog_limit=64
+[   34.060674] audit: rate limit exceeded
+[   34.768543] init: starting service 'audioserver'...
+[   34.772556] init: Created socket '/dev/socket/zygote', mode 660, user 0, group 1000
+[   35.147792] init: starting service 'cameraserver'...
+[   36.554530] init: couldn't write 243 to /dev/cpuset/camera-daemon/tasks: No such file or directory
+[   38.011391] init: starting service 'media'...
+[   39.335775] init: starting service 'netd'...
+[   40.617104] init: starting service 'surfaceflinger'...
+[   40.633716] init: Created socket '/dev/socket/netd', mode 660, user 0, group 1000
+[   41.384046] init: Created socket '/dev/socket/dnsproxyd', mode 660, user 0, group 3003
+[   41.704858] init: Failed to bind socket 'pdx/system/vr/display/client': No such file or directory
+[   41.708962] init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+[   41.713135] init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+[   41.899535] init: Created socket '/dev/socket/mdns', mode 660, user 0, group 1000
+[   42.062305] init: Created socket '/dev/socket/fwmarkd', mode 660, user 0, group 3003
+[   42.074750] init: starting service 'wificond'...
+[   43.241028] init: starting service 'vendor.audio-hal-4-0'...
+[   43.727752] audit: audit_lost=479 audit_rate_limit=5 audit_backlog_limit=64
+[   43.728160] audit: rate limit exceeded
+[   47.184324] init: Service 'vendor.keymaster-3-0' (pid 233) exited with status 1
+[   47.697988] init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 233) process group...
+[   47.706755] libprocessgroup: Successfully killed process cgroup uid 1000 pid 233 in 7ms
+[   47.748137] init: Service 'vendor.ir-hal-2-0' (pid 234) exited with status 1
+[   47.748722] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 234) process group...
+[   47.819380] libprocessgroup: Successfully killed process cgroup uid 1000 pid 234 in 69ms
+[   48.070239] init: starting service 'vendor.ir-hal-2-0'...
+[   48.126439] audit: audit_lost=486 audit_rate_limit=5 audit_backlog_limit=64
+[   48.126803] audit: rate limit exceeded
+[   48.275406] init: starting service 'vendor.keymaster-3-0'...
+[   51.354080] type=1400 audit(1798219159.276:682): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   51.354644] type=1400 audit(1798219162.808:695): avc: denied { module_request } for pid=251 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   52.495672] type=1400 audit(1798219163.244:697): avc: denied { module_request } for pid=251 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0 duplicate messages suppressed
+[   52.496918] type=1400 audit(1798219163.952:698): avc: denied { read write } for pid=253 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   52.898529] init: Service 'vendor.gralloc-2-0' (pid 253) exited with status 1
+[   52.899369] init: Sending signal 9 to service 'vendor.gralloc-2-0' (pid 253) process group...
+[   52.901006] type=1400 audit(1798219163.952:698): avc: denied { read write } for pid=253 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   52.902398] type=1400 audit(1798219164.356:699): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   52.906729] libprocessgroup: Successfully killed process cgroup uid 1000 pid 253 in 6ms
+[   52.946733] init: Sending signal 9 to service 'surfaceflinger' (pid 250) process group...
+[   53.012228] audit: audit_lost=498 audit_rate_limit=5 audit_backlog_limit=64
+[   53.012714] audit: rate limit exceeded
+[   53.180529] libprocessgroup: Successfully killed process cgroup uid 1000 pid 250 in 233ms
+[   53.211897] init: Command 'restart surfaceflinger' action=onrestart (<Service 'vendor.gralloc-2-0' onrestart>:1) took 292ms and succeeded
+[   53.254052] init: Service 'surfaceflinger' (pid 250) received signal 9
+[   53.254876] init: Sending signal 9 to service 'zygote' (pid 241) process group...
+[   53.311421] libprocessgroup: Successfully killed process cgroup uid 0 pid 241 in 56ms
+[   53.318762] init: Command 'restart zygote' action=onrestart (<Service 'surfaceflinger' onrestart>:1) took 58ms and succeeded
+[   58.983293] init: Created socket '/dev/socket/netd', mode 660, user 0, group 1000
+[   59.164127] init: starting service 'surfaceflinger'...
+[   59.349228] init: Created socket '/dev/socket/dnsproxyd', mode 660, user 0, group 3003
+[   60.111186] init: Created socket '/dev/socket/mdns', mode 660, user 0, group 1000
+[   60.746433] init: Failed to bind socket 'pdx/system/vr/display/client': No such file or directory
+[   60.748568] init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+[   60.800264] init: starting service 'wificond'...
+[   60.906428] init: Created socket '/dev/socket/fwmarkd', mode 660, user 0, group 3003
+[   61.148338] init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+[   61.354999] type=1400 audit(1798219172.700:802): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   61.355574] type=1400 audit(1798219172.812:803): avc: denied { read } for pid=268 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=133 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+[   61.387270] type=1400 audit(1798219172.824:806): avc: denied { read } for pid=268 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=133 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0 duplicate messages suppressed
+[   61.387951] type=1400 audit(1798219172.844:807): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   61.512095] init: starting service 'vendor.audio-hal-4-0'...
+[   61.610342] audit: audit_lost=579 audit_rate_limit=5 audit_backlog_limit=64
+[   61.610646] audit: rate limit exceeded
+[   62.763286] audit: audit_lost=594 audit_rate_limit=5 audit_backlog_limit=64
+[   62.763776] audit: rate limit exceeded
+[   66.422065] type=1400 audit(1798219174.212:830): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   66.423257] type=1400 audit(1798219177.876:834): avc: denied { read write } for pid=288 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   66.441201] capability: warning: `main' uses 32-bit capabilities (legacy support in use)
+[   66.451957] init: Service 'vendor.hwcomposer-2-1' (pid 288) exited with status 1
+[   66.452385] init: Sending signal 9 to service 'vendor.hwcomposer-2-1' (pid 288) process group...
+[   66.453694] type=1400 audit(1798219177.876:834): avc: denied { read write } for pid=288 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   66.454127] type=1400 audit(1798219177.908:835): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   66.455831] libprocessgroup: Successfully killed process cgroup uid 1000 pid 288 in 3ms
+[   66.703505] type=1400 audit(1798219177.912:837): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   66.704215] type=1400 audit(1798219178.160:838): avc: denied { module_request } for pid=283 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   66.746544] audit: audit_lost=597 audit_rate_limit=5 audit_backlog_limit=64
+[   66.746740] audit: rate limit exceeded
+[   67.097869] init: starting service 'vendor.hwcomposer-2-1'...
+[   67.236448] init: Service 'vendor.ir-hal-2-0' (pid 289) exited with status 1
+[   67.237874] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 289) process group...
+[   67.240177] libprocessgroup: Successfully killed process cgroup uid 1000 pid 289 in 1ms
+[   67.301635] init: starting service 'vendor.ir-hal-2-0'...
+[   67.423634] type=1400 audit(1798219178.160:838): avc: denied { module_request } for pid=283 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   67.424607] type=1400 audit(1798219178.880:850): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   67.562826] init: Service 'vendor.gralloc-2-0' (pid 287) exited with status 1
+[   67.563869] init: Sending signal 9 to service 'vendor.gralloc-2-0' (pid 287) process group...
+[   67.762529] audit: audit_lost=616 audit_rate_limit=5 audit_backlog_limit=64
+[   67.762986] audit: rate limit exceeded
+[   72.107160] init: starting service 'netd'...
+[   74.340009] init: starting service 'surfaceflinger'...
+[   74.448657] init: Created socket '/dev/socket/netd', mode 660, user 0, group 1000
+[   75.398610] init: Created socket '/dev/socket/dnsproxyd', mode 660, user 0, group 3003
+[   75.726159] init: Created socket '/dev/socket/mdns', mode 660, user 0, group 1000
+[   75.754034] init: starting service 'wificond'...
+[   75.762573] init: Failed to bind socket 'pdx/system/vr/display/client': No such file or directory
+[   75.938410] init: Created socket '/dev/socket/fwmarkd', mode 660, user 0, group 3003
+[   75.955719] init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+[   76.003110] init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+[   76.139223] audit: audit_lost=716 audit_rate_limit=5 audit_backlog_limit=64
+[   76.139418] audit: rate limit exceeded
+[   76.577742] type=1400 audit(1798219187.784:994): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   76.578623] type=1400 audit(1798219188.032:995): avc: denied { read write } for pid=294 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   76.623977] type=1400 audit(1798219188.032:995): avc: denied { read write } for pid=294 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   76.625008] type=1400 audit(1798219188.080:996): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   77.258473] init: starting service 'vendor.hwcomposer-2-1'...
+[   77.309566] audit: audit_lost=735 audit_rate_limit=5 audit_backlog_limit=64
+[   77.310264] audit: rate limit exceeded
+[   77.439770] init: Service 'vendor.ir-hal-2-0' (pid 295) exited with status 1
+[   77.440575] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 295) process group...
+[   77.488887] libprocessgroup: Successfully killed process cgroup uid 1000 pid 295 in 47ms
+[   77.568418] init: starting service 'vendor.ir-hal-2-0'...
+[   81.025939] type=1400 audit(1798219188.944:1012): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   81.027535] type=1400 audit(1798219192.480:1018): avc: denied { module_request } for pid=315 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   81.413178] type=1400 audit(1798219192.544:1019): avc: denied { module_request } for pid=315 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   81.414448] type=1400 audit(1798219192.868:1020): avc: denied { read write } for pid=317 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   81.429038] type=1400 audit(1798219192.868:1020): avc: denied { read write } for pid=317 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   81.430862] type=1400 audit(1798219192.880:1021): avc: denied { module_request } for pid=315 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   81.725049] init: Service 'vendor.gralloc-2-0' (pid 317) exited with status 1
+[   81.726520] init: Sending signal 9 to service 'vendor.gralloc-2-0' (pid 317) process group...
+[   81.728497] type=1400 audit(1798219192.880:1021): avc: denied { module_request } for pid=315 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   81.729574] type=1400 audit(1798219193.184:1022): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   81.731009] audit: audit_lost=741 audit_rate_limit=5 audit_backlog_limit=64
+[   81.731240] audit: rate limit exceeded
+[   81.732964] libprocessgroup: Successfully killed process cgroup uid 1000 pid 317 in 5ms
+[   81.752601] init: Sending signal 9 to service 'surfaceflinger' (pid 306) process group...
+[   81.842403] libprocessgroup: Successfully killed process cgroup uid 1000 pid 306 in 89ms
+[   82.280384] libprocessgroup: Successfully killed process cgroup uid 1047 pid 301 in 43ms
+[   82.283615] init: Sending signal 9 to service 'media' (pid 302) process group...
+[   82.339454] libprocessgroup: Successfully killed process cgroup uid 1013 pid 302 in 55ms
+[   82.341975] init: Command 'restart media' action=onrestart (<Service 'zygote' onrestart>:5) took 58ms and succeeded
+[   82.342871] init: Sending signal 9 to service 'netd' (pid 305) process group...
+[   82.353273] libprocessgroup: Successfully killed process cgroup uid 0 pid 305 in 9ms
+[   82.356076] init: Sending signal 9 to service 'wificond' (pid 315) process group...
+[   82.375781] libprocessgroup: Successfully killed process cgroup uid 1010 pid 315 in 18ms
+[   82.380754] init: Service 'audioserver' (pid 300) received signal 9
+[   82.381898] init: Sending signal 9 to service 'vendor.audio-hal-4-0' (pid 316) process group...
+[   87.354080] init: Created socket '/dev/socket/mdns', mode 660, user 0, group 1000
+[   87.375672] init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+[   88.238198] init: starting service 'wificond'...
+[   88.419462] init: Created socket '/dev/socket/fwmarkd', mode 660, user 0, group 3003
+[   88.431429] init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+[   90.113139] init: starting service 'vendor.audio-hal-4-0'...
+[   90.631613] type=1400 audit(1798219200.816:1156): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   90.632451] type=1400 audit(1798219202.088:1157): avc: denied { read } for pid=326 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=133 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+[   90.737194] type=1400 audit(1798219202.100:1160): avc: denied { read } for pid=326 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=133 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0 duplicate messages suppressed
+[   90.738641] type=1400 audit(1798219202.192:1161): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   90.887016] init: starting service 'vendor.gralloc-2-0'...
+[   90.975357] audit: audit_lost=854 audit_rate_limit=5 audit_backlog_limit=64
+[   90.975721] audit: rate limit exceeded
+[   91.100807] init: starting service 'vendor.hwcomposer-2-1'...
+[   91.428234] init: starting service 'vendor.ir-hal-2-0'...
+[   91.683316] init: starting service 'vendor.keymaster-3-0'...
+[   92.061126] audit: audit_lost=865 audit_rate_limit=5 audit_backlog_limit=64
+[   92.061920] audit: rate limit exceeded
+[   95.754299] type=1400 audit(1798219203.516:1181): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   95.755124] type=1400 audit(1798219207.212:1185): avc: denied { module_request } for pid=336 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   96.228816] type=1400 audit(1798219207.572:1187): avc: denied { module_request } for pid=336 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0 duplicate messages suppressed
+[   96.230246] type=1400 audit(1798219207.684:1188): avc: denied { read write } for pid=346 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   96.572886] init: Service 'vendor.gralloc-2-0' (pid 346) exited with status 1
+[   96.574299] init: Sending signal 9 to service 'vendor.gralloc-2-0' (pid 346) process group...
+[   96.576024] type=1400 audit(1798219207.684:1188): avc: denied { read write } for pid=346 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   96.576760] type=1400 audit(1798219208.032:1189): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   96.579781] audit: audit_lost=868 audit_rate_limit=5 audit_backlog_limit=64
+[   96.580146] audit: rate limit exceeded
+[   96.591043] libprocessgroup: Successfully killed process cgroup uid 1000 pid 346 in 15ms
+[   96.622741] init: Sending signal 9 to service 'surfaceflinger' (pid 335) process group...
+[   96.719737] libprocessgroup: Successfully killed process cgroup uid 1000 pid 335 in 96ms
+[   96.750965] init: Command 'restart surfaceflinger' action=onrestart (<Service 'vendor.gralloc-2-0' onrestart>:1) took 157ms and succeeded
+[   96.752805] init: Service 'surfaceflinger' (pid 335) received signal 9
+[   96.850595] type=1400 audit(1798219208.032:1189): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   96.851294] type=1400 audit(1798219208.304:1201): avc: denied { read write } for pid=347 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   96.891017] init: Sending signal 9 to service 'zygote' (pid 326) process group...
+[   96.892486] type=1400 audit(1798219208.304:1201): avc: denied { read write } for pid=347 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[   96.893903] type=1400 audit(1798219208.348:1202): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   96.982113] libprocessgroup: Successfully killed process cgroup uid 0 pid 326 in 90ms
+[   96.985148] init: Command 'restart zygote' action=onrestart (<Service 'surfaceflinger' onrestart>:1) took 93ms and succeeded
+[  103.044324] init: starting service 'surfaceflinger'...
+[  103.507080] init: Created socket '/dev/socket/netd', mode 660, user 0, group 1000
+[  104.780577] init: Created socket '/dev/socket/dnsproxyd', mode 660, user 0, group 3003
+[  104.884312] init: starting service 'wificond'...
+[  104.926800] init: Failed to bind socket 'pdx/system/vr/display/client': No such file or directory
+[  104.929503] init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+[  104.972749] init: Created socket '/dev/socket/mdns', mode 660, user 0, group 1000
+[  105.061139] init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+[  105.104792] init: Created socket '/dev/socket/fwmarkd', mode 660, user 0, group 3003
+[  105.119178] type=1400 audit(1798219216.572:1305): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  105.119912] type=1400 audit(1798219216.576:1306): avc: denied { read } for pid=354 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=133 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+[  105.120022] audit: audit_lost=960 audit_rate_limit=5 audit_backlog_limit=64
+[  105.121024] audit: rate limit exceeded
+[  105.259741] init: starting service 'vendor.audio-hal-4-0'...
+[  105.376127] type=1400 audit(1798219216.576:1306): avc: denied { read } for pid=354 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=133 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+[  105.377019] type=1400 audit(1798219216.832:1311): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  106.244689] audit: audit_lost=975 audit_rate_limit=5 audit_backlog_limit=64
+[  106.245083] audit: rate limit exceeded
+[  110.232067] type=1400 audit(1798219218.224:1337): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  110.232839] type=1400 audit(1798219221.688:1338): avc: denied { module_request } for pid=371 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[  110.874446] type=1400 audit(1798219222.064:1340): avc: denied { module_request } for pid=371 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0 duplicate messages suppressed
+[  110.875570] type=1400 audit(1798219222.328:1341): avc: denied { read write } for pid=373 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  110.972421] init: Service 'vendor.ir-hal-2-0' (pid 375) exited with status 1
+[  110.974236] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 375) process group...
+[  110.975682] type=1400 audit(1798219222.328:1341): avc: denied { read write } for pid=373 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  110.976417] type=1400 audit(1798219222.432:1342): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  110.981163] libprocessgroup: Successfully killed process cgroup uid 1000 pid 375 in 6ms
+[  111.007842] audit: audit_lost=982 audit_rate_limit=5 audit_backlog_limit=64
+[  111.008165] audit: rate limit exceeded
+[  111.096972] init: starting service 'vendor.ir-hal-2-0'...
+[  111.333944] init: Service 'vendor.gralloc-2-0' (pid 373) exited with status 1
+[  111.335190] init: Sending signal 9 to service 'vendor.gralloc-2-0' (pid 373) process group...
+[  111.425052] type=1400 audit(1798219222.792:1350): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  111.426242] type=1400 audit(1798219222.876:1351): avc: denied { read write } for pid=374 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  111.435786] libprocessgroup: Successfully killed process cgroup uid 1000 pid 373 in 99ms
+[  111.438442] type=1400 audit(1798219222.876:1351): avc: denied { read write } for pid=374 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  111.439393] type=1400 audit(1798219222.892:1352): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  111.510819] init: Sending signal 9 to service 'surfaceflinger' (pid 362) process group...
+[  111.631034] libprocessgroup: Successfully killed process cgroup uid 1000 pid 362 in 119ms
+[  111.719604] init: Command 'restart surfaceflinger' action=onrestart (<Service 'vendor.gralloc-2-0' onrestart>:1) took 138ms and succeeded
+[  112.017927] audit: audit_lost=1028 audit_rate_limit=5 audit_backlog_limit=64
+[  112.018378] audit: rate limit exceeded
+[  117.156598] init: starting service 'netd'...
+[  120.016336] init: starting service 'surfaceflinger'...
+[  120.594617] init: Created socket '/dev/socket/netd', mode 660, user 0, group 1000
+[  120.699874] init: Created socket '/dev/socket/dnsproxyd', mode 660, user 0, group 3003
+[  120.747282] init: Created socket '/dev/socket/mdns', mode 660, user 0, group 1000
+[  120.760639] init: starting service 'wificond'...
+[  120.777026] init: Created socket '/dev/socket/fwmarkd', mode 660, user 0, group 3003
+[  120.794967] init: Failed to bind socket 'pdx/system/vr/display/client': No such file or directory
+[  120.823816] init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+[  120.879681] init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+[  121.114429] audit: audit_lost=1071 audit_rate_limit=5 audit_backlog_limit=64
+[  121.114981] audit: rate limit exceeded
+[  122.192797] init: starting service 'vendor.ir-hal-2-0'...
+[  122.314273] audit: audit_lost=1091 audit_rate_limit=5 audit_backlog_limit=64
+[  122.314632] audit: rate limit exceeded
+[  122.404027] init: starting service 'vendor.keymaster-3-0'...
+[  125.438572] type=1400 audit(1798219233.392:1486): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  125.439404] type=1400 audit(1798219236.892:1496): avc: denied { module_request } for pid=399 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[  126.108792] type=1400 audit(1798219237.304:1498): avc: denied { module_request } for pid=399 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0 duplicate messages suppressed
+[  126.109662] type=1400 audit(1798219237.564:1499): avc: denied { read write } for pid=401 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  126.382365] init: Service 'vendor.gralloc-2-0' (pid 401) exited with status 1
+[  126.383158] init: Sending signal 9 to service 'vendor.gralloc-2-0' (pid 401) process group...
+[  126.384702] type=1400 audit(1798219237.564:1499): avc: denied { read write } for pid=401 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  126.386287] type=1400 audit(1798219237.840:1500): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  126.387669] audit: audit_lost=1099 audit_rate_limit=5 audit_backlog_limit=64
+[  126.387962] audit: rate limit exceeded
+[  126.402037] libprocessgroup: Successfully killed process cgroup uid 1000 pid 401 in 6ms
+[  126.405083] init: Sending signal 9 to service 'surfaceflinger' (pid 398) process group...
+[  126.618236] type=1400 audit(1798219237.972:1508): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  126.619124] type=1400 audit(1798219238.072:1509): avc: denied { read write } for pid=402 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  126.624784] libprocessgroup: Successfully killed process cgroup uid 1000 pid 398 in 218ms
+[  126.660174] init: Command 'restart surfaceflinger' action=onrestart (<Service 'vendor.gralloc-2-0' onrestart>:1) took 256ms and succeeded
+[  126.690622] init: Service 'surfaceflinger' (pid 398) received signal 9
+[  126.692305] init: Sending signal 9 to service 'zygote' (pid 382) process group...
+[  127.555076] type=1400 audit(1798219238.072:1509): avc: denied { read write } for pid=402 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  127.556102] type=1400 audit(1798219239.012:1584): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  128.032674] init: starting service 'cameraserver'...
+[  129.284187] init: couldn't write 413 to /dev/cpuset/camera-daemon/tasks: No such file or directory
+[  129.733092] init: starting service 'media'...
+[  131.090353] init: starting service 'netd'...
+[  133.285092] init: starting service 'surfaceflinger'...
+[  133.371038] init: Created socket '/dev/socket/netd', mode 660, user 0, group 1000
+[  134.082719] init: Created socket '/dev/socket/dnsproxyd', mode 660, user 0, group 3003
+[  134.790135] init: Created socket '/dev/socket/mdns', mode 660, user 0, group 1000
+[  134.877006] init: Failed to bind socket 'pdx/system/vr/display/client': No such file or directory
+[  134.896811] init: Created socket '/dev/socket/fwmarkd', mode 660, user 0, group 3003
+[  134.901943] type=1400 audit(1798219246.224:1601): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  134.903003] type=1400 audit(1798219246.356:1602): avc: denied { read } for pid=410 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=133 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+[  134.913144] init: starting service 'wificond'...
+[  134.915917] audit: audit_lost=1177 audit_rate_limit=5 audit_backlog_limit=64
+[  134.916424] audit: rate limit exceeded
+[  134.938661] init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+[  134.971457] init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+[  135.097264] init: starting service 'vendor.audio-hal-4-0'...
+[  135.651143] type=1400 audit(1798219246.364:1603): avc: denied { read } for pid=410 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=133 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+[  135.652245] type=1400 audit(1798219247.108:1618): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  136.130301] audit: audit_lost=1194 audit_rate_limit=5 audit_backlog_limit=64
+[  136.130721] audit: rate limit exceeded
+[  139.448734] type=1400 audit(1798219247.352:1622): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  139.450391] type=1400 audit(1798219250.904:1637): avc: denied { module_request } for pid=427 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[  140.613852] type=1400 audit(1798219251.296:1639): avc: denied { module_request } for pid=427 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0 duplicate messages suppressed
+[  140.615704] type=1400 audit(1798219252.068:1640): avc: denied { read write } for pid=429 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  140.807670] init: Service 'vendor.ir-hal-2-0' (pid 431) exited with status 1
+[  140.808732] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 431) process group...
+[  140.810663] type=1400 audit(1798219252.068:1640): avc: denied { read write } for pid=429 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_allocator_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  140.811804] type=1400 audit(1798219252.268:1641): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  140.816810] libprocessgroup: Successfully killed process cgroup uid 1000 pid 431 in 7ms
+[  140.944020] init: starting service 'vendor.ir-hal-2-0'...
+[  141.151894] type=1400 audit(1798219252.308:1643): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  141.152970] type=1400 audit(1798219252.608:1644): avc: denied { read write } for pid=430 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  141.179604] type=1400 audit(1798219252.608:1644): avc: denied { read write } for pid=430 comm="android.hardwar" name="card0" dev="tmpfs" ino=333 scontext=u:r:hal_graphics_composer_default:s0 tcontext=u:object_r:dri_device:s0 tclass=chr_file permissive=0
+[  141.180712] type=1400 audit(1798219252.636:1645): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  141.210931] audit: audit_lost=1205 audit_rate_limit=5 audit_backlog_limit=64
+[  141.211382] audit: rate limit exceeded
+[  141.327952] init: Service 'vendor.gralloc-2-0' (pid 429) exited with status 1
+[  141.328812] init: Sending signal 9 to service 'vendor.gralloc-2-0' (pid 429) process group...
+[  141.388260] libprocessgroup: Successfully killed process cgroup uid 1000 pid 429 in 58ms
+[  141.447722] init: Sending signal 9 to service 'surfaceflinger' (pid 418) process group...
+[  141.596000] libprocessgroup: Successfully killed process cgroup uid 1000 pid 418 in 146ms
+[  141.643417] init: Command 'restart surfaceflinger' action=onrestart (<Service 'vendor.gralloc-2-0' onrestart>:1) took 196ms and succeeded
+[  142.234087] audit: audit_lost=1273 audit_rate_limit=5 audit_backlog_limit=64
+[  142.236055] audit: rate limit exceeded
+[  147.776801] init: starting service 'surfaceflinger'...
+[  147.803711] init: Created socket '/dev/socket/netd', mode 660, user 0, group 1000
+[  148.805195] init: Created socket '/dev/socket/dnsproxyd', mode 660, user 0, group 3003
+[  149.563365] init: Created socket '/dev/socket/mdns', mode 660, user 0, group 1000
+[  150.271482] init: Failed to bind socket 'pdx/system/vr/display/client': No such file or directory
+[  150.298404] init: Created socket '/dev/socket/fwmarkd', mode 660, user 0, group 3003
+[  150.432641] init: starting service 'wificond'...
+[  150.616387] init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+[  150.996010] init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+[  151.145346] init: starting service 'vendor.audio-hal-4-0'...
+[  151.362533] audit: audit_lost=1300 audit_rate_limit=5 audit_backlog_limit=64
+[  151.362926] audit: rate limit exceeded
+[  152.567091] audit: audit_lost=1319 audit_rate_limit=5 audit_backlog_limit=64
+[  152.567498] audit: rate limit exceeded
+qemu-system-aarch64: terminating on signal 15 from pid 46468 (timeout)
