@@ -1,0 +1,4 @@
+bin.deb: OK
+src.xz: OK
+op.deb: OK
+q11.deb: OK

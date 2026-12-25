@@ -1,0 +1,2 @@
+4778 blocks
+qemu-system-aarch64: -device emmc,drive=em: Parameter 'driver' expects a pluggable device type

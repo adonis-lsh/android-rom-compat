@@ -1,0 +1,218 @@
+cache/tfa/data.ZeES4Y: recovering journal
+cache/tfa/data.ZeES4Y: clean, 1008/96000 files, 25301/384000 blocks
+9253 blocks
+NOTICE:  Booting Trusted Firmware
+NOTICE:  BL1: v2.12.1(release):acf2c11
+NOTICE:  BL1: Built : 18:03:56, Dec 25 2026
+NOTICE:  BL1: Booting BL2
+NOTICE:  BL2: v2.12.1(release):acf2c11
+NOTICE:  BL2: Built : 18:03:58, Dec 25 2026
+NOTICE:  BL1: Booting BL31
+NOTICE:  BL31: v2.12.1(release):acf2c11
+NOTICE:  BL31: Built : 18:04:00, Dec 25 2026
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd070]
+[    0.000000] Linux version 5.10.0-32-arm64 (debian-kernel@lists.debian.org) (gcc-10 (Debian 10.2.1-6) 10.2.1 20210110, GNU ld (GNU Binutils for Debian) 2.35.2) #1 SMP Debian 5.10.223-1 (2024-08-10)
+[    0.000000] random: crng init done
+[    0.000000] Machine model: linux,dummy-virt
+[    0.000000] earlycon: pl11 at MMIO 0x0000000009000000 (options '')
+[    0.000000] printk: bootconsole [pl11] enabled
+[    0.000000] efi: UEFI not found.
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x000000000e000000-0x00000000bfffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0xbfbf1b00-0xbfbf3fff]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x000000000e000000-0x00000000bfffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x000000000e000000-0x000000000e0fffff]
+[    0.000000]   node   0: [mem 0x000000000e100000-0x000000000effffff]
+[    0.000000]   node   0: [mem 0x0000000040000000-0x0000000041ffffff]
+[    0.000000]   node   0: [mem 0x0000000042000000-0x00000000421fffff]
+[    0.000000]   node   0: [mem 0x0000000042200000-0x00000000bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x000000000e000000-0x00000000bfffffff]
+[    0.000000] cma: Reserved 64 MiB at 0x00000000b8000000
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.5
+[    0.000000] percpu: Embedded 33 pages/cpu s95576 r8192 d31400 u135168
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: ARM erratum 832075
+[    0.000000] CPU features: detected: GIC system register CPU interface
+[    0.000000] CPU features: detected: ARM erratum 834220
+[    0.000000] CPU features: detected: EL2 vector hardening
+[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000] CPU features: detected: Spectre-v2
+[    0.000000] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: detected: ARM erratum 1742098
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 520128
+[    0.000000] Policy zone: DMA
+[    0.000000] Kernel command line: androidboot.hardware=virtlab console=ttyAMA0 earlycon=pl011,0x9000000 panic=1 security=selinux lsm=capability,selinux
+[    0.000000] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000] mem auto-init: stack:off, heap alloc:on, heap free:off
+[    0.000000] Memory: 1015476K/2113536K available (11712K kernel code, 2440K rwdata, 7104K rodata, 5440K init, 597K bss, 106164K reserved, 65536K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000] ftrace: allocating 38777 entries in 152 pages
+[    0.000000] ftrace: allocated 152 pages with 3 groups
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=256 to nr_cpu_ids=2.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: 256 SPIs implemented
+[    0.000000] GICv3: 0 Extended SPIs implemented
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: 16 PPIs implemented
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x00000000080a0000
+[    0.000000] ITS [mem 0x08080000-0x0809ffff]
+[    0.000000] ITS@0x0000000008080000: allocated 8192 Devices @42580000 (indirect, esz 8, psz 64K, shr 1)
+[    0.000000] ITS@0x0000000008080000: allocated 8192 Interrupt Collections @42590000 (flat, esz 8, psz 64K, shr 1)
+[    0.000000] GICv3: using LPI property table @0x00000000425a0000
+[    0.000000] GICv3: CPU0: using allocated LPI pending table @0x00000000425b0000
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000193] sched_clock: 56 bits at 62MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.008892] Console: colour dummy device 80x25
+[    0.011824] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.012313] pid_max: default: 32768 minimum: 301
+[    0.013817] LSM: Security Framework initializing
+[    0.014052] LSM: security= is ignored because it is superseded by lsm=
+[    0.015447] SELinux:  Initializing.
+[    0.016893] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.017137] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.055255] /cpus/cpu-map: empty cluster
+[    0.065855] rcu: Hierarchical SRCU implementation.
+[    0.071695] Platform MSI: its@8080000 domain created
+[    0.072467] PCI/MSI: /intc@8000000/its@8080000 domain created
+[    0.072892] fsl-mc MSI: its@8080000 domain created
+[    0.074448] EFI services will not be available.
+[    0.077812] smp: Bringing up secondary CPUs ...
+[    0.084963] Detected PIPT I-cache on CPU1
+[    0.085848] GICv3: CPU1: found redistributor 1 region 0:0x00000000080c0000
+[    0.086012] GICv3: CPU1: using allocated LPI pending table @0x00000000425c0000
+[    0.086387] CPU1: Booted secondary processor 0x0000000001 [0x411fd070]
+[    0.089969] smp: Brought up 1 node, 2 CPUs
+[    0.090720] SMP: Total of 2 processors activated.
+[    0.090859] CPU features: detected: 32-bit EL0 Support
+[    0.090982] CPU features: detected: CRC32 instructions
+[    0.091626] CPU features: detected: 32-bit EL1 Support
+[    0.214280] CPU: All CPU(s) started at EL1
+[    0.217301] alternatives: patching kernel code
+[    0.301377] node 0 deferred pages initialised in 64ms
+[    0.310906] devtmpfs: initialized
+[    0.323246] KASLR enabled
+[    0.324774] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.325094] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.333240] pinctrl core: initialized pinctrl subsystem
+[    0.342821] DMI not present or invalid.
+[    0.351378] NET: Registered protocol family 16
+[    0.363288] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[    0.364367] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.364818] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.365240] audit: initializing netlink subsys (disabled)
+[    0.368067] audit: type=2000 audit(0.332:1): state=initialized audit_enabled=0 res=1
+[    0.373350] thermal_sys: Registered thermal governor 'fair_share'
+[    0.373400] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.373773] thermal_sys: Registered thermal governor 'step_wise'
+[    0.373867] thermal_sys: Registered thermal governor 'user_space'
+[    0.373957] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.375289] cpuidle: using governor ladder
+[    0.375761] cpuidle: using governor menu
+[    0.376833] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.377681] ASID allocator initialised with 32768 entries
+[    0.379628] Serial: AMBA PL011 UART driver
+[    0.405793] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 47, base_baud = 0) is a PL011 rev1
+[    0.407768] printk: console [ttyAMA0] enabled
+[    0.407768] printk: console [ttyAMA0] enabled
+[    0.408288] printk: bootconsole [pl11] disabled
+[    0.408288] printk: bootconsole [pl11] disabled
+[    0.443389] HugeTLB registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.443586] HugeTLB registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.443679] HugeTLB registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.443769] HugeTLB registered 64.0 KiB page size, pre-allocated 0 pages
+[    0.857515] ACPI: Interpreter disabled.
+[    0.858753] iommu: Default domain type: Translated
+[    0.859838] vgaarb: loaded
+[    0.861233] EDAC MC: Ver: 3.0.0
+[    0.872150] NetLabel: Initializing
+[    0.872415] NetLabel:  domain hash size = 128
+[    0.872593] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.873471] NetLabel:  unlabeled traffic allowed by default
+[    0.877649] clocksource: Switched to clocksource arch_sys_counter
+[    0.966682] VFS: Disk quotas dquot_6.6.0
+[    0.967025] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.970197] pnp: PnP ACPI: disabled
+[    1.003194] NET: Registered protocol family 2
+[    1.005304] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    1.013094] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    1.013734] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.014210] TCP bind hash table entries: 16384 (order: 6, 262144 bytes, linear)
+[    1.014545] TCP: Hash tables configured (established 16384 bind 16384)
+[    1.015759] UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.016387] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.018463] NET: Registered protocol family 1
+[    1.018818] NET: Registered protocol family 44
+[    1.019035] PCI: CLS 0 bytes, default 64
+[    1.023047] Trying to unpack rootfs image as initramfs...
+[    1.044940] Internal error: synchronous external abort: ffffffff96000050 [#1] SMP
+[    1.045264] Modules linked in:
+[    1.045576] CPU: 1 PID: 1 Comm: swapper/0 Not tainted 5.10.0-32-arm64 #1 Debian 5.10.223-1
+[    1.045697] Hardware name: linux,dummy-virt (DT)
+[    1.045877] pstate: 20000005 (nzCv daif -PAN -UAO -TCO BTYPE=--)
+[    1.046409] pc : clear_page+0x14/0x48
+[    1.046507] lr : kernel_init_free_pages+0x6c/0x9c
+[    1.046582] sp : ffff80001002b470
+[    1.046648] x29: ffff80001002b470 x28: ffff4e60bfbf1b00
+[    1.046756] x27: ffff4e60bfbf1b00 x26: ffff4e60bfbf1b00
+[    1.046836] x25: 0000000000000000 x24: ffffb83d9cfdad00
+[    1.046915] x23: 0000000000000001 x22: ffff000000000000
+[    1.046994] x21: 0000013980380040 x20: ffff4e604262cc40
+[    1.047072] x19: 0000013980380000 x18: 0000000000000001
+[    1.047152] x17: 00000000af968812 x16: ffffb83d9d1b1aa0
+[    1.047232] x15: 0000000000000030 x14: 1a9f07e07100bc1f
+[    1.047311] x13: b94002a0361ffa78 x12: 54002ce0eb1502df
+[    1.047496] x11: f9547ffaaa1b03f5 x10: f9547bf935ffecb4
+[    1.047606] x9 : ffffb83d9bad7324 x8 : 0000000000000000
+[    1.047687] x7 : 0000000000000001 x6 : 0000000000000004
+[    1.047766] x5 : 000000000000fffd x4 : 0000000000000001
+[    1.047845] x3 : 0000000000000881 x2 : 0000000000000004
+[    1.047923] x1 : 0000000000000040 x0 : ffff4e600e000000
+[    1.048449] Call trace:
+[    1.048712]  clear_page+0x14/0x48
+[    1.048787]  prep_new_page+0x64/0xe0
+[    1.048843]  get_page_from_freelist+0x1694/0x1aa4
+[    1.048911]  __alloc_pages_nodemask+0x174/0xefc
+[    1.048980]  alloc_page_interleave+0x24/0x94
+[    1.049042]  alloc_pages_vma+0x148/0x240
+[    1.049103]  shmem_alloc_page+0xbc/0x110
+[    1.049162]  shmem_alloc_and_acct_page+0x128/0x1f4
+[    1.049274]  shmem_getpage_gfp+0x130/0x9fc
+[    1.049368]  shmem_write_begin+0x4c/0x80
+[    1.049431]  generic_perform_write+0xb4/0x1d0
+[    1.049495]  __generic_file_write_iter+0x10c/0x1f4
+[    1.049564]  generic_file_write_iter+0x80/0xdc
+[    1.049718]  __kernel_write+0x104/0x2c0
+[    1.049780]  kernel_write+0x90/0x170
+[    1.049862]  xwrite.constprop.0+0x54/0xa4
+[    1.049923]  do_copy+0x58/0x10c
+[    1.049973]  write_buffer+0x40/0x60
+[    1.050028]  unpack_to_rootfs+0xf8/0x2bc
+[    1.050087]  populate_rootfs+0x74/0x138
+[    1.050231]  do_one_initcall+0x4c/0x270
+[    1.050293]  kernel_init_freeable+0x2b0/0x328
+[    1.050383]  kernel_init+0x1c/0x128
+[    1.050438]  ret_from_fork+0x10/0x34
+[    1.050659] Code: 37200121 12000c21 d2800082 9ac12041 (d50b7420)
+[    1.051373] ---[ end trace 7a9bfe09c02814dc ]---
+[    1.052548] Kernel panic - not syncing: Attempted to kill init! exitcode=0x0000000b
+[    1.052750] SMP: stopping secondary CPUs
+[    1.053685] Rebooting in 1 seconds..
+ERROR:   QEMU System Reset: with GPIO.

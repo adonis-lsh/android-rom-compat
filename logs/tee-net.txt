@@ -1,0 +1,524 @@
+cache/tfa/data.CWfPEj: recovering journal
+cache/tfa/data.CWfPEj: clean, 1008/96000 files, 25301/384000 blocks
+11055 blocks
+NOTICE:  Booting Trusted Firmware
+NOTICE:  BL1: v2.12.1(release):acf2c11
+NOTICE:  BL1: Built : 18:03:56, Dec 25 2026
+NOTICE:  BL1: Booting BL2
+NOTICE:  BL2: v2.12.1(release):acf2c11
+NOTICE:  BL2: Built : 18:03:58, Dec 25 2026
+NOTICE:  BL1: Booting BL31
+NOTICE:  BL31: v2.12.1(release):acf2c11
+NOTICE:  BL31: Built : 18:04:00, Dec 25 2026
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd070]
+[    0.000000] Linux version 5.10.0-32-arm64 (debian-kernel@lists.debian.org) (gcc-10 (Debian 10.2.1-6) 10.2.1 20210110, GNU ld (GNU Binutils for Debian) 2.35.2) #1 SMP Debian 5.10.223-1 (2024-08-10)
+[    0.000000] random: crng init done
+[    0.000000] Machine model: linux,dummy-virt
+[    0.000000] earlycon: pl11 at MMIO 0x0000000009000000 (options '')
+[    0.000000] printk: bootconsole [pl11] enabled
+[    0.000000] efi: UEFI not found.
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0xbfbf3b00-0xbfbf5fff]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x0000000041ffffff]
+[    0.000000]   node   0: [mem 0x0000000042000000-0x00000000421fffff]
+[    0.000000]   node   0: [mem 0x0000000042200000-0x00000000bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] cma: Reserved 64 MiB at 0x00000000b9000000
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.5
+[    0.000000] percpu: Embedded 33 pages/cpu s95576 r8192 d31400 u135168
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: ARM erratum 832075
+[    0.000000] CPU features: detected: GIC system register CPU interface
+[    0.000000] CPU features: detected: ARM erratum 834220
+[    0.000000] CPU features: detected: EL2 vector hardening
+[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000] CPU features: detected: Spectre-v2
+[    0.000000] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: detected: ARM erratum 1742098
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 516096
+[    0.000000] Policy zone: DMA
+[    0.000000] Kernel command line: androidboot.hardware=virtlab console=ttyAMA0 earlycon=pl011,0x9000000 panic=1 security=selinux lsm=capability,selinux
+[    0.000000] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000] mem auto-init: stack:off, heap alloc:on, heap free:off
+[    0.000000] Memory: 1013552K/2097152K available (11712K kernel code, 2440K rwdata, 7104K rodata, 5440K init, 597K bss, 75308K reserved, 65536K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000] ftrace: allocating 38777 entries in 152 pages
+[    0.000000] ftrace: allocated 152 pages with 3 groups
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=256 to nr_cpu_ids=2.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: 256 SPIs implemented
+[    0.000000] GICv3: 0 Extended SPIs implemented
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: 16 PPIs implemented
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x00000000080a0000
+[    0.000000] ITS [mem 0x08080000-0x0809ffff]
+[    0.000000] ITS@0x0000000008080000: allocated 8192 Devices @42580000 (indirect, esz 8, psz 64K, shr 1)
+[    0.000000] ITS@0x0000000008080000: allocated 8192 Interrupt Collections @42590000 (flat, esz 8, psz 64K, shr 1)
+[    0.000000] GICv3: using LPI property table @0x00000000425a0000
+[    0.000000] GICv3: CPU0: using allocated LPI pending table @0x00000000425b0000
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000288] sched_clock: 56 bits at 62MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.010283] Console: colour dummy device 80x25
+[    0.013643] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.014150] pid_max: default: 32768 minimum: 301
+[    0.016236] LSM: Security Framework initializing
+[    0.016540] LSM: security= is ignored because it is superseded by lsm=
+[    0.017676] SELinux:  Initializing.
+[    0.019271] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.019550] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.074459] /cpus/cpu-map: empty cluster
+[    0.087223] rcu: Hierarchical SRCU implementation.
+[    0.094365] Platform MSI: its@8080000 domain created
+[    0.095453] PCI/MSI: /intc@8000000/its@8080000 domain created
+[    0.095944] fsl-mc MSI: its@8080000 domain created
+[    0.097542] EFI services will not be available.
+[    0.101871] smp: Bringing up secondary CPUs ...
+[    0.115145] Detected PIPT I-cache on CPU1
+[    0.116417] GICv3: CPU1: found redistributor 1 region 0:0x00000000080c0000
+[    0.120972] GICv3: CPU1: using allocated LPI pending table @0x00000000425c0000
+[    0.121723] CPU1: Booted secondary processor 0x0000000001 [0x411fd070]
+[    0.129331] smp: Brought up 1 node, 2 CPUs
+[    0.130440] SMP: Total of 2 processors activated.
+[    0.130653] CPU features: detected: 32-bit EL0 Support
+[    0.130869] CPU features: detected: CRC32 instructions
+[    0.131084] CPU features: detected: 32-bit EL1 Support
+[    0.200464] CPU: All CPU(s) started at EL1
+[    0.212902] alternatives: patching kernel code
+[    0.333141] node 0 deferred pages initialised in 76ms
+[    0.393014] devtmpfs: initialized
+[    0.425561] KASLR enabled
+[    0.426892] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.427228] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.433617] pinctrl core: initialized pinctrl subsystem
+[    0.444120] DMI not present or invalid.
+[    0.451921] NET: Registered protocol family 16
+[    0.481317] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[    0.481938] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.482388] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.482813] audit: initializing netlink subsys (disabled)
+[    0.493184] audit: type=2000 audit(0.348:1): state=initialized audit_enabled=0 res=1
+[    0.495897] thermal_sys: Registered thermal governor 'fair_share'
+[    0.495942] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.496093] thermal_sys: Registered thermal governor 'step_wise'
+[    0.496180] thermal_sys: Registered thermal governor 'user_space'
+[    0.496269] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.497556] cpuidle: using governor ladder
+[    0.498021] cpuidle: using governor menu
+[    0.498829] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.504931] ASID allocator initialised with 32768 entries
+[    0.506865] Serial: AMBA PL011 UART driver
+[    0.541489] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 47, base_baud = 0) is a PL011 rev1
+[    0.542924] printk: console [ttyAMA0] enabled
+[    0.542924] printk: console [ttyAMA0] enabled
+[    0.543439] printk: bootconsole [pl11] disabled
+[    0.543439] printk: bootconsole [pl11] disabled
+[    0.685824] HugeTLB registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.686000] HugeTLB registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.686128] HugeTLB registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.686217] HugeTLB registered 64.0 KiB page size, pre-allocated 0 pages
+[    1.771724] ACPI: Interpreter disabled.
+[    1.774762] iommu: Default domain type: Translated
+[    1.789098] vgaarb: loaded
+[    1.791693] EDAC MC: Ver: 3.0.0
+[    1.851271] NetLabel: Initializing
+[    1.851513] NetLabel:  domain hash size = 128
+[    1.851625] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    1.869012] NetLabel:  unlabeled traffic allowed by default
+[    1.922427] clocksource: Switched to clocksource arch_sys_counter
+[    2.080872] VFS: Disk quotas dquot_6.6.0
+[    2.081637] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    2.086641] pnp: PnP ACPI: disabled
+[    2.768768] NET: Registered protocol family 2
+[    2.770954] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    2.787333] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    2.788221] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    2.791011] TCP bind hash table entries: 16384 (order: 6, 262144 bytes, linear)
+[    2.791574] TCP: Hash tables configured (established 16384 bind 16384)
+[    2.793684] UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    2.794250] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    2.796942] NET: Registered protocol family 1
+[    2.797763] NET: Registered protocol family 44
+[    2.798179] PCI: CLS 0 bytes, default 64
+[    2.807526] Trying to unpack rootfs image as initramfs...
+[    2.884180] Freeing initrd memory: 5524K
+[    2.901743] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    2.902894] kvm [1]: HYP mode not available
+[    2.934389] Initialise system trusted keyrings
+[    2.937862] Key type blacklist registered
+[    2.941671] workingset: timestamp_bits=42 max_order=19 bucket_order=0
+[    2.974149] zbud: loaded
+[    2.982821] integrity: Platform Keyring initialized
+[    2.983194] Key type asymmetric registered
+[    2.983453] Asymmetric key parser 'x509' registered
+[    2.983867] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 249)
+[    3.001856] io scheduler mq-deadline registered
+[    3.021421] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[    3.023205] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[    3.024413] pci-host-generic 4010000000.pcie:       IO 0x003eff0000..0x003effffff -> 0x0000000000
+[    3.025529] pci-host-generic 4010000000.pcie:      MEM 0x0010000000..0x003efeffff -> 0x0010000000
+[    3.025836] pci-host-generic 4010000000.pcie:      MEM 0x8000000000..0xffffffffff -> 0x8000000000
+[    3.027436] pci-host-generic 4010000000.pcie: ECAM at [mem 0x4010000000-0x401fffffff] for [bus 00-ff]
+[    3.029265] pci-host-generic 4010000000.pcie: PCI host bridge to bus 0000:00
+[    3.029600] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    3.029792] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    3.029940] pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff]
+[    3.030033] pci_bus 0000:00: root bus resource [mem 0x8000000000-0xffffffffff]
+[    3.031985] pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000
+[    3.036785] pci 0000:00:01.0: [1b36:0007] type 00 class 0x080501
+[    3.037449] pci 0000:00:01.0: reg 0x10: [mem 0x00000000-0x000000ff]
+[    3.038248] pci 0000:00:02.0: [1af4:1000] type 00 class 0x020000
+[    3.038478] pci 0000:00:02.0: reg 0x10: [io  0x0000-0x001f]
+[    3.038628] pci 0000:00:02.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    3.038932] pci 0000:00:02.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    3.039651] pci 0000:00:03.0: [1af4:1001] type 00 class 0x010000
+[    3.039813] pci 0000:00:03.0: reg 0x10: [io  0x0000-0x007f]
+[    3.039937] pci 0000:00:03.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    3.040113] pci 0000:00:03.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    3.040772] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000
+[    3.041225] pci 0000:00:04.0: reg 0x10: [io  0x0000-0x007f]
+[    3.041377] pci 0000:00:04.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    3.041534] pci 0000:00:04.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    3.042178] pci 0000:00:05.0: [1af4:1001] type 00 class 0x010000
+[    3.042354] pci 0000:00:05.0: reg 0x10: [io  0x0000-0x007f]
+[    3.042494] pci 0000:00:05.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    3.042662] pci 0000:00:05.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    3.050138] pci 0000:00:02.0: BAR 4: assigned [mem 0x8000000000-0x8000003fff 64bit pref]
+[    3.050738] pci 0000:00:03.0: BAR 4: assigned [mem 0x8000004000-0x8000007fff 64bit pref]
+[    3.050909] pci 0000:00:04.0: BAR 4: assigned [mem 0x8000008000-0x800000bfff 64bit pref]
+[    3.051029] pci 0000:00:05.0: BAR 4: assigned [mem 0x800000c000-0x800000ffff 64bit pref]
+[    3.051210] pci 0000:00:02.0: BAR 1: assigned [mem 0x10000000-0x10000fff]
+[    3.051312] pci 0000:00:03.0: BAR 1: assigned [mem 0x10001000-0x10001fff]
+[    3.051406] pci 0000:00:04.0: BAR 1: assigned [mem 0x10002000-0x10002fff]
+[    3.051638] pci 0000:00:05.0: BAR 1: assigned [mem 0x10003000-0x10003fff]
+[    3.051734] pci 0000:00:01.0: BAR 0: assigned [mem 0x10004000-0x100040ff]
+[    3.051846] pci 0000:00:03.0: BAR 0: assigned [io  0x1000-0x107f]
+[    3.051950] pci 0000:00:04.0: BAR 0: assigned [io  0x1080-0x10ff]
+[    3.052034] pci 0000:00:05.0: BAR 0: assigned [io  0x1100-0x117f]
+[    3.052148] pci 0000:00:02.0: BAR 0: assigned [io  0x1180-0x119f]
+[    3.121918] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    3.171778] Serial: AMBA driver
+[    3.181695] msm_serial: driver initialized
+[    3.185212] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    3.216860] mousedev: PS/2 mouse device common for all mice
+[    3.239571] rtc-pl031 9010000.pl031: registered as rtc0
+[    3.240844] rtc-pl031 9010000.pl031: setting system clock to 2026-12-25T18:07:28 UTC (1798222048)
+[    3.273201] ledtrig-cpu: registered to indicate activity on CPUs
+[    3.274837] SMCCC: SOC_ID: ARCH_SOC_ID not implemented, skipping ....
+[    3.280161] NET: Registered protocol family 10
+[    3.429378] hrtimer: interrupt took 20321424 ns
+[    3.541298] Segment Routing with IPv6
+[    3.542248] mip6: Mobile IPv6
+[    3.542634] NET: Registered protocol family 17
+[    3.569359] mpls_gso: MPLS GSO support
+[    3.594080] registered taskstats version 1
+[    3.594525] Loading compiled-in X.509 certificates
+[    3.776316] Loaded X.509 cert 'Debian Secure Boot CA: 6ccece7e4c6c0d1f6149f3dd27dfcc5cbb419ea1'
+[    3.777697] Loaded X.509 cert 'Debian Secure Boot Signer 2022 - linux: 14011249c2675ea8e5148542202005810584b25f'
+[    3.779093] zswap: loaded using pool lzo/zbud
+[    3.798910] Key type .fscrypt registered
+[    3.799100] Key type fscrypt-provisioning registered
+[    3.807447] clk: Disabling unused clocks
+[    3.811558] uart-pl011 9000000.pl011: no DMA platform data
+[    3.883248] Freeing unused kernel memory: 5440K
+[    3.953755] Checked W+X mappings: passed, no W+X pages found
+[    3.954255] Run /init as init process
+loaded cqhci
+[    4.422768] sdhci: Secure Digital Host Controller Interface driver
+[    4.423103] sdhci: Copyright(c) Pierre Ossman
+loaded sdhci
+[    4.471593] sdhci-pci 0000:00:01.0: SDHCI controller found [1b36:0007] (rev 0)
+[    4.472764] sdhci-pci 0000:00:01.0: enabling device (0000 -> 0002)
+[    4.527425] mmc0: SDHCI controller on PCI [0000:00:01.0] using ADMA
+loaded sdhci-pci
+loaded tee
+[    4.679058] optee: probing for conduit method.
+[    4.682106] optee: revision 4.5
+[    4.699882] optee: dynamic shared memory is enabled
+[    4.732312] optee: initialized driver
+loaded optee
+[    4.894389] mmc0: new high speed MMC card at address 0001
+[    4.909796] mmcblk0: mmc0:0001 QEMU!! 512 MiB
+[    4.917607] mmcblk0rpmb: mmc0:0001 QEMU!! partition 3 4.00 MiB, chardev (244:0)
+major minor  #blocks  name
+
+ 179        0     524288 mmcblk0
+brw-------    1 0        0         179,   0 Dec 25 18:07 /dev/mmcblk0
+crw-------    1 0        0         244,   0 Dec 25 18:07 /dev/mmcblk0rpmb
+absent /dev/block/mmcblk0rpmb
+crw-------    1 0        0         243,   0 Dec 25 18:07 /dev/tee0
+crw-------    1 0        0         243,  16 Dec 25 18:07 /dev/teepriv0
+absent /dev/trustzone
+absent /dev/tzmem
+MMC
+TEE_IOC_VERSION OP-TEE OK; TEE_IOC_SHM_ALLOC 4096 OK
+1+0 records in
+1+0 records out
+MMC media read OK
+insmod: can't insert '/libcrc32c.ko': unknown symbol in module, or unknown parameter
+cannot load libcrc32c
+[    8.579649] nf_conntrack: Unknown symbol crc32c (err -2)
+[    8.618771] nf_conntrack: Unknown symbol crc32c (err -2)
+insmod: can't insert '/nf_conntrack.ko': unknown symbol in module, or unknown parameter
+cannot load nf_conntrack
+[    8.677814] nf_nat: Unknown symbol nf_ct_ext_add (err -2)
+[    8.678311] nf_nat: Unknown symbol nf_ct_seqadj_set (err -2)
+[    8.678526] nf_nat: Unknown symbol nf_ct_helper_expectfn_unregister (err -2)
+[    8.678721] nf_nat: Unknown symbol nf_ct_extend_register (err -2)
+[    8.678897] nf_nat: Unknown symbol nf_ct_helper_expectfn_register (err -2)
+[    8.679266] nf_nat: Unknown symbol nf_ct_extend_unregister (err -2)
+[    8.679519] nf_nat: Unknown symbol nf_conntrack_tuple_taken (err -2)
+[    8.679706] nf_nat: Unknown symbol nf_ct_iterate_cleanup_net (err -2)
+[    8.680085] nf_nat: Unknown symbol nf_conntrack_htable_size (err -2)
+[    8.680270] nf_nat: Unknown symbol nf_conntrack_alter_reply (err -2)
+[    8.680515] nf_nat: Unknown symbol nf_ct_invert_tuple (err -2)
+[    8.681829] nf_nat: Unknown symbol nf_ct_iterate_destroy (err -2)
+[    8.682243] nf_nat: Unknown symbol crc32c (err -2)
+[    8.682471] nf_nat: Unknown symbol nf_ct_kill_acct (err -2)
+[    8.682628] nf_nat: Unknown symbol nf_ct_alloc_hashtable (err -2)
+[    8.710520] nf_nat: Unknown symbol nf_ct_ext_add (err -2)
+[    8.710906] nf_nat: Unknown symbol nf_ct_seqadj_set (err -2)
+[    8.711139] nf_nat: Unknown symbol nf_ct_helper_expectfn_unregister (err -2)
+[    8.711342] nf_nat: Unknown symbol nf_ct_extend_register (err -2)
+[    8.711566] nf_nat: Unknown symbol nf_ct_helper_expectfn_register (err -2)
+[    8.711739] nf_nat: Unknown symbol nf_ct_extend_unregister (err -2)
+[    8.711981] nf_nat: Unknown symbol nf_conntrack_tuple_taken (err -2)
+[    8.712181] nf_nat: Unknown symbol nf_ct_iterate_cleanup_net (err -2)
+[    8.712417] nf_nat: Unknown symbol nf_conntrack_htable_size (err -2)
+[    8.712754] nf_nat: Unknown symbol nf_conntrack_alter_reply (err -2)
+[    8.713880] nf_nat: Unknown symbol nf_ct_invert_tuple (err -2)
+[    8.714157] nf_nat: Unknown symbol nf_ct_iterate_destroy (err -2)
+[    8.714344] nf_nat: Unknown symbol crc32c (err -2)
+[    8.714543] nf_nat: Unknown symbol nf_ct_kill_acct (err -2)
+[    8.714702] nf_nat: Unknown symbol nf_ct_alloc_hashtable (err -2)
+insmod: can't insert '/nf_nat.ko': unknown symbol in module, or unknown parameter
+cannot load nf_nat
+[    8.752209] iptable_nat: Unknown symbol nf_nat_ipv4_register_fn (err -2)
+[    8.772929] iptable_nat: Unknown symbol nf_nat_ipv4_unregister_fn (err -2)
+[    8.797620] iptable_nat: Unknown symbol nf_nat_ipv4_register_fn (err -2)
+[    8.798578] iptable_nat: Unknown symbol nf_nat_ipv4_unregister_fn (err -2)
+insmod: can't insert '/iptable_nat.ko': unknown symbol in module, or unknown parameter
+cannot load iptable_nat
+[    8.832070] ip6table_nat: Unknown symbol nf_nat_ipv6_unregister_fn (err -2)
+[    8.832543] ip6table_nat: Unknown symbol nf_nat_ipv6_register_fn (err -2)
+[    8.854415] ip6table_nat: Unknown symbol nf_nat_ipv6_unregister_fn (err -2)
+[    8.854896] ip6table_nat: Unknown symbol nf_nat_ipv6_register_fn (err -2)
+insmod: can't insert '/ip6table_nat.ko': unknown symbol in module, or unknown parameter
+cannot load ip6table_nat
+[    8.906259] xt_conntrack: Unknown symbol nf_ct_netns_get (err -2)
+[    8.906802] xt_conntrack: Unknown symbol nf_ct_netns_put (err -2)
+[    8.921653] xt_conntrack: Unknown symbol nf_ct_netns_get (err -2)
+[    8.922296] xt_conntrack: Unknown symbol nf_ct_netns_put (err -2)
+insmod: can't insert '/xt_conntrack.ko': unknown symbol in module, or unknown parameter
+cannot load xt_conntrack
+[    9.082125] xt_state: Unknown symbol nf_ct_netns_get (err -2)
+[    9.082469] xt_state: Unknown symbol nf_ct_netns_put (err -2)
+[    9.120282] xt_state: Unknown symbol nf_ct_netns_get (err -2)
+[    9.120701] xt_state: Unknown symbol nf_ct_netns_put (err -2)
+insmod: can't insert '/xt_state.ko': unknown symbol in module, or unknown parameter
+cannot load xt_state
+[    9.168600] xt_connmark: Unknown symbol nf_ct_netns_get (err -2)
+[    9.169537] xt_connmark: Unknown symbol nf_ct_netns_put (err -2)
+[    9.206409] xt_connmark: Unknown symbol nf_ct_netns_get (err -2)
+[    9.206768] xt_connmark: Unknown symbol nf_ct_netns_put (err -2)
+insmod: can't insert '/xt_connmark.ko': unknown symbol in module, or unknown parameter
+cannot load xt_connmark
+[    9.398696] xt_nat: Unknown symbol nf_ct_netns_get (err -2)
+[    9.398906] xt_nat: Unknown symbol nf_nat_setup_info (err -2)
+[    9.399671] xt_nat: Unknown symbol nf_ct_netns_put (err -2)
+[    9.420855] xt_nat: Unknown symbol nf_ct_netns_get (err -2)
+[    9.421559] xt_nat: Unknown symbol nf_nat_setup_info (err -2)
+[    9.421722] xt_nat: Unknown symbol nf_ct_netns_put (err -2)
+insmod: can't insert '/xt_nat.ko': unknown symbol in module, or unknown parameter
+cannot load xt_nat
+[    9.456210] xt_REDIRECT: Unknown symbol nf_nat_redirect_ipv4 (err -2)
+[    9.456430] xt_REDIRECT: Unknown symbol nf_ct_netns_get (err -2)
+[    9.456601] xt_REDIRECT: Unknown symbol nf_nat_redirect_ipv6 (err -2)
+[    9.457363] xt_REDIRECT: Unknown symbol nf_ct_netns_put (err -2)
+[    9.480496] xt_REDIRECT: Unknown symbol nf_nat_redirect_ipv4 (err -2)
+[    9.480865] xt_REDIRECT: Unknown symbol nf_ct_netns_get (err -2)
+[    9.482097] xt_REDIRECT: Unknown symbol nf_nat_redirect_ipv6 (err -2)
+[    9.482304] xt_REDIRECT: Unknown symbol nf_ct_netns_put (err -2)
+insmod: can't insert '/xt_REDIRECT.ko': unknown symbol in module, or unknown parameter
+cannot load xt_REDIRECT
+[    9.590050] xt_MASQUERADE: Unknown symbol nf_ct_netns_get (err -2)
+[    9.590378] xt_MASQUERADE: Unknown symbol nf_nat_masquerade_inet_register_notifiers (err -2)
+[    9.590688] xt_MASQUERADE: Unknown symbol nf_nat_masquerade_ipv6 (err -2)
+[    9.590879] xt_MASQUERADE: Unknown symbol nf_nat_masquerade_inet_unregister_notifiers (err -2)
+[    9.591159] xt_MASQUERADE: Unknown symbol nf_nat_masquerade_ipv4 (err -2)
+[    9.591352] xt_MASQUERADE: Unknown symbol nf_ct_netns_put (err -2)
+[    9.614163] xt_MASQUERADE: Unknown symbol nf_ct_netns_get (err -2)
+[    9.614505] xt_MASQUERADE: Unknown symbol nf_nat_masquerade_inet_register_notifiers (err -2)
+[    9.614845] xt_MASQUERADE: Unknown symbol nf_nat_masquerade_ipv6 (err -2)
+[    9.615082] xt_MASQUERADE: Unknown symbol nf_nat_masquerade_inet_unregister_notifiers (err -2)
+[    9.615361] xt_MASQUERADE: Unknown symbol nf_nat_masquerade_ipv4 (err -2)
+[    9.615566] xt_MASQUERADE: Unknown symbol nf_ct_netns_put (err -2)
+insmod: can't insert '/xt_MASQUERADE.ko': unknown symbol in module, or unknown parameter
+cannot load xt_MASQUERADE
+mangle
+raw
+filter
+[    9.956821] virtio-pci 0000:00:02.0: enabling device (0000 -> 0003)
+[    9.970831] virtio-pci 0000:00:03.0: enabling device (0000 -> 0003)
+[    9.975138] virtio-pci 0000:00:04.0: enabling device (0000 -> 0003)
+[    9.984086] virtio-pci 0000:00:05.0: enabling device (0000 -> 0003)
+[   10.047779] virtio_blk virtio1: [vda] 6291456 512-byte logical blocks (3.22 GB/3.00 GiB)
+[   10.048271] vda: detected capacity change from 0 to 3221225472
+[   10.107670] virtio_blk virtio2: [vdb] 1048576 512-byte logical blocks (537 MB/512 MiB)
+[   10.107887] vdb: detected capacity change from 0 to 536870912
+[   10.144302] virtio_blk virtio3: [vdc] 3072000 512-byte logical blocks (1.57 GB/1.46 GiB)
+[   10.144555] vdc: detected capacity change from 0 to 1572864000
+[   10.524612] ashmem_linux: module is from the staging directory, the quality is unknown, you have been warned.
+[   10.530986] ashmem: initialized
+major minor  #blocks  name
+
+ 179        0     524288 mmcblk0
+ 254        0    3145728 vda
+ 254       16     524288 vdb
+ 254       32    1536000 vdc
+[   11.814997] EXT4-fs (vda): mounted filesystem without journal. Opts: noload
+[   11.874729] EXT4-fs (vdb): mounted filesystem without journal. Opts: noload
+ro.product.model=X10A
+[   12.550404] init: init first stage started!
+[   12.575823] init: Using Android DT directory /proc/device-tree/firmware/android/
+[   12.582677] init: First stage mount skipped (missing/incompatible fstab in device tree)
+[   12.583782] init: Skipped setting INIT_AVB_VERSION (not in recovery mode)
+[   12.588516] init: Loading SELinux policy
+[   12.697171] SELinux:  Class process2 not defined in policy.
+[   12.697426] SELinux:  Permission watch in class filesystem not defined in policy.
+[   12.697638] SELinux:  Permission watch in class file not defined in policy.
+[   12.697737] SELinux:  Permission watch_mount in class file not defined in policy.
+[   12.697833] SELinux:  Permission watch_sb in class file not defined in policy.
+[   12.697925] SELinux:  Permission watch_with_perm in class file not defined in policy.
+[   12.698053] SELinux:  Permission watch_reads in class file not defined in policy.
+[   12.698156] SELinux:  Permission watch in class dir not defined in policy.
+[   12.698244] SELinux:  Permission watch_mount in class dir not defined in policy.
+[   12.698337] SELinux:  Permission watch_sb in class dir not defined in policy.
+[   12.698429] SELinux:  Permission watch_with_perm in class dir not defined in policy.
+[   12.698527] SELinux:  Permission watch_reads in class dir not defined in policy.
+[   12.698630] SELinux:  Permission watch in class lnk_file not defined in policy.
+[   12.698723] SELinux:  Permission watch_mount in class lnk_file not defined in policy.
+[   12.698821] SELinux:  Permission watch_sb in class lnk_file not defined in policy.
+[   12.698917] SELinux:  Permission watch_with_perm in class lnk_file not defined in policy.
+[   12.699034] SELinux:  Permission watch_reads in class lnk_file not defined in policy.
+[   12.699138] SELinux:  Permission watch in class chr_file not defined in policy.
+[   12.699231] SELinux:  Permission watch_mount in class chr_file not defined in policy.
+[   12.699331] SELinux:  Permission watch_sb in class chr_file not defined in policy.
+[   12.699429] SELinux:  Permission watch_with_perm in class chr_file not defined in policy.
+[   12.699536] SELinux:  Permission watch_reads in class chr_file not defined in policy.
+[   12.699709] SELinux:  Permission watch in class blk_file not defined in policy.
+[   12.699835] SELinux:  Permission watch_mount in class blk_file not defined in policy.
+[   12.699935] SELinux:  Permission watch_sb in class blk_file not defined in policy.
+[   12.700053] SELinux:  Permission watch_with_perm in class blk_file not defined in policy.
+[   12.700157] SELinux:  Permission watch_reads in class blk_file not defined in policy.
+[   12.700263] SELinux:  Permission watch in class sock_file not defined in policy.
+[   12.700369] SELinux:  Permission watch_mount in class sock_file not defined in policy.
+[   12.700472] SELinux:  Permission watch_sb in class sock_file not defined in policy.
+[   12.700574] SELinux:  Permission watch_with_perm in class sock_file not defined in policy.
+[   12.700704] SELinux:  Permission watch_reads in class sock_file not defined in policy.
+[   12.700811] SELinux:  Permission watch in class fifo_file not defined in policy.
+[   12.700904] SELinux:  Permission watch_mount in class fifo_file not defined in policy.
+[   12.701321] SELinux:  Permission watch_sb in class fifo_file not defined in policy.
+[   12.701690] SELinux:  Permission watch_with_perm in class fifo_file not defined in policy.
+[   12.701797] SELinux:  Permission watch_reads in class fifo_file not defined in policy.
+[   12.702205] SELinux:  Permission perfmon in class capability2 not defined in policy.
+[   12.702310] SELinux:  Permission bpf in class capability2 not defined in policy.
+[   12.702404] SELinux:  Permission checkpoint_restore in class capability2 not defined in policy.
+[   12.702544] SELinux:  Permission perfmon in class cap2_userns not defined in policy.
+[   12.702756] SELinux:  Permission bpf in class cap2_userns not defined in policy.
+[   12.702906] SELinux:  Permission checkpoint_restore in class cap2_userns not defined in policy.
+[   12.703047] SELinux:  Permission name_connect in class sctp_socket not defined in policy.
+[   12.703150] SELinux:  Permission association in class sctp_socket not defined in policy.
+[   12.703388] SELinux:  Class infiniband_pkey not defined in policy.
+[   12.703473] SELinux:  Class infiniband_endport not defined in policy.
+[   12.703559] SELinux:  Class xdp_socket not defined in policy.
+[   12.703634] SELinux:  Class perf_event not defined in policy.
+[   12.703708] SELinux:  Class lockdown not defined in policy.
+[   12.703815] SELinux: the above unknown classes and permissions will be denied
+[   12.720123] SELinux:  policy capability network_peer_controls=1
+[   12.720300] SELinux:  policy capability open_perms=1
+[   12.720369] SELinux:  policy capability extended_socket_class=1
+[   12.720447] SELinux:  policy capability always_check_network=0
+[   12.720523] SELinux:  policy capability cgroup_seclabel=0
+[   12.720593] SELinux:  policy capability nnp_nosuid_transition=0
+[   12.720700] SELinux:  policy capability genfs_seclabel_symlinks=0
+[   12.720870] SELinux:  policy capability ioctl_skip_cloexec=0
+[   12.920877] audit: type=1403 audit(1798222058.172:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+[   12.925228] selinux: SELinux: Loaded policy from /vendor/etc/selinux/precompiled_sepolicy
+[   12.925228]
+[   12.933476] audit: type=1404 audit(1798222058.188:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+[   13.042088] selinux: SELinux: Loaded file_contexts
+[   13.042088]
+[   13.115630] init: init second stage started!
+[   13.708987] init: Using Android DT directory /proc/device-tree/firmware/android/
+[   13.791640] selinux: SELinux: Loaded file_contexts
+[   13.791640]
+[   13.792416] init: Running restorecon...
+[   13.850153] selinux: SELinux:  Could not stat /dev/block: No such file or directory.
+[   13.850153]
+[   13.883168] init: waitid failed: No child processes
+[   13.892361] init: Couldn't load property file '/system/ro.prop': open() failed: No such file or directory: No such file or directory
+[   13.895139] init: Couldn't load property file '/vendor/ro.prop': open() failed: No such file or directory: No such file or directory
+[   13.911775] init: PropSet [security.perf_harden]=[1] Done
+[   13.914995] init: PropSet [dalvik.vm.image-dex2oat-Xms]=[64m] Done
+[   14.814755] audit: type=1400 audit(1798222060.068:4): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   14.816626] audit: type=1400 audit(1798222060.072:5): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   14.837245] audit: type=1400 audit(1798222060.084:6): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   14.837859] audit: type=1400 audit(1798222060.084:7): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   14.902507] ueventd: ueventd started!
+[   14.939340] selinux: SELinux: Loaded file_contexts
+[   14.939340]
+[   14.941984] ueventd: Parsing file /ueventd.rc...
+[   14.973528] ueventd: Parsing file /vendor/ueventd.rc...
+[   14.978758] ueventd: Parsing file /odm/ueventd.rc...
+[   14.980207] ueventd: Unable to read config file '/odm/ueventd.rc': open() failed: No such file or directory
+[   14.982440] ueventd: Parsing file /ueventd.virtlab.rc...
+[   14.983287] ueventd: Unable to read config file '/ueventd.virtlab.rc': open() failed: No such file or directory
+[   14.998595] ueventd: [libfs_mgr]fs_mgr_read_fstab_dt(): failed to read fstab from dt
+[   17.174519] ueventd: Coldboot took 2.167 seconds
+[   17.243961] cgroup: Unknown subsys name 'schedtune'
+[   17.687458] EXT4-fs (vdc): Ignoring removed nomblk_io_submit option
+[   17.736726] EXT4-fs (vdc): mounted filesystem with ordered data mode. Opts: errors=remount-ro,nomblk_io_submit
+[   18.438652] audit: type=1400 audit(1798222063.696:8): avc:  denied  { read } for  pid=182 comm="e2fsck" name="vdc" dev="tmpfs" ino=350 scontext=u:r:fsck:s0 tcontext=u:object_r:block_device:s0 tclass=blk_file permissive=0
+[   18.440159] audit: type=1400 audit(1798222063.696:9): avc:  denied  { read write } for  pid=182 comm="e2fsck" name="vdc" dev="tmpfs" ino=350 scontext=u:r:fsck:s0 tcontext=u:object_r:block_device:s0 tclass=blk_file permissive=0
+[   18.456872] e2fsck: e2fsck 1.43.3 (04-Sep-2016)
+[   18.456872]
+[   18.457516] e2fsck: /system/bin/e2fsck: Permission denied while trying to open /dev/block/vdc
+[   18.457516]
+[   18.457742] e2fsck:
+[   18.457742]
+[   18.457859] e2fsck: You must have r/w access to the filesystem or be root
+[   18.457859]
+[   18.458108] e2fsck: e2fsck terminated by exit(8)
+[   18.458108]
+[   18.469948] init: [libfs_mgr]e2fsck returned status 0x800
+[   18.510082] EXT4-fs (vdc): mounted filesystem with ordered data mode. Opts: (null)
+[   18.511808] init: [libfs_mgr]__mount(source=/dev/block/vdc,target=/data,type=ext4)=0: Success
+[   18.524885] init: Parsing file /product/etc/init...
+[   18.526360] init: Unable to read config file '/product/etc/init': open() failed: No such file or directory
+[   18.526970] init: Parsing file /odm/etc/init...
+[   18.527475] init: Unable to read config file '/odm/etc/init': open() failed: No such file or directory
+[   18.531424] init: Command 'mount_all /vendor/etc/fstab.virtlab' action=fs (/vendor/etc/init/hw/init.virtlab.rc:2) took 906ms and succeeded
+[   18.534401] init: processing action (fs) from (/system/etc/init/logd.rc:18)
+[   18.539862] init: processing action (fs) from (/system/etc/init/wifi-events.rc:17)
+[   18.540859] init: PropSet [sys.wifitracing.started]=[0] Done
+qemu-system-aarch64: terminating on signal 15 from pid 57878 (/bin/bash)

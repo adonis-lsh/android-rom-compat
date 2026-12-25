@@ -1,0 +1,85 @@
+MS-ST03 stock DT and vendor declarations
+		compatible = "sprd,trusty-smc-v1";
+			compatible = "sprd,trusty-irq-v1";
+			compatible = "sprd,trusty-virtio-v1";
+			compatible = "sprd,trusty-log-v1";
+			compatible = "sprd,trusty-tui-v1";
+service vendor.rpmbproxy /vendor/bin/sprdstorageproxyd -f rpmb -d /dev/trusty-ipc-dev0 -p /data/vendor/sprd_ss -r /dev/block/by-name/miscdata
+service vendor.nsproxy /vendor/bin/sprdstorageproxyd -f ns -d /dev/trusty-ipc-dev0 -p /data/vendor/sprd_ss
+service vendor.prodproxy /vendor/bin/sprdstorageproxyd -f prodnv -d /dev/trusty-ipc-dev0 -p /mnt/vendor/productinfo/sprd_ss
+service vendor.teensproxy /vendor/bin/sprdstorageproxyd -f teens -d /dev/trusty-ipc-dev0 -p /data/vendor/sprd_tee_ss
+service vendor.rpmbsvr /vendor/bin/rpmbserver -r /dev/block/by-name/miscdata
+service vendor.keymint-unisoc-2.0 /vendor/bin/hw/android.hardware.security.keymint@2.0-unisoc.service.trusty
+X10A vendor dependencies
+/bin/rpmb_svc
+libc.so
+libtz_uree.so
+liblog.so
+libcutils.so
+libc++.so
+libm.so
+libdl.so
+/dev/block/mmcblk0rpmb
+/lib/libtz_uree.so
+libc.so
+libtz_uree.so
+libdl.so
+liblog.so
+libc++.so
+libm.so
+/dev/trustzone
+/dev/tzmem
+/lib64/libtz_uree.so
+libc.so
+libtz_uree.so
+liblog.so
+libc++.so
+libm.so
+libdl.so
+/dev/trustzone
+/dev/tzmem
+/bin/hw/android.hardware.keymaster@3.0-service
+libc.so
+liblog.so
+libcutils.so
+libbase.so
+libutils.so
+libhardware.so
+libhidlbase.so
+libhidltransport.so
+libc++.so
+libm.so
+libdl.so
+/lib64/hw/android.hardware.keymaster@3.0-impl.so
+libc.so
+liblog.so
+libsoftkeymasterdevice.so
+libcrypto.so
+libkeymaster_portable.so
+libpuresoftkeymasterdevice.so
+libkeymaster3device.so
+libhidlbase.so
+libhidltransport.so
+libutils.so
+libhardware.so
+libc++.so
+libm.so
+libdl.so
+QEMU 11 lab
+QEMU emulator version 11.1.4 (Debian 1:11.1.4+ds-1~bpo13+2)
+cache/goldfish/4.4.kernel.config
+CONFIG_NETFILTER_XT_MATCH_QTAGUID=y
+CONFIG_NETFILTER_XT_MATCH_QUOTA=y
+CONFIG_NETFILTER_XT_MATCH_QUOTA2=y
+# CONFIG_MMC is not set
+# CONFIG_TEE is not set
+cache/bull/boot/config-5.10.0-32-arm64
+CONFIG_NETFILTER_XT_MATCH_QUOTA=m
+CONFIG_MMC=y
+CONFIG_TEE=m
+CONFIG_OPTEE=m
+cache/arm64/boot/config-6.12.117+deb13-arm64
+CONFIG_NETFILTER_XT_MATCH_QUOTA=m
+CONFIG_MMC=y
+CONFIG_TEE=m
+CONFIG_OPTEE=m

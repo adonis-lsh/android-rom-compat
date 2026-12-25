@@ -1,0 +1,16 @@
+for m in virtio virtio_ring virtio_pci virtio_blk crc16 crc32c_generic mbcache jbd2 ext4 ashmem_linux failover net_failover virtio_net; do insmod /$m.ko || poweroff -f;done
+if [ -e /network.list ];then while read -r mod;do insmod "/$mod.ko" || echo "cannot load $mod";done </network.list;cat /proc/net/ip_tables_names;fi
+insmod /binder_linux.ko devices=binder,hwbinder,vndbinder || poweroff -f
+sleep 1
+cat /proc/partitions
+test "$(cat /sys/block/vdc/size)" = 3072000 || poweroff -f
+sysdev=vda; vendev=vdb
+if [ "$(cat /sys/block/vdb/size)" = 6291456 ]; then sysdev=vdb; vendev=vda; fi
+mount -t ext4 -o ro,noload /dev/$sysdev /rom || poweroff -f
+mount -t ext4 -o ro,noload /dev/$vendev /rom/vendor || poweroff -f
+grep ro.product.model /rom/system/build.prop
+ip link set eth0 up
+ip addr add 10.0.2.15/24 dev eth0
+ip route add default via 10.0.2.2
+for i in proc dev sys;do umount /$i;done
+exec switch_root /rom /init

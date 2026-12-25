@@ -1,0 +1,51 @@
+logs/tee-linux-relocated.txt
+OP-TEE version and shared memory 1
+RPMB char device 1
+ordinary MMC read 1
+failed reserved memory 0
+X10A system mounted 0
+vendor policy loaded 0
+module load failures 0
+kernel panic 0
+boot completed 0
+check launched 0
+vendor.keymaster-3-0 {}
+rpmb_svc {}
+netd {}
+zygote {}
+surfaceflinger {}
+bootanim {}
+logs/tee-android-relocated.txt
+OP-TEE version and shared memory 1
+RPMB char device 1
+ordinary MMC read 1
+failed reserved memory 0
+X10A system mounted 1
+vendor policy loaded 1
+module load failures 0
+kernel panic 0
+boot completed 0
+check launched 0
+vendor.keymaster-3-0 {'exited with status 1': 4}
+rpmb_svc {'exited with status 255': 2}
+netd {'exited with status 1': 1}
+zygote {'received signal 9': 1}
+surfaceflinger {}
+bootanim {}
+logs/tee-net-fixed.txt
+OP-TEE version and shared memory 1
+RPMB char device 1
+ordinary MMC read 1
+failed reserved memory 0
+X10A system mounted 1
+vendor policy loaded 1
+module load failures 0
+kernel panic 0
+boot completed 0
+check launched 0
+vendor.keymaster-3-0 {'exited with status 1': 9}
+rpmb_svc {'exited with status 255': 8}
+netd {'exited with status 1': 5}
+zygote {}
+surfaceflinger {}
+bootanim {'exited with status 0': 1}
