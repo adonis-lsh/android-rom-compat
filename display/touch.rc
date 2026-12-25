@@ -1,0 +1,6 @@
+
+service vendor.lab-panel /vendor/bin/lab-panel
+    class hal
+    user system
+    group graphics
+    oneshot

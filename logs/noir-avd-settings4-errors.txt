@@ -1,0 +1,51 @@
+/dev/shm/x10-inspect-hPEmBm: recovering journal
+/dev/shm/x10-inspect-hPEmBm: Clearing orphaned inode 1153 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/x10-inspect-hPEmBm: clean, 1204/96000 files, 27511/384000 blocks
+appops.xml battery-saver batterystats.bin cachequota.xml device_policies.xml display-manager-state.xml dropbox entropy.dat graphicsstats heapdump ifw inputmethod install_sessions job last-fstrim locksettings.db locksettings.db-shm locksettings.db-wal ndebugsocket netpolicy.xml netstats notification_policy.xml overlays.xml package_cache packages.list packages.xml procstats screen_on_time sensor_service shortcut_service.xml sync uiderrors.txt usagestats users watchlist_report.db watchlist_report.db-shm watchlist_report.db-wal watchlist_settings.xml
+system_server_wtf@1798226652229.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798226667746.txt
+Process: system_server
+Subject: SystemServerTiming
+android.util.Log$TerribleFailure: SystemServer init took too long. uptimeMillis=137231
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.SystemServer.run(SystemServer.java:468)
+	at com.android.server.SystemServer.main(SystemServer.java:305)
+system_server_wtf@1798226675832.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798226676387.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_anr@1798226722568.txt.gz
+Process: com.android.systemui
+Subject: executing service com.android.systemui/.keyguard.KeyguardService
+  at android.content.res.AssetManager.nativeOpenXmlAsset(Native method)
+  at android.content.res.AssetManager.openXmlBlockAsset(AssetManager.java:962)
+  at android.content.res.ResourcesImpl.loadXmlResourceParser(ResourcesImpl.java:1198)
+  at android.content.res.Resources.loadXmlResourceParser(Resources.java:2157)
+  at android.content.res.Resources.getLayout(Resources.java:1155)
+system_app_anr@1798226815581.txt
+Process: com.android.systemui
+Subject: executing service com.android.systemui/.keyguard.KeyguardService
+/dev/shm/x10-stacks-FQZIxO: recovering journal
+/dev/shm/x10-stacks-FQZIxO: Clearing orphaned inode 1153 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/x10-stacks-FQZIxO: clean, 1204/96000 files, 27511/384000 blocks
+Registered updater count 1

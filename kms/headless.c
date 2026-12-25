@@ -7,6 +7,12 @@ extern int pthread_create(L*,void*,void*(*)(void*),void*);
 extern long long systemTime(int);
 extern int clock_gettime(int,long*);
 static int types[64],valid;
+#ifdef LAB_PANEL
+#include "../display/output.h"
+#define HIT(i) __atomic_fetch_or(&calls,(i),__ATOMIC_RELAXED)
+#else
+#define HIT(i) ((void)0)
+#endif
 static int screen(Hwc*d,L id,L *layer){
  if(id)return DISPLAY;
  for(int i=0;i<64;i++)if(!types[i]){types[i]=CLIENT;*layer=i+1;valid=0;return OK;}
@@ -30,7 +36,7 @@ static int changed(Hwc*d,L id,U*n,L*layers,int*want){
 }
 static int validate(Hwc*d,L id,U*n,U*request){
  if(id)return DISPLAY;
- changed(d,id,n,0,0);*request=0;valid=1;return *n?CHANGES:OK;
+ HIT(4);changed(d,id,n,0,0);*request=0;valid=1;return *n?CHANGES:OK;
 }
 static int accept(Hwc*d,L id){
  for(int i=0;i<64;i++)if(types[i])types[i]=CLIENT;
@@ -43,10 +49,22 @@ static int attr(Hwc*d,L id,U config,int key,int*v){
  return OK;
 }
 static int target(Hwc*d,L id,const Handle*h,int fence,int space,Region damage){
+#ifdef LAB_PANEL
+ HIT(8);if(!id)scanout(h,fence);
+#endif
  if(fence>=0)close(fence);
  return id?DISPLAY:OK;
 }
-static int present(Hwc*d,L id,int*fence){*fence=-1;return id?DISPLAY:OK;}
+static int present(Hwc*d,L id,int*fence){
+ HIT(16);*fence=-1;
+ if(id)return DISPLAY;
+#ifdef LAB_PANEL
+ // A skip-validate present is invalid until CLIENT composition has been negotiated.
+ if(!valid)return UNVALIDATED;
+ valid=0;
+#endif
+ return OK;
+}
 static void caps(Hwc*d,U*n,int*values){*n=0;}
 #include "display.h"
 typedef void (*Tick)(void*,L,long long);
@@ -58,6 +76,7 @@ static void* timing(void* unused){
   usleep(16667);
   Tick fn=__atomic_load_n(&tick,__ATOMIC_ACQUIRE);
   if(fn && __atomic_load_n(&enabled,__ATOMIC_ACQUIRE)){
+   HIT(32);
     long ts[2];clock_gettime(1,ts);
     fn(__atomic_load_n(&cookie,__ATOMIC_ACQUIRE),0,ts[0]*1000000000LL+ts[1]);
   }
@@ -86,6 +105,9 @@ static int finish(Device*d){__atomic_store_n(&enabled,0,__ATOMIC_RELEASE);return
 static Hwc hw={{.tag=0x48574454,.version=0x02000001,.close=finish},caps,dispatch};
 static int start(const Module*mod,const char*name,Device**result){
  if(strcmp(name,"composer"))return -22;
+#ifdef LAB_PANEL
+ start_output();
+#endif
  hw.common.module=(Module*)mod;*result=&hw.common;return 0;
 }
 static Methods methods={start};

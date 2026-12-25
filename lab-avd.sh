@@ -4,7 +4,7 @@ set -euo pipefail
 source ./env
 d=$(mktemp -d /dev/shm/x10-avd.XXXXXX)
 cleanup() {
- for f in "$d"/audio_param/*.xml "$d"/egl32-*.so "$d"/{vendor.img,battery.cil,ota.cil,eth.xml,vendor_app_file,dirlabel,dirlabel-lib,dirlabel-egl,features.xml,mtk-impl,mtk-intf,manifest.xml,prop,commands,config,rc,fstab,vendor_file,vendor_configs_file,same_process_hal_file,egl-list};do
+ for f in "$d"/audio_param/*.xml "$d"/egl32-*.so "$d"/{vendor.img,battery.cil,ota.cil,eth.xml,panel.rc,contexts,vendor_lab_panel_exec,vendor_app_file,dirlabel,dirlabel-lib,dirlabel-egl,features.xml,mtk-impl,mtk-intf,manifest.xml,prop,commands,config,rc,fstab,vendor_file,vendor_configs_file,same_process_hal_file,egl-list};do
   if [[ -f $f ]];then unlink "$f";fi
  done
  if [[ -d $d/audio_param ]];then rmdir "$d/audio_param";fi
@@ -118,14 +118,23 @@ PYTHON
    cat "$d/ota.cil" >&2
    cat "$d/ota.cil" >>"$d/battery.cil"
   fi
+  if [[ ${TOUCH_PANEL:-0} = 1 ]];then
+   [[ -n ${PANEL_DIR:-} && ${SETTINGS_PROBE:-0} = 1 ]]
+   cat display/touch.cil >>"$d/battery.cil"
+   cat display/touch.rc >>"$d/rc"
+   add cache/x10a/lab-panel /bin/lab-panel vendor_lab_panel_exec
+   echo "set_inode_field /bin/lab-panel mode 0100755"
+  fi
   echo "rm $cil"
   add "$d/battery.cil" "$cil" vendor_configs_file
  fi
  if [[ ${CHECK_PROBE:-0} = 1 ]];then
-  test -s cache/check-probe.apk
+  apk=cache/check-probe.apk
+  if [[ ${SETTINGS_PROBE:-0} = 1 ]];then apk=cache/settings-probe.apk;fi
+  test -s "$apk"
   echo 'mkdir /app'
   echo 'set_inode_field /app mode 040755'
-  add cache/check-probe.apk /app/CheckProbe.apk vendor_app_file
+  add "$apk" /app/CheckProbe.apk vendor_app_file
   echo "ea_set -f $d/vendor_app_file /app security.selinux"
  fi
  if [[ ${AVD_ETHERNET:-0} = 1 ]];then
@@ -139,7 +148,24 @@ PYTHON
  for f in cache/sf/extract/lib64/egl/*.so;do echo "rm /lib64/egl/${f##*/}";done
  for f in "$lab"/egl/*.so;do add "$f" "/lib64/egl/${f##*/}" same_process_hal_file;done
  add "$lab/libGLESv1_CM_ss.so" /lib64/libGLESv1_CM_ss.so same_process_hal_file
- add cache/x10a/sink.so /lib64/hw/hwcomposer.default.so vendor_file
+ if [[ -n ${PANEL_DIR:-} ]];then
+  cp cache/sf/extract/ueventd.rc "$d/panel.rc"
+  echo '/dev/vport4p1 0200 system graphics' >>"$d/panel.rc"
+  cp cache/sf/extract/etc/selinux/vendor_file_contexts "$d/contexts"
+  echo '/dev/vport4p1 u:object_r:graphics_device:s0' >>"$d/contexts"
+  if [[ ${TOUCH_PANEL:-0} = 1 ]];then
+   echo '/dev/vport4p2 0600 system graphics' >>"$d/panel.rc"
+   echo '/dev/vport4p2 u:object_r:vendor_lab_wire:s0' >>"$d/contexts"
+   echo '/vendor/bin/lab-panel u:object_r:vendor_lab_panel_exec:s0' >>"$d/contexts"
+  fi
+  echo 'rm /ueventd.rc'
+  echo 'rm /etc/selinux/vendor_file_contexts'
+  add "$d/panel.rc" /ueventd.rc vendor_configs_file
+  add "$d/contexts" /etc/selinux/vendor_file_contexts vendor_configs_file
+  add cache/x10a/panel.so /lib64/hw/hwcomposer.default.so vendor_file
+ else
+  add cache/x10a/sink.so /lib64/hw/hwcomposer.default.so vendor_file
+ fi
 } > "$d/commands"
 debugfs -w -f "$d/commands" "$img"
 for f in /etc/selinux/precompiled_sepolicy /bin/hw/android.hardware.keymaster@3.0-service /lib64/hw/android.hardware.keymaster@3.0-impl.so;do

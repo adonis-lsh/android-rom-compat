@@ -1,0 +1,27 @@
+# X10A 原厂检查更新实测
+
+## 已验证的入口
+
+X10A 2.11.3 的 System 以只读方式加载，使用 Android 9 虚拟 Vendor、原版更新服务和[上一轮恢复的 IPC 配置](X10-BOOT-600.md)。虚拟机没有用户账号和真机出厂身份。全程不调用执行升级的 RomUpdateActivity。
+
+* [配置和串口](logs/noir-avd-ethernet.txt) 中可见添加 android.hardware.ethernet、启动 EthernetService、sys.boot_completed=1。该轮从上次 oem 数据卷的副本启动，限时 680 秒。来宾的网络隔离使用 QEMU restrict=on。
+* [停机副本](logs/noir-avd-ethernet-inspect.txt) 中最近任务 real_activity 指向 com.xiaomi.mico.romupdate/.CheckUpdateActivity。[与初始卷对照](logs/noir-avd-ethernet-delta.txt) 验证了原日志前缀 1941 字节完全一致，并且只从新增的 18463 字节提取固定标记。测试应用的广播和 startActivity 返回文件都有新修改时间。新增原厂日志记录 Network becomes available、onCreate、onResume、onPause，以及两次连接服务后 0 毫秒调度。共 3 轮检查、每轮 3 次 UnknownHostException，未收到更新响应。此处实际打开了原厂应用，通过 Android Intent 进入，没有触摸点击证据。
+* [原厂设置审查](logs/x10-settings-audit.txt) 确认 MicoSettings 1.3.0 的 BigSettingUpdateRomFragment.onResume 发送 CHECK_UPDATE 广播。display/run.sh 可选择独立测试程序 SETTINGS_PROBE=1，打开原厂 BigSettingActivity。它只进入设置，不点击不明按钮。
+* [云端对照](logs/x10-host-trust.txt) 对 api.miwifi.com 的根路径只发 HEAD。宿主默认信任库校验成功，根路径 HTTP 403。改用原始系统的 137 个根证书校验时 curl 返回 60，证书链中存在不受信任的自签名证书。这是云端链路的测试，没有对小米服务器本身的证书下结论。没有修改来宾证书或关闭验证。
+
+## 复测
+
+```bash
+# 在原始未安装测试应用的实验数据卷上使用同一份已签名探针构建 oem 基线。
+bash check-probe/settings-audit.sh
+bash check-probe/trust.sh
+# 只在未存在目标日志的工作目录运行。下面数字对应本次临时卷。
+bash check-probe/ethernet.sh /dev/shm/resume-79515.ext4
+python3 check-probe/delta.py /dev/shm/resume-{79515,82664}.ext4
+```
+
+**日志边界** 绝对路径编号随进程变化。使用串口中 Restart isolated lab from 和 Isolated AVD volume 两行确定对照。inspect 输出可包含上一次开机信息。delta 比较时间和日志前缀，在发生轮换时停止。日志不保存请求参数或设备标识。
+
+## 隔离网络
+
+OTA_TUNNEL=1 在数据卷副本的空 /misc/ethernet 目录写入 Android 9 [IpConfigStore v3](https://android.googlesource.com/platform/frameworks/base/+/android-9.0.0_r1/services/core/java/com/android/server/net/IpConfigStore.java) 格式的 DHCP 和显式代理配置。保留 restrict=on。QEMU guestfwd 只将来宾 10.0.2.100:8080 连接交给本地脚本。它只允许对 api.miwifi.com:443 的 CONNECT，再经已有云端代理连接同一目的地。不终止 TLS、不接受其他目标、不解析请求正文。没有为来宾增加根证书。

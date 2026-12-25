@@ -32,7 +32,11 @@ static int colors(Hwc*d,L id,U*n,int*list){
 }
 static int support(Hwc*d,L id,U w,U h,int fmt,int ds){
  if(id)return DISPLAY;
+#ifdef LAB_PANEL
+ return w==800 && h==1280 && (fmt==1||fmt==2||fmt==5)?OK:UNSUPPORTED;
+#else
  return w==800 && h==1280 && fmt==5 && !ds?OK:UNSUPPORTED;
+#endif
 }
 static int requests(Hwc*d,L id,int*mask,U*n,L*layers,int*req){
  if(id)return DISPLAY;

@@ -1,0 +1,2 @@
+/dev/shm/check-zlegGW: clean, 1064/96000 files, 31905/384000 blocks
+<package name="com.xiaomi.mico.romupdate"
