@@ -1,0 +1,22 @@
+BEGIN
+Fri Dec 25 22:47:06 UTC 2026
+OpenSSL 3.5.9 29 Sep 2026 (Library: OpenSSL 3.5.9 29 Sep 2026)
+X10A roots 137
+Path: standard QEMU NAT
+Server:		10.0.2.3
+Address:	10.0.2.3:53
+
+Non-authoritative answer:
+Name:	api.miwifi.com
+Address: 47.237.132.140
+Name:	api.miwifi.com
+Address: 47.237.132.218
+
+CA bundle: /roots.pem
+TLS probe rc=1
+error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()
+error:10000067:BIO routines:BIO_connect:connect error:../crypto/bio/bio_sock2.c:185:
+error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()
+error:10000067:BIO routines:BIO_connect:connect error:../crypto/bio/bio_sock2.c:185:
+connect:errno=111
+END

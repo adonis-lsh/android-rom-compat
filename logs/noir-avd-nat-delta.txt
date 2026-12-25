@@ -25,12 +25,12 @@ romUpdateServiceConnection.onServiceConnected
 MSG_CHECK_UPDATE will be sent after 0 ms
 handleCheckUpdate
 checking rom update, retry = 0
-ConnectException
+ConnectException: Failed to connect to api.miwifi.com/47.237.132.140:443
 null http response
 checking rom update, retry = 1
-ConnectException
+ConnectException: Failed to connect to api.miwifi.com/47.237.132.140:443
 null http response
 checking rom update, retry = 2
-ConnectException
+ConnectException: Failed to connect to api.miwifi.com/47.237.132.140:443
 null http response
 MSG_CHECK_UPDATE will be sent after 14400000 ms

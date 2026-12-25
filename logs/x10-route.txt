@@ -1,0 +1,7 @@
+startup HTTP policy unrestricted
+startup TCP entries domains 0
+startup TCP entries ip_ranges 0
+proxy=1 connect=200 status=403 verify=0
+Subject:CN = api.miwifi.com
+Issuer:C = US, ST = California, L = San Francisco, O = "OpenAI, LLC", CN = openai.com
+com.xiaomi.mico.romupdate targetSdk 29 networkSecurityConfig None

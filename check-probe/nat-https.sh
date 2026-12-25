@@ -14,6 +14,14 @@ cp cache/arm64/usr/bin/busybox "$usr/bin/openssl" "$r/bin/"
 cp -L "$usr"/lib/aarch64-linux-gnu/{ld-linux-aarch64.so.1,libc.so.6,libssl.so.3,libcrypto.so.3,libz.so.1,libzstd.so.1} "$r/lib/"
 debugfs -R "rdump /system/etc/security/cacerts $d" cache/x10a/system.img 2>/dev/null
 for c in "$d"/cacerts/*;do cat "$c";echo;done >"$r/roots.pem"
+lan=user,id=lan,restrict=off
+if [[ ${PROXY_CONTROL:-0} = 1 ]];then
+ [[ $PWD =~ ^/[a-zA-Z0-9_./-]+$ && -n ${HTTPS_PROXY:-} ]]
+ lan="user,id=lan,restrict=on,guestfwd=tcp:10.0.2.100:8080-cmd:python3 $PWD/check-probe/ota-tunnel.py"
+ # Ephemeral, diskless Linux control only. No changes to Android trust stores.
+ grep -q 'PRIVATE KEY' "${SSL_CERT_FILE:-/etc/ssl/certs/ca-certificates.crt}" && exit 2
+ cp "${SSL_CERT_FILE:-/etc/ssl/certs/ca-certificates.crt}" "$r/cloud.pem"
+fi
 date +%s >"$r/epoch"
 echo 'nameserver 10.0.2.3' >"$r/etc/resolv.conf"
 cat >"$r/init" <<'SH'
@@ -32,15 +40,26 @@ date -u -s "@$(cat /epoch)"
 openssl version
 echo "X10A roots $(grep -c 'BEGIN CERTIFICATE' /roots.pem)"
 host=api.miwifi.com
-timeout 10 nslookup -type=A "$host" 10.0.2.3
-printf 'HEAD / HTTP/1.1\r\nHost: %s\r\nConnection: close\r\n\r\n' "$host" | timeout 24 openssl s_client -4 -connect "$host:443" -servername "$host" -verify_hostname "$host" -verify_return_error -CAfile /roots.pem -no-CApath -no-CAstore -brief -ign_eof >/result 2>&1
+if [ -e /cloud.pem ];then
+ echo 'Path: managed HTTPS proxy via guestfwd'
+ set -- -proxy 10.0.2.100:8080
+else
+ echo 'Path: standard QEMU NAT'
+ timeout 10 nslookup -type=A "$host" 10.0.2.3
+ set --
+fi
+for ca in /roots.pem /cloud.pem;do
+ test -f "$ca" || continue
+ echo "CA bundle: $ca"
+printf 'HEAD / HTTP/1.1\r\nHost: %s\r\nConnection: close\r\n\r\n' "$host" | timeout 24 openssl s_client "$@" -4 -connect "$host:443" -servername "$host" -verify_hostname "$host" -verify_return_error -CAfile "$ca" -no-CApath -no-CAstore -brief -ign_eof >/result 2>&1
 echo "TLS probe rc=$?"
-grep -Ei 'HTTP/|verify |error|connect|errno|verification|protocol version|subject=|issuer=|failed|not found' /result |head -15
+grep -Ei 'HTTP/|verify |error|connect|errno|verification|protocol version|subject=|issuer=|failed|not found' /result |sed -E 's/^[A-F0-9]+:error:/error:/'|head -15
+done
 echo END
 poweroff -f
 SH
 chmod 755 "$r/init"
 (cd "$r" && find .|cpio --quiet -o -H newc) >"$d/ram"
-timeout 55 qemu-system-aarch64 -M virt,gic-version=2 -accel tcg -cpu cortex-a57 -m 384 -smp 1 -display none -monitor none -nodefaults -serial stdio -no-reboot -kernel cache/goldfish/4.4.kernel -initrd "$d/ram" -append 'console=ttyAMA0 quiet panic=1' -netdev user,id=lan,restrict=off -device virtio-net-device,netdev=lan -device virtio-rng-device >"$d/result"
+timeout 75 qemu-system-aarch64 -M virt,gic-version=2 -accel tcg -cpu cortex-a57 -m 384 -smp 1 -display none -monitor none -nodefaults -serial stdio -no-reboot -kernel cache/goldfish/4.4.kernel -initrd "$d/ram" -append 'console=ttyAMA0 quiet panic=1' -netdev "$lan" -device virtio-net-device,netdev=lan -device virtio-rng-device >"$d/result"
 tr -d '\r' <"$d/result" |sed -n '/^BEGIN$/,/^END$/p'
 grep -q '^END' "$d/result"
