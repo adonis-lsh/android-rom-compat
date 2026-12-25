@@ -9,6 +9,11 @@
 
 .method public onReceive(Landroid/content/Context;Landroid/content/Intent;)V
     .locals 3
+    const-string v1, "boot-received"
+    const/4 v2, 0
+    invoke-virtual {p1,v1,v2}, Landroid/content/Context;->openFileOutput(Ljava/lang/String;I)Ljava/io/FileOutputStream;
+    move-result-object v0
+    invoke-virtual {v0}, Ljava/io/FileOutputStream;->close()V
     new-instance v0, Landroid/content/Intent;
     invoke-direct {v0}, Landroid/content/Intent;-><init>()V
     const-string v1, "com.xiaomi.mico.romupdate"

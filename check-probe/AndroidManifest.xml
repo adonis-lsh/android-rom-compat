@@ -3,7 +3,7 @@
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
     <application android:allowBackup="false" android:label="X10 check probe">
         <receiver android:name=".Boot" android:exported="false">
-            <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/></intent-filter>
+            <intent-filter android:priority="100"><action android:name="android.intent.action.BOOT_COMPLETED"/></intent-filter>
         </receiver>
     </application>
 </manifest>
