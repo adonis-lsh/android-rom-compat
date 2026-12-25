@@ -1,0 +1,8 @@
+['"晓星" "ST03"', 'repositories', 0, []]
+['"MS-ST03" android', 'repositories', 0, []]
+['"晓星" "T606"', 'repositories', 0, []]
+['"晓星ST03"', 'repositories', 0, []]
+['"晓星" "ST03"', 'issues', 0, []]
+['"MS-ST03" android', 'issues', 0, []]
+['"晓星" "T606"', 'issues', 0, []]
+['"晓星ST03"', 'issues', 0, []]

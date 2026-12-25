@@ -14,3 +14,9 @@ Direct connection timed out. Official authorization URL generated using
 the cloud environment proxy. No authorization data included in Git.
 bsdtar 3.7.4 installed. vendor-report.py format tested on PHH system
 directory only. No MS-ST03 evidence inferred from that test.
+Follow-up via official Quark Drive CLI 1.0.26
+login code 0
+saveas code 0, destination 来自：分享
+download code 23018: download file size limit[52428800]
+No RAR downloaded. CLI help lists no archive extraction command.
+Web browser failed to start. Windows ADB wrapper added, untested on Windows or physical hardware.
