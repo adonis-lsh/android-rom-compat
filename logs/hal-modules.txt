@@ -1,0 +1,7 @@
+cache/donors/RMX3511/vendor/lib/hw/audio.primary.ums9230.so HMI 0x48574d54 module_api 0x1 hal_api 0x100
+cache/donors/RMX3511/vendor/lib64/hw/hwcomposer.ums9230.so HMI 0x48574d54 module_api 0x4 hal_api 0x0
+cache/donors/P682LPN/vendor/lib/hw/audio.primary.ums9230.so HMI 0x48574d54 module_api 0x1 hal_api 0x100
+cache/donors/P682LPN/vendor/lib64/hw/hwcomposer.ums9230.so HMI 0x48574d54 module_api 0x4 hal_api 0x0
+cache/st03/vendor/lib/hw/audio.primary.ums9230.so HMI 0x48574d54 module_api 0x1 hal_api 0x100
+cache/st03/vendor/lib64/hw/hwcomposer.unisoc.so HMI 0x48574d54 module_api 0x4 hal_api 0x0
+cache/tree/system/lib/hw/audio.a2dp.default.so HMI 0x48574d54 module_api 0x1 hal_api 0x0
