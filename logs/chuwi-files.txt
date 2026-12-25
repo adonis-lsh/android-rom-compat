@@ -1,0 +1,22 @@
+https://forum.chuwi.com/t/50465/2 https://www.mediafire.com/file/eg2q6lsqbrn7koo/5840_chiwei_Hi10_XPro_ums9230_6h10_Natv_k515__t30_full_20240621.zip/file
+5840_chiwei_Hi10_XPro_ums9230_6h10_Natv_k515__t30_full_20240621
+Download (2.6GB)
+http=206 bytes=65536
+https://forum.chuwi.com/t/43758/85 https://www.mediafire.com/file_premium/4wjbidir66zub6g/6035_chiwei_Hi10_XPro_EEA_ums9230_6h10_Natv_k515__t30_full_20241227.zip/file
+6035_chiwei_Hi10_XPro_EEA_ums9230_6h10_Natv_k515__t30_full_20241227
+Download (2.67GB)
+http=206 bytes=65536
+https://forum.chuwi.com/t/44266/32 https://www.mediafire.com/file_premium/ld6epaphnxrrah0/5840_chiwei_Hi10_XPro_ums9230_6h10_Natv_k515__t30_full_20241203.zip/file
+5840_chiwei_Hi10_XPro_ums9230_6h10_Natv_k515__t30_full_20241203
+Download (2.6GB)
+http=206 bytes=65536
+https://forum.chuwi.com/t/50465/4 https://www.mediafire.com/file_premium/rc7azw5a4hlz0l6/6035_chiwei_Hi10_XPro_EEA_ums9230_6h10_Natv_k515__t30_full_20240712.zip/file
+6035_chiwei_Hi10_XPro_EEA_ums9230_6h10_Natv_k515__t30_full_20240712
+Download (2.67GB)
+http=206 bytes=65536
+5840_chiwei_Hi10_XPro_ums9230_6h10_Natv_k515__t30_full_20240621.pac 3692919836 2790192385 0xf41dba68
+5840_chiwei_Hi10_XPro_ums9230_6h10_Natv_k515__t30_full_20241203.pac 3692997996 2790260290 0x9203a691
+6035_chiwei_Hi10_XPro_EEA_ums9230_6h10_Natv_k515__t30_full_20240712.pac 3773729832 2865153506 0x70cb2260
+6035_chiwei_Hi10_XPro_EEA_ums9230_6h10_Natv_k515__t30_full_20241227.pac 3773795704 2865216988 0x2010a7b0
+PAC 45 (265885144, 3682392520)
+ZIP prefix length 68157440

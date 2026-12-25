@@ -1,0 +1,23 @@
+hashtree b'vendor' 723193856 59c4074f6be864185dfdd3d96d68b8b78346876d4c67e18b46f3f7a2348f4da7 249312d97aafb0767c56eabddf23e2fc16e8b5a762d819a27f2245498962bfae
+vbmeta_vendor.img 4672556 4096 7b28422e802d89da867e4764d7d887007ce9ac6ae87c308e140e7f781ae561b7
+hashtree b'vendor' 723193856 59c4074f6be864185dfdd3d96d68b8b78346876d4c67e18b46f3f7a2348f4da7 249312d97aafb0767c56eabddf23e2fc16e8b5a762d819a27f2245498962bfae
+vendor matching descriptors True
+sha256 723193856 4096 4096 32 32
+cache/st03/vendor_a.img computed 59c4074f6be864185dfdd3d96d68b8b78346876d4c67e18b46f3f7a2348f4da7 match True
+hashtree b'odm' 12791808 5ec1d1dbe95bad8b41d3074b7b82748ec2344358d9456fd073de5c54ccc37678 cae868b6910b5cfbdc23cc80541d6450eef8b2800b2550f3b7004c17a5544c38
+vbmeta_odm.img 263615684 4096 d0b45209604b68b94bd636847c7ca26b75bd2176a42c0feeec67b5f2276c3096
+hashtree b'odm' 12791808 5ec1d1dbe95bad8b41d3074b7b82748ec2344358d9456fd073de5c54ccc37678 cae868b6910b5cfbdc23cc80541d6450eef8b2800b2550f3b7004c17a5544c38
+odm matching descriptors True
+sha256 12791808 4096 4096 32 32
+cache/st03/odm_a.img computed 5ec1d1dbe95bad8b41d3074b7b82748ec2344358d9456fd073de5c54ccc37678 match True
+vendor_boot.img 22791112 104857600 7ce3f1aec0001d258f21a5b243b6a371f6adc33e8416c310a4c6354adb2e2f88
+V39 vendor_boot 1edd1a27f03f943eec320ef7feaae5f179d01460bc75456d59e829399b3c4241 identical False
+DTB table 133229 825fd9637a059138f002ea61356c65cd738fe344c011ec1afc7f2f6df332b935
+DTB table 133407 45e7747e587a32bbc4ff0a54f4898258dcca32723c2626b5ee0c4b60f397189f
+DTB table identical False
+/soc/ap-ahb/spi-connector status = "okay"; status = "disabled";
+/soc/ap-ahb/sw-dispc status = "okay"; status = "disabled";
+/sound@0 status = "disabled"; status = "okay";
+boot-gki.img 144425928 67108864 db29dda31e971641d9b450868c1b6c2dfb2b042b379649fc3df50e4284a1dd9c
+Linux version 5.15.123-android13-8-00042-g3c19baf38bc8-ab11190960 (build
+Counter({'vermagic=5.15.123-android13-8-g1b795705b0a7-ab3411112 SMP preempt mod_unload modversions aarch64': 120})

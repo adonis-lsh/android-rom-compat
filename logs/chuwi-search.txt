@@ -1,0 +1,25 @@
+GitHub Hi10_XPro_Pad 0 []
+GitHub ums9230_6h10 1 ['KiMiGuel/Root-Guide-Cubot-KingKong-ES-3---Unisoc-T615-ums9230-']
+GitHub Hi10 XPro 0 []
+GitHub chuwi T606 0 []
+GitHub ums9230 kernel 25 ['Bocchi-The-Dev/kernel_transsion_ums9230', 'Kyros70/android_kernel_ums9230', 'oppo-source/android_kernel_oppo_ums9230', 'arriRgb31/android_kernel_realme_ums9230_a15', 'notedphy/android_kernel_ums9230', 'maxsteeel/android_kernel_ums9230', 'Seuj09/android_kernel_ums9230_helix', 'Mooments1/X6525_Kernel-Kekse', 'realme-kernel-opensource/android_kernel_realme_ums9230', 'mertsan2007/android_kernel_xiaomi_ums9230', 'nopvi/common-ums9230', 'tickernelz/android_kernel_meizu_ums9230-modules']
+GitHub chuwi hi10 android 3 ['slash3g/android-chuwi-hi10plus', 'sylvain121/Docker-Hi10-android-x86', 'nic-fio/ANDROID-x86']
+GitHub chuwi unisoc 0 []
+GitHub Hi10XPro 0 []
+CHUWI Hi10 XPro GSI []
+CHUWI Hi10 XPro kernel []
+CHUWI Hi10 XPro lineageos []
+https://android.googlesource.com/kernel/common/+/1b795705b0a7
+NOT_FOUND: Requested entity was not found
+[type.googleapis.com/google.rpc.LocalizedMessage]
+locale: "en-US"
+
+https://android.googlesource.com/kernel/common/+/3c19baf38bc8
+)]}'
+{
+  "commit": "3c19baf38bc8602907c85f76789032cbf415f8f9",
+
+# SPDX-License-Identifier: GPL-2.0
+VERSION = 5
+PATCHLEVEL = 15
+SUBLEVEL = 123
