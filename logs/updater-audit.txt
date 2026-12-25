@@ -1,0 +1,33 @@
+/workspace/rom/cache/x10a/update.apk 3526814 b1fa13f30b635f90d84e77d6b183a7aa99a705bb5635ee7969ce112b892fb714
+ro.mi.sw_ver=2.11.3
+ro.mi.sw_channel=stable
+/workspace/rom/cache/x10a/jadx.zip 116173955 12fd966431903b8e15c36e5007f19343475be7d8f2a55f082e7a929eeabc937e
+CheckUpdateActivity [48] .romUpdateService.checkUpdate();
+CheckUpdateActivity [121] RomUpdateActivity.class
+RomUpdateActivity [56] .romUpdateService.performUpdate();
+CheckResponse [17] @SerializedName("upgradeInfo")
+CheckResponse [30] @SerializedName("toVersion")
+RomUpdateService [430] REASON_BOOT_COMPLETED, 180000L
+RomUpdateService [440] REASON_PERIODIC_CHECK, 14400000L
+RomUpdateService [237, 504] if (!Utils.isNetworkAvailable())
+RomUpdateService [573, 1062] this.newVersionUrl = checkResponse.data.updateInfo.link
+RomUpdateService [575, 1064] getPayloadMetadata(checkResponse.data.updateInfo.otherParam)
+RomUpdateService [667] this.updateEngine.applyPayload(
+RomUpdateService [946] if (i == 20)
+RomUpdateService [948] handleDownloadError(RomUpdateService.REASON_FULL_UPRATE)
+RomUpdateService [1024] linkedHashMap.put(Constants.OtaPackageType, valueOf2)
+RomUpdateService [1077] sendPerformUpdateMessage(REASON_FULL_UPRATE
+RomUpdateService [961] sendRebootMessage(0L)
+https://cdn.cnbj1.fds.api.mi-img.com/xiaoqiang/rom/x10a/payload_2.11.3_0a62c.bin
+Anonymous CDN sample matches local payload 200001
+Calculated METADATA_SIZE 101475 METADATA_HASH ISg7snRVNS0V1yGLW0lO0G+Pwz82WW3sYQhYIdvwu+8=
+boot 8 [0, 1, 8] old_partition_info False
+dtbo 4 [1, 8] old_partition_info False
+system 1536 [0, 1, 8] old_partition_info False
+vendor 256 [0, 1, 8] old_partition_info False
+vbmeta 1 [8] old_partition_info False
+logo 1 [8] old_partition_info False
+lk 1 [8] old_partition_info False
+tee 1 [8] old_partition_info False
+preloader 1 [8] old_partition_info False
+All listed partitions use only replacement operations
