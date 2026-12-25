@@ -27,5 +27,9 @@ struct Gralloc {
  int (*unlock)(const Gralloc*,const Handle*);
  void *unused[8];
 };
-_Static_assert(sizeof(Module)==248 && sizeof(Device)==120,"LP64 only");
+#if __SIZEOF_POINTER__ == 8
+_Static_assert(sizeof(Module)==248 && sizeof(Device)==120,"LP64");
+#else
+_Static_assert(sizeof(Module)==128 && sizeof(Device)==64,"ARM32");
+#endif
 extern int hw_get_module(const char*,const Module**);

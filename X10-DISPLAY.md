@@ -1,0 +1,27 @@
+# X10A 可见界面与检查更新
+
+实验使用 2.11.3 的只读 System、独立的 Android 9 AVD Vendor 副本和 Goldfish 虚拟板。原厂小米应用没有修改。实验数据卷来自先前启动的 QEMU 实例，不能代表恢复出厂首次启动、实体 X10A 或 MS-ST03。没有对任何设备安装更新。
+
+## 可复核的画面
+
+![启动画面](logs/screens/miui-home-960.png)
+
+![通过显式 Intent 打开的原厂检查页面](logs/screens/check-update.png)
+
+[串口](logs/noir-avd-mid.txt)记录 sys.boot_completed=1，[任务记录](logs/noir-avd-mid-inspect.txt)有 CheckUpdateActivity。与上次 ethernet 卷逐字节比较，[新增应用事件](logs/noir-avd-mid-delta.txt)先记录后台检查，随后页面 onResume、绑定服务、立即检查。两轮各有三次 UnknownHostException，没有获得服务端版本信息。这个实验用 restrict=on 隔离，未开放代理。画面“未发现新版本”没有证明力，当前版本文字也为空。另一次[联网测试](logs/noir-avd-replay-delta.txt)已到 TLS 证书验证阶段。
+
+## 显示实现
+
+* display/linear.c 在实验 Vendor 提供 32/64 位 gralloc0。ashmem 句柄跨进程共享，映射按进程管理。拒绝受保护缓冲区和未支持格式。仅用于软件合成，不实现硬件 GPU 加速、视频保护或 YUV。主机 memfd 替代测试见 [12 轮结果](logs/linear-host.txt)。
+* kms/headless.c 补记创建层与设置合成类型两个计数位。早期掩码 52 不能排除调用过这两个接口。本轮以宿主收到完整图像为准。
+* display/evidence.py 读取截图，补回不透明 alpha，计算原始 RGBA 像素 SHA-256，在对应日志查找同一帧。与 PNG 文件哈希不同。见[逐帧核对](logs/display-evidence.txt)。宽屏 linear 组只看到启动画面，UI 看门狗阻塞后主动停止。mid 组第 67 帧为启动画面，第 71 帧为检查页面，画面稳定后主动停止。
+* 旧数据卷上的崩溃和任务记录会保留。判断本次检查必须结合日志增量，不能单凭任务历史或先前的异常计数。
+
+从已有实验卷复查，卷号仅指本机。必须使用已停止的测试卷，复现实验时换成本机路径。
+
+```bash
+LINEAR_PANEL=1 MID_PANEL=1 LIMIT=850 bash display/run.sh /dev/shm/resume-82664.ext4
+python3 display/evidence.py logs/screens/check-update.png logs/noir-avd-mid-display.txt
+```
+
+dualgl 组与 linear 组从同一个旧卷 79515 开始。dualgl 改用 960×600 并加上 SWIFT32=1，收到虚拟触摸设备上线消息，但出现两次 [android.ui 看门狗阻塞](logs/noir-avd-dualgl-errors.txt)，主动停止，未点按。多项条件不同，不能将故障归因于某一个库。这两组使用更名前的设置探针。为减少与已存在的检查探针包名冲突，后续 SETTINGS_PROBE=1 生成独立的 lab.x10.settings，原厂 APK 不参与重签名。

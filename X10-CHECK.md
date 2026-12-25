@@ -58,3 +58,5 @@ WIDE_PANEL=1 SETTINGS_PROBE=1 TOUCH_PANEL=1 LIMIT=1160 bash display/run.sh /dev/
 在不启用触摸的另一个 1280×800 实验中使用 SHOW_BOOTANIM=1 让系统正常尝试播放原版开机动画。从已成功开机的 ethernet 卷副本启动，保留原有检查页面探针，不配置 OTA 出口。观察 370 秒，[开机动画崩溃](logs/noir-avd-frames-errors.txt) 栈指向 libGLESv1_CM_ss.so 的 es1::getContext()，随后[串口](logs/noir-avd-frames.txt)记录 sys.boot_completed=1。[新增事件](logs/noir-avd-frames-delta.txt) 只到网络可用和定时检查调度。[显示记录](logs/noir-avd-frames-devices.txt) 仍无客户合成缓冲区。动画故障和 UI 阻塞是否同源尚无实证。
 
 **当前结论** 经 Android 显式 Intent 实际进入了原厂 CheckUpdateActivity 并触发检查。未完成设置菜单的实际点击。没有从服务器获得更新结果、候选全量包或新版 API 等级。解封网络还需要对 api.miwifi.com 可用且为原厂信任的 TLS 链路，后续仍可能需要原厂设备授权。本实验没有测试刷机、安装，也不能代表晓星硬件的启动情况。
+
+实测画面及后续设置实验见 [X10-DISPLAY.md](X10-DISPLAY.md)。

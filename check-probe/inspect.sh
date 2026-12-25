@@ -9,10 +9,13 @@ trap 'unlink "$tmp"' EXIT
 cp --sparse=always "$1" "$tmp"
 e2fsck -p "$tmp" || test $? = 1
 readfs(){ debugfs -R "$1" "$tmp" 2>/dev/null; }
-readfs 'cat /system/packages.xml' |grep -oE '<package name="(lab.x10.check|com.xiaomi.mico.romupdate)"' || true
+readfs 'cat /system/packages.xml' |grep -oE '<package name="(lab.x10.check|lab.x10.settings|com.xiaomi.mico.romupdate)"' || true
 if readfs "stat /data/lab.x10.check/files/boot-received" |grep -q 'Type: regular';then echo 'BOOT_COMPLETED received';fi
 for path in /data/lab.x10.check/files/startActivity-returned /user/0/lab.x10.check/files/startActivity-returned; do
  if readfs "stat $path" |grep -q 'Type: regular'; then echo 'startActivity returned'; break;fi
+done
+for marker in boot-received startActivity-returned;do
+ if readfs "stat /data/lab.x10.settings/files/$marker" |grep -q 'Type: regular';then echo "Settings probe $marker";fi
 done
 for base in /system_ce/0/recent_tasks /system/recent_tasks;do
  for task in $(readfs "ls -p $base"|awk -F/ '$6 ~ /^[0-9]+_task.xml$/ {print $6}');do

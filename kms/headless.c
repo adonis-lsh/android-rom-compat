@@ -18,7 +18,7 @@ static int types[64],valid;
 #define HIT(i) ((void)0)
 #endif
 static int screen(Hwc*d,L id,L *layer){
- if(id)return DISPLAY;
+ HIT(1);if(id)return DISPLAY;
  for(int i=0;i<64;i++)if(!types[i]){types[i]=CLIENT;*layer=i+1;valid=0;return OK;}
  return RESOURCES;
 }
@@ -28,7 +28,7 @@ static int drop(Hwc*d,L id,L layer){
 }
 static int settype(Hwc*d,L id,L layer,int t){
  if(id||!layer||layer>64||!types[layer-1])return LAYER;
- types[layer-1]=t;valid=0;return OK;
+ HIT(2);types[layer-1]=t;valid=0;return OK;
 }
 static int changed(Hwc*d,L id,U*n,L*layers,int*want){
  if(id)return DISPLAY;

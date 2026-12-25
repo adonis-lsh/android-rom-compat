@@ -1,0 +1,3 @@
+4a25f28fc59ed80b4a78b36ffff2e8e8a65cf7804d9adee5b1b91a2ddceb75dc https://raw.githubusercontent.com/uxazu/AEmulator/3b97ed585e484395c455aca7338d7ddcbf955d9f/app/src/main/assets/engines/n64-28/system%23lib%23egl%23libEGL_swiftshader.so
+6a38fc5f7ae3c48f61d87e5087c494d5c1ab979e638e57087120854dd3d59656 https://raw.githubusercontent.com/uxazu/AEmulator/3b97ed585e484395c455aca7338d7ddcbf955d9f/app/src/main/assets/engines/n64-28/system%23lib%23egl%23libGLESv1_CM_swiftshader.so
+81a3d23d8d0764451025058b74ae8b3733bc1c005b6b33fd09abf2a6dba5c325 https://raw.githubusercontent.com/uxazu/AEmulator/3b97ed585e484395c455aca7338d7ddcbf955d9f/app/src/main/assets/engines/n64-28/system%23lib%23egl%23libGLESv2_swiftshader.so

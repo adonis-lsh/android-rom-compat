@@ -1,0 +1,3 @@
+Prior bytes 1941 new bytes 0
+boot-received no new marker
+startActivity-returned no new marker

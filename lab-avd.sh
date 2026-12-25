@@ -165,6 +165,22 @@ PYTHON
   echo 'rm /etc/selinux/vendor_file_contexts'
   add "$d/panel.rc" /ueventd.rc vendor_configs_file
   add "$d/contexts" /etc/selinux/vendor_file_contexts vendor_configs_file
+  if [[ ${SWIFT32:-0} = 1 ]];then
+   [[ ${AVD_EGL32:-0} = 1 && ${LINEAR_PANEL:-0} = 1 && ${OTA_TUNNEL:-0} = 0 ]]
+   echo 'rm /lib/egl/libGLES_mali.so'
+   echo 'mkdir /lib/hw'
+   echo 'set_inode_field /lib/hw mode 040755'
+   echo "ea_set -f $d/vendor_file /lib/hw security.selinux"
+   add cache/x10a/linear32.so /lib/hw/gralloc.default.so same_process_hal_file
+   for f in cache/gfx/egl32/lib{EGL,GLESv1_CM,GLESv2}_swiftshader.so;do
+    test -s "$f"
+    add "$f" "/lib/egl/${f##*/}" same_process_hal_file
+   done
+  fi
+  if [[ ${LINEAR_PANEL:-0} = 1 ]];then
+   echo 'rm /lib64/hw/gralloc.default.so'
+   add cache/x10a/linear.so /lib64/hw/gralloc.default.so same_process_hal_file
+  fi
   add cache/x10a/panel.so /lib64/hw/hwcomposer.default.so vendor_file
  else
   add cache/x10a/sink.so /lib64/hw/hwcomposer.default.so vendor_file
