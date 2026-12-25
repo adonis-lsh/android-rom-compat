@@ -1,0 +1,50 @@
+https://raw.githubusercontent.com/XiaoMi/xiaomi-miloco/e719627eab66b7701169ed65494c06a2a0d93c30/backend/miot/src/miot/configs/camera_extra_info.yaml
+cache/x10a/camera_extra_info.yaml 11762 sha256 849337895efe362e99f3530986a5b12f8df447bee686efe2751e4c2f6431e228
+xiaomi.wifispeaker.x10a ['      name: Xiaomi 智能家庭屏 10', '      vendor: 小米', '      year: 2022']
+https://miot-spec.org/miot-spec-v2/instances?status=all
+cache/x10a/miot-spec.org 7008651 sha256 dc73edab3f9f8cfa45a6fdea293dd84d745b82e20ce0d1023f957a8adad266c6
+{'status': 'released', 'model': 'xiaomi.wifispeaker.x10a', 'version': 1, 'type': 'urn:miot-spec-v2:device:speaker:0000A015:xiaomi-x10a:1', 'ts': 1655984736}
+https://miot-spec.org/miot-spec-v2/instance?type=urn:miot-spec-v2:device:speaker:0000A015:xiaomi-x10a:1
+cache/x10a/1.json 5190 sha256 5626ee17b680b0db4a132fbcaf0799ca20f17d3a363df39eb200ea391ec4cf2d
+HTTP(S) URL count 0
+1 Device Information
+SIID 1 PIID 4 {'iid': 4, 'type': 'urn:miot-spec-v2:property:firmware-revision:00000005:xiaomi-x10a:1', 'description': 'Current Firmware Version', 'format': 'string', 'access': ['read']}
+2 Speaker
+3 Play Control
+4 Microphone
+6 Clock
+7 Intelligent Speaker
+8 tv-switch
+{'status': 'released', 'model': 'xiaomi.wifispeaker.x10a', 'version': 2, 'type': 'urn:miot-spec-v2:device:speaker:0000A015:xiaomi-x10a:2', 'ts': 1659955138}
+https://miot-spec.org/miot-spec-v2/instance?type=urn:miot-spec-v2:device:speaker:0000A015:xiaomi-x10a:2
+cache/x10a/2.json 5946 sha256 ecb274a7ed285421ad06b3820b3ce912ae00936004196f2746528243de15243f
+HTTP(S) URL count 0
+1 Device Information
+SIID 1 PIID 4 {'iid': 4, 'type': 'urn:miot-spec-v2:property:firmware-revision:00000005:xiaomi-x10a:1', 'description': 'Current Firmware Version', 'format': 'string', 'access': ['read']}
+2 Speaker
+3 Play Control
+4 Microphone
+6 Clock
+7 Intelligent Speaker
+9 No Disturb
+8 tv-switch
+https://raw.githubusercontent.com/OpenMico/MicoLauncher/69a3f12870e97beda780f56b660eec6b3a3d3cc3/app/src/main/java/com/xiaomi/mico/common/Hardware.java
+cache/x10a/Hardware.java 2132 sha256 24322e7367b4230141a20aabfbc7fdb7dc9b587bbf3e2b3be5b47e6c4c581a03
+return "AS04".equalsIgnoreCase(str) ? "LX04" : "mico_x10a".equalsIgnoreCase(str) ? "X10A" : str;
+https://raw.githubusercontent.com/OpenMico/MicoLauncher/69a3f12870e97beda780f56b660eec6b3a3d3cc3/app/src/main/AndroidManifest.xml
+cache/x10a/manifest.xml 56139 sha256 ad24f538addac49ded04d2f7187ef93bc4c5efcfa8a173ac47abf7530399e2cb
+{'versionCode': '9999999', 'versionName': 'debug', 'compileSdkVersion': '28', 'compileSdkVersionCodename': '9', 'package': 'com.xiaomi.micolauncher', 'platformBuildVersionCode': '28', 'platformBuildVersionName': '9'} {'minSdkVersion': '26', 'targetSdkVersion': '32', 'ignore': 'GradleOverrides'}
+uses-permission {'name': 'android.permission.REBOOT'}
+uses-permission {'name': 'android.permission.WRITE_SECURE_SETTINGS'}
+uses-library {'name': 'com.xiaomi.mitv.api', 'required': 'false'}
+uses-library {'name': 'org.apache.http.legacy', 'required': 'false'}
+cache/tree/system/build.prop 2673 sha256 3790010ce6366c2a3c6b332004b93902af013b5555f9476e9970524770271e74
+ro.build.version.sdk=28
+ro.build.version.release=9
+ro.product.model=Phh-Treble vanilla
+ro.product.name=treble_arm64_bvN
+ro.product.device=phhgsi_arm64_ab
+cache/st03/vendor/build.prop 16470 sha256 22936d649bd2d994a45693caa680f8a12938e3b3250a7017ccc2b25ba934923e
+ro.vendor.build.version.release=13
+ro.vendor.build.version.sdk=33
+ro.vndk.version=33
