@@ -30,3 +30,11 @@ python3 x10-static.py
 bash vm-x10.sh st03
 bash vm-x10.sh x10a
 ```
+
+## 编译日期与更新入口复测
+
+[属性与清单](logs/x10-update.txt) 确认 System、Vendor 构建时间戳都是 1673276320，北京时间 2023 年 1 月 9 日 22:58:40。Vendor 的 ro.mi.sw_ver 确认 2.11.3。系统安全补丁日期为 2021-09-05。读取清单可用 pyaxmlparser 0.3.31 运行 x10-update.py。MicoRomUpdate 包含 CheckUpdateActivity 与 RomUpdateService，没有普通桌面启动入口。
+
+上节历史双盘实验使用提交 fd04204 的脚本。该实验的启动前 root Binder 探针干扰了原厂 servicemanager 注册，日志有 bad uid 1000 != 0，不能把它归因于原厂系统。更新的 vm-x10.sh x10a 去掉探针，挂载临时可写 ext4 数据盘，仍保留 SELinux、只读 System 和 Vendor。[本次日志](logs/x10-data.txt) 未再出现该 UID 报错。SurfaceFlinger 收到信号 11，硬件合成服务收到信号 6。lmkd 多次退出触发 init 重启到 bootloader，退出原因尚未定位。无图形输出或网络，未执行 OTA 查询。上述现象仅限 QEMU。
+
+GitHub 代码和 Issues 检索 xiaoqiang/rom/x10a/ 及型号与 2.11.3 的组合没有查到更新包，连已知地址也未被检索到，无法据此判断最新版本。需用更新包的 System 属性或可信发布资料确认 SDK 33。

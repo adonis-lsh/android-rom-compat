@@ -1,0 +1,15 @@
+system
+ro.build.version.sdk=28
+ro.build.version.release=9
+ro.build.version.security_patch=2021-09-05
+ro.build.date=Mon Jan  9 14:58:40 UTC 2023
+ro.build.date.utc=1673276320
+Beijing 2023-01-09 22:58:40+08:00
+vendor
+ro.vendor.build.date=Mon Jan 9 14:58:40 UTC 2023
+ro.vendor.build.date.utc=1673276320
+Beijing 2023-01-09 22:58:40+08:00
+ro.mi.sw_ver=2.11.3
+com.xiaomi.mico.romupdate 1.1 main None
+['com.xiaomi.mico.romupdate.CheckUpdateActivity', 'com.xiaomi.mico.romupdate.RomUpdateActivity', 'com.xiaomi.mico.romupdate.CustomDialogActivity', 'com.xiaomi.mico.romupdate.UpdateLogsActivity'] ['com.xiaomi.mico.romupdate.RomUpdateService']
+INTERNET True
