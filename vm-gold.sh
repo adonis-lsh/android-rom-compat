@@ -46,6 +46,14 @@ ip link set eth0 up
 ip addr add 10.0.2.15/24 dev eth0
 ip route add default via 10.0.2.2
 ip link show
+if grep -qw lab_nat_probe=1 /proc/cmdline; then
+ # QEMU user-mode NAT DNS, before Android takes over the same NIC.
+ for host in api.miwifi.com cdn.cnbj1.fds.api.mi-img.com;do
+  echo "DNS begin $host"
+  timeout 12 nslookup "$host" 10.0.2.3
+  echo "DNS result $host rc=$?"
+ done
+fi
 umount /dev
 umount /sys
 umount /proc
@@ -99,7 +107,14 @@ if [[ ${IPC_EVENTS:-0} = 1 ]];then diag="binder.debug_mask=512";fi
 lan=user,id=lan
 if [[ ${SDK_BOARD:-0} = 1 ]];then
  [[ ${RESUME_LAB:-0} = 0 && ${KEEP_LAB:-0} = 0 ]]
- lan+=,restrict=on
+ if [[ ${LAB_NAT:-0} = 1 ]];then
+  [[ ${OTA_TUNNEL:-0} = 0 && ${TOUCH_PANEL:-0} = 0 && ${CHECK_PROBE:-0} = 1 && ${AVD_ETHERNET:-0} = 1 && $scratch = /dev/shm ]]
+  lan+=,restrict=off
+  diag+=" lab_nat_probe=1"
+  echo "QEMU user NAT restrict=off, no guestfwd or hostfwd"
+ else
+  lan+=,restrict=on
+ fi
  if [[ ${OTA_TUNNEL:-0} = 1 ]];then
   [[ ${AVD_ETHERNET:-0} = 1 && -n ${AVD_RESTART:-} && $scratch = /dev/shm && $PWD =~ ^/[a-zA-Z0-9_./-]+$ ]]
   bash check-probe/ethernet-proxy.sh "$data"

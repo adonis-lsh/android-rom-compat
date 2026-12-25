@@ -1,0 +1,54 @@
+QEMU user networking restrict=on
+BEGIN
+query A api.miwifi.com
+;; connection timed out; no servers could be reached
+
+rc=1
+query AAAA api.miwifi.com
+;; connection timed out; no servers could be reached
+
+rc=1
+query A cdn.cnbj1.fds.api.mi-img.com
+;; connection timed out; no servers could be reached
+
+rc=1
+query AAAA cdn.cnbj1.fds.api.mi-img.com
+;; connection timed out; no servers could be reached
+
+rc=1
+END
+QEMU user networking restrict=off
+BEGIN
+query A api.miwifi.com
+Server:		10.0.2.3
+Address:	10.0.2.3:53
+
+Non-authoritative answer:
+Name:	api.miwifi.com
+Address: 47.237.132.140
+Name:	api.miwifi.com
+Address: 47.237.132.218
+
+rc=0
+query AAAA api.miwifi.com
+Server:		10.0.2.3
+Address:	10.0.2.3:53
+
+** server can't find api.miwifi.com: NXDOMAIN
+
+rc=1
+query A cdn.cnbj1.fds.api.mi-img.com
+Server:		10.0.2.3
+Address:	10.0.2.3:53
+
+** server can't find cdn.cnbj1.fds.api.mi-img.com: NXDOMAIN
+
+rc=1
+query AAAA cdn.cnbj1.fds.api.mi-img.com
+Server:		10.0.2.3
+Address:	10.0.2.3:53
+
+** server can't find cdn.cnbj1.fds.api.mi-img.com: NXDOMAIN
+
+rc=1
+END
