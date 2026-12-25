@@ -2,7 +2,7 @@
 set -eu
 source ./env
 testname=${1:-frame}
-case "$testname" in frame|flip|gralloc-test|gralloc-flip|ipc) ;; *) exit 2;; esac
+case "$testname" in frame|flip|gralloc-test|gralloc-flip|ipc|hwc-test) ;; *) exit 2;; esac
 export QEMU_MODULE_DIR=$PWD/cache/amd64/usr/lib/x86_64-linux-gnu/qemu
 fs=cache/kms-root
 mkdir -p "$fs"/{bin,dev,proc,sys,rom,lab}
@@ -14,10 +14,13 @@ cp cache/st03/vendor/lib64/libdrm.so "$fs/lab/"
 cmp cache/st03/vendor/lib64/libdrm.so "$fs/lab/libdrm.so"
 sha256sum "$fs/lab/libdrm.so"
 extra=()
-if [ "$testname" = ipc ]; then xzcat "$(find cache/arm64 -name vgem.ko.xz)" > "$fs/vgem.ko"; else rm -f "$fs/vgem.ko"; fi
+if [ "$testname" = ipc ] || [ "$testname" = hwc-test ]; then xzcat "$(find cache/arm64 -name vgem.ko.xz)" > "$fs/vgem.ko"; else rm -f "$fs/vgem.ko"; fi
 if [ "$testname" != frame ] && [ "$testname" != flip ]; then
  mkdir -p "$fs/lab/lib64/hw"
  clang-19 -O2 --target=aarch64-linux-android28 -fuse-ld=lld-19 -nostdlib -shared -fPIC -fno-stack-protector -Wl,-z,defs -L"$fs/lab" -Lcache/tree/system/lib64 kms/gralloc.c -ldrm -lc -o "$fs/lab/lib64/hw/gralloc.default.so"
+ if [ "$testname" = hwc-test ]; then
+  clang-19 -O2 --target=aarch64-linux-android28 -fuse-ld=lld-19 -nostdlib -shared -fPIC -fno-stack-protector -Wl,-z,defs -L"$fs/lab" -Lcache/tree/system/lib64 kms/hwc.c -ldrm -lc -o "$fs/lab/lib64/hw/hwcomposer.default.so"
+ fi
  extra=(-lhardware -lsync)
 fi
 clang-19 -O2 --target=aarch64-linux-android28 -fuse-ld=lld-19 -nostdlib -fPIE -pie -fno-stack-protector -Wl,--dynamic-linker=/system/bin/linker64 -L"$fs/lab" -Lcache/tree/system/lib64 kms/"$testname".c -ldrm -lc "${extra[@]}" -o "$fs/lab/frame"
