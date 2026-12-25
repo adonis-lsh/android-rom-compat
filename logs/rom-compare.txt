@@ -1,0 +1,38 @@
+A1 A1 Alpha sp9863a Pie fingerprint Wed Apr 22 09:07:22 CST 2020 FCM 3 audio/composer/mapper 4.0 2.1 2.0
+   A1/A1_AT_P963F01/P963F01D:9/PPR1.180610.011/20200422.090806:user/release-keys <audio device="sc8830-audio">
+M40 M40_EEA ums512 29 Sat Nov 14 04:07:27 CST 2020 FCM 4 audio/composer/mapper 5.0 2.1 2.1
+   playback card=sprdphone-sc2730 device=3 channels=2 rate=48000 period_size=640 period_count=4 format=3 FE_device=None
+   record card=sprdphone-sc2730 device=2 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=None
+RMX3261 RMX3261 ums512 30 Thu Jan 25 18:30:11 CST 2024 FCM 5 audio/composer/mapper 6.0 2.1 4.0
+   playback card=sprdphone-sc2730 device=3 channels=2 rate=48000 period_size=960 period_count=4 format=3 FE_device=None
+   record card=sprdphone-sc2730 device=2 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=None
+G11 Nokia G11 ums9230 30 Fri Jul 22 14:54:05 UTC 2022 FCM 5 audio/composer/mapper 6.0 2.1 4.0
+   playback card=sprdphone-sc2730 device=5 channels=2 rate=48000 period_size=640 period_count=4 format=0 FE_device=FE_ST_FAST
+   record card=sprdphone-sc2730 device=4 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=FE_ST_CAPTURE_DSP
+G21 Nokia G21 ums9230 30 Fri Jul 22 14:51:09 UTC 2022 FCM 5 audio/composer/mapper 6.0 2.1 4.0
+   playback card=sprdphone-sc2730 device=5 channels=2 rate=48000 period_size=640 period_count=4 format=0 FE_device=FE_ST_FAST
+   record card=sprdphone-sc2730 device=4 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=FE_ST_CAPTURE_DSP
+A03 SM-A035F ums9230 30 Thu Dec  9 00:20:50 KST 2021 FCM 5 audio/composer/mapper 6.0 2.1 4.0
+   playback card=sprdphone-sc2730 device=5 channels=2 rate=48000 period_size=960 period_count=4 format=0 FE_device=FE_ST_FAST
+   record card=sprdphone-sc2730 device=4 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=FE_ST_CAPTURE_DSP
+RMX3511 RMX3511 ums9230 30 Sun May 15 02:46:10 CST 2022 FCM 5 audio/composer/mapper 6.0 2.1 4.0
+   playback card=sprdphone-sc2730 device=5 channels=2 rate=48000 period_size=960 period_count=4 format=0 FE_device=FE_ST_FAST
+   record card=sprdphone-sc2730 device=4 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=FE_ST_CAPTURE_DSP
+P682LPN itel P682LPN ums9230 30 Mon Apr 18 17:31:46 CST 2022 FCM 5 audio/composer/mapper 6.0 2.1 4.0
+   playback card=sprdphone-sc2730 device=5 channels=2 rate=48000 period_size=640 period_count=4 format=0 FE_device=FE_ST_FAST
+   record card=sprdphone-sc2730 device=4 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=FE_ST_CAPTURE_DSP
+S665L itel S665L ums9230 31 Wed Oct 25 19:00:54 CST 2023 FCM 6 audio/composer/mapper 7.0 2.1 4.0
+   playback card=sprdphone-sc2730 device=5 channels=2 rate=48000 period_size=640 period_count=4 format=0 FE_device=FE_ST_FAST
+   record card=sprdphone-sc2730 device=4 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=FE_ST_CAPTURE_DSP
+09411 ums512_1h10_Natv ums512 29 Thu Mar  3 11:56:41 CST 2022 FCM 4 audio/composer/mapper 5.0 2.1 2.1
+   playback card=sprdphone-sc2730 device=3 channels=2 rate=48000 period_size=960 period_count=4 format=3 FE_device=None
+   record card=sprdphone-sc2730 device=2 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=None
+38414 ums512_1h10_Natv ums512 29 Thu Sep 24 14:25:19 CST 2020 FCM 4 audio/composer/mapper 5.0 2.1 2.1
+   playback card=sprdphone-sc2730 device=3 channels=2 rate=48000 period_size=960 period_count=4 format=3 FE_device=None
+   record card=sprdphone-sc2730 device=2 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=None
+52215 ums512_1h10_Natv ums512 29 Tue Dec 29 15:48:29 CST 2020 FCM 4 audio/composer/mapper 5.0 2.1 2.1
+   playback card=sprdphone-sc2730 device=3 channels=2 rate=48000 period_size=960 period_count=4 format=3 FE_device=None
+   record card=sprdphone-sc2730 device=2 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=None
+V39 None ums9230 33 Fri Jun 21 18:38:34 CST 2024 FCM 7 audio/composer/mapper 7.1 2.4 4.0
+   playback card=sprdphone-sc2730 device=3 channels=2 rate=48000 period_size=960 period_count=4 format=0 FE_device=FE_ST_FAST
+   record card=sprdphone-sc2730 device=2 channels=2 rate=48000 period_size=1920 period_count=4 format=0 FE_device=FE_ST_CAPTURE_DSP

@@ -1,0 +1,23 @@
+#!/bin/busybox sh
+/bin/busybox --install -s /bin
+export PATH=/bin
+mount -t devtmpfs devtmpfs /dev
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+for i in virtio_blk crc16 crc32c_generic mbcache jbd2 ext4; do insmod /$i.ko; done
+mount -t ext4 -o ro,noload /dev/vda /rom || poweroff -f
+for i in proc dev sys; do mount --bind /$i /rom/$i; done
+mount --bind /lab /rom/vendor || poweroff -f
+for arch in 32 64; do
+  l=lib; [ "$arch" = 64 ] && l=lib64
+  echo "CONTROL $arch"
+  LD_LIBRARY_PATH=/system/$l:/system/$l/vndk-sp-28:/system/$l/vndk-28 timeout 5 chroot /rom /vendor/probe$arch /system/$l/hw/audio.a2dp.default.so HMI
+  echo "exit=$?"
+done
+cat /lab/A1[36]* /lab/M40[36]* /lab/09411[36]* /lab/G11[36]* | while read m arch l name; do
+  echo "TEST $m $arch $name"
+  LD_LIBRARY_PATH=/system/$l:/system/$l/vndk-sp-28:/system/$l/vndk-28:/vendor/$m/$l timeout 5 chroot /rom /vendor/probe$arch /vendor/$m/$l/$name HMI </dev/null
+  echo "exit=$?"
+done
+echo 'LEGACY DONE'
+poweroff -f

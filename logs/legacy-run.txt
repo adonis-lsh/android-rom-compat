@@ -1,0 +1,36 @@
+CONTROL 32
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+CONTROL 64
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST A1 32 audio.primary.sp9863a.so
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST A1 64 hwcomposer.sp9863a.so
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST M40 32 audio.primary.ums512.so
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android8hardware23getOrCreateCachedBinderEPNS_4hidl4base4V1_05IBaseE" referenced by "/vendor/M40/lib/vendor.sprd.hardware.radio@1.0.so"...
+exit=2
+TEST M40 64 hwcomposer.ums512.so
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android13GraphicBuffer4lockEjPPvPiS3_" referenced by "/vendor/M40/lib64/hwcomposer.ums512.so"...
+exit=2
+TEST 09411 32 audio.primary.ums512.so
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android8hardware23getOrCreateCachedBinderEPNS_4hidl4base4V1_05IBaseE" referenced by "/vendor/09411/lib/vendor.sprd.hardware.radio@1.0.so"...
+exit=2
+TEST 09411 64 hwcomposer.ums512.so
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android13GraphicBuffer4lockEjPPvPiS3_" referenced by "/vendor/09411/lib64/hwcomposer.ums512.so"...
+exit=2
+TEST G11 32 audio.primary.ums9230.so
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST G11 64 hwcomposer.ums9230.so
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+LEGACY DONE
+[    9.274298] reboot: Power down

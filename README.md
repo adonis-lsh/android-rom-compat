@@ -112,3 +112,5 @@ adb shell sh < vendor-probe.sh > ms-st03.txt
 [Android 11 音频和显示 HAL 在 Android 9 的动态加载实测](HAL-PIE.md)
 
 [设备树、硬件复用和 V39 原生库加载对照](BOARD.md)
+
+[芯片时间线、旧版固件和 Pie 加载结果](ROM-HUNT.md)
