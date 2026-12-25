@@ -18,9 +18,12 @@ lan=user,id=lan,restrict=off
 if [[ ${PROXY_CONTROL:-0} = 1 ]];then
  [[ $PWD =~ ^/[a-zA-Z0-9_./-]+$ && -n ${HTTPS_PROXY:-} ]]
  lan="user,id=lan,restrict=on,guestfwd=tcp:10.0.2.100:8080-cmd:python3 $PWD/check-probe/ota-tunnel.py"
+ touch "$r/managed-proxy"
+ if [[ ${OEM_ONLY:-0} != 1 ]];then
  # Ephemeral, diskless Linux control only. No changes to Android trust stores.
  grep -q 'PRIVATE KEY' "${SSL_CERT_FILE:-/etc/ssl/certs/ca-certificates.crt}" && exit 2
  cp "${SSL_CERT_FILE:-/etc/ssl/certs/ca-certificates.crt}" "$r/cloud.pem"
+ fi
 fi
 date +%s >"$r/epoch"
 echo 'nameserver 10.0.2.3' >"$r/etc/resolv.conf"
@@ -40,7 +43,7 @@ date -u -s "@$(cat /epoch)"
 openssl version
 echo "X10A roots $(grep -c 'BEGIN CERTIFICATE' /roots.pem)"
 host=api.miwifi.com
-if [ -e /cloud.pem ];then
+if [ -e /managed-proxy ];then
  echo 'Path: managed HTTPS proxy via guestfwd'
  set -- -proxy 10.0.2.100:8080
 else
