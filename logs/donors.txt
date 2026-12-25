@@ -1,0 +1,117 @@
+RMX3511 Dumpyard-Sarthak/realme_re549c_dump5679 c7db4068ffa7b30d1bdff01ccee90c4496c0ee8f
+build.prop ro.product.first_api_level=30
+build.prop ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+build.prop ro.board.platform=ums9230
+build.prop ro.vendor.build.version.release=11
+build.prop ro.vendor.build.version.sdk=30
+build.prop ro.product.vendor.model=RMX3511
+default.prop ro.vndk.version=30
+policy 30.0
+target-level 5
+android.hardware.audio 6.0 @6.0::IDevicesFactory/default
+android.hardware.audio.effect 6.0 @6.0::IEffectsFactory/default
+android.hardware.camera.provider 2.4 @2.4::ICameraProvider/legacy/0
+android.hardware.graphics.allocator 4.0 @4.0::IAllocator/default
+android.hardware.graphics.composer 2.1 @2.1::IComposer/default
+android.hardware.graphics.mapper 4.0 @4.0::IMapper/default
+audio.primary.ums9230.so 2e20fc69833b99a14c4aa17ed424cee192f19dd81c8694b2a62e643bb4f6b568
+NEEDED liblog.so libcutils.so libtinyalsa.so libaudioutils.so libexpat.so libutils.so libhardware_legacy.so libtinycompress.so libatci.so libtinycompress_util.so libunisocpreprocessing.so libaudiodump.so libaudiomiscctl.so libalsautils.so libtinyxml.so libc++.so libc.so libm.so libdl.so
+absent from Pie + ST03 Vendor + ODM by name libtinycompress_util.so libunisocpreprocessing.so libaudiodump.so libaudiomiscctl.so
+ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, for Android 30, BuildID[md5/uuid]=fb26e1f4f893d66df966597b6b8958fc, stripped
+HMI exported True
+hwcomposer.ums9230.so dbb41f9c352b38b7bae9ae92e50d91bb3caaef01a967138d3590c651e997b382
+NEEDED liblog.so libEGL.so libmemion.so libutils.so libcutils.so libGLESv1_CM.so libGLESv2.so libhardware.so libui.so libsync.so libnativewindow.so libhidlbase.so libpowerhal_cli.so libbase.so vendor.sprd.hardware.enhance@1.0.so libbinder.so libdrm.so libc++.so libc.so libm.so libdl.so
+absent from Pie + ST03 Vendor + ODM by name vendor.sprd.hardware.enhance@1.0.so
+ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 30, BuildID[md5/uuid]=9d9b991b6cc3410655c51642bc451e4a, stripped
+HMI exported True
+P682LPN RadGoodNow/okbuddygsi-dumps-itel-P682LPN 6f7f23711f32f94ca508fb6f12f94cb357ef67b9
+build.prop ro.product.first_api_level=30
+build.prop ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+build.prop ro.board.platform=ums9230
+build.prop ro.vendor.build.version.release=11
+build.prop ro.vendor.build.version.sdk=30
+build.prop ro.product.vendor.model=itel P682LPN
+build.prop ro.product.first_api_level=30
+default.prop ro.vndk.version=30
+policy 30.0
+target-level 5
+android.hardware.audio 6.0 @6.0::IDevicesFactory/default
+android.hardware.audio.effect 6.0 @6.0::IEffectsFactory/default
+android.hardware.camera.provider 2.4 @2.4::ICameraProvider/legacy/0
+android.hardware.graphics.allocator 4.0 @4.0::IAllocator/default
+android.hardware.graphics.composer 2.1 @2.1::IComposer/default
+android.hardware.graphics.mapper 4.0 @4.0::IMapper/default
+audio.primary.ums9230.so 1c812a321b2a39e87108c9172ff8a46a73bcbd2c43301f5db5b6613fe254627c
+NEEDED liblog.so libcutils.so libtinyalsa.so libaudioutils.so libexpat.so libutils.so libhardware_legacy.so libtinycompress.so libatci.so libtinycompress_util.so libunisocpreprocessing.so libaudiodump.so libaudiomiscctl.so libalsautils.so libtinyxml.so libc++.so libc.so libm.so libdl.so
+absent from Pie + ST03 Vendor + ODM by name libtinycompress_util.so libunisocpreprocessing.so libaudiodump.so libaudiomiscctl.so
+ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, for Android 30, BuildID[md5/uuid]=c6c51247a7cee78fe6bf3fdcf6296c11, stripped
+HMI exported True
+hwcomposer.ums9230.so 06b8def353297aec319ead114a21400aed56962183d31936c9b54917d5c16425
+NEEDED liblog.so libEGL.so libmemion.so libutils.so libcutils.so libGLESv1_CM.so libGLESv2.so libhardware.so libui.so libsync.so libnativewindow.so libhidlbase.so libpowerhal_cli.so libbase.so vendor.sprd.hardware.enhance@1.0.so libbinder.so libdrm.so libc++.so libc.so libm.so libdl.so
+absent from Pie + ST03 Vendor + ODM by name vendor.sprd.hardware.enhance@1.0.so
+ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 30, BuildID[md5/uuid]=14ddf49061f4152e360350526d162db3, stripped
+HMI exported True
+S665L kAzusaa47dmp/itel_itel-s665l_dump 524a6754680b8e8e42a89bdad6b5059bcb23a79d
+build.prop ro.product.vendor.model=itel S665L
+build.prop ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+build.prop ro.vendor.build.version.release=12
+build.prop ro.vendor.build.version.sdk=31
+build.prop ro.vndk.version=31
+build.prop ro.product.first_api_level=31
+build.prop ro.board.platform=ums9230
+policy 31.0
+target-level 6
+android.hardware.audio 7.0 @7.0::IDevicesFactory/default
+android.hardware.audio.effect 7.0 @7.0::IEffectsFactory/default
+android.hardware.camera.provider 2.4 @2.4::ICameraProvider/legacy/0
+android.hardware.graphics.allocator 4.0 @4.0::IAllocator/default
+android.hardware.graphics.composer 2.1 @2.1::IComposer/default
+android.hardware.graphics.mapper 4.0 @4.0::IMapper/default
+audio.primary.ums9230.so 89f64fcf8d1ce334530edd9e926b4b4775e1865744ddf8bdf151c95be3b563cf
+NEEDED liblog.so libcutils.so libtinyalsa.so libaudioutils.so libexpat.so libutils.so libhardware_legacy.so libtinycompress.so libatci.so libunisocpreprocessing.so libaudiodump.so libaudiomiscctl.so libalsautils.so libtinyxml.so libc++.so libc.so libm.so libdl.so
+absent from Pie + ST03 Vendor + ODM by name libunisocpreprocessing.so libaudiodump.so libaudiomiscctl.so
+ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, for Android 31, BuildID[md5/uuid]=3c3863ae456075c401b82e596d9d83d4, stripped
+HMI exported True
+hwcomposer.ums9230.so 2cb1cee4592a02bd5b8da474fb9c69ea46fabb43a3c19e6e55c5e564ba071dbb
+NEEDED liblog.so libEGL.so libmemion.so libutils.so libcutils.so libGLESv1_CM.so libGLESv2.so libhardware.so libui.so libsync.so libnativewindow.so libhidlbase.so libpowerhal_cli.so libbase.so libion.so vendor.sprd.hardware.enhance@1.0.so libbinder.so libdrm.so libc++.so libc.so libm.so libdl.so
+absent from Pie + ST03 Vendor + ODM by name vendor.sprd.hardware.enhance@1.0.so
+ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 31, BuildID[md5/uuid]=b1d6c18c5642fa5536df2a42f7cabecb, stripped
+HMI exported True
+ST03
+build.prop ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+build.prop ro.vendor.build.version.release=13
+build.prop ro.vendor.build.version.sdk=33
+build.prop ro.vndk.version=33
+build.prop ro.product.first_api_level=33
+build.prop ro.board.platform=ums9230
+build.prop ro.hardware.hwcomposer=unisoc
+policy 33.0
+target-level 7
+android.hardware.audio 7.1 @7.1::IDevicesFactory/default
+android.hardware.audio.effect 7.0 @7.0::IEffectsFactory/default
+android.hardware.camera.provider 2.4 @2.4::ICameraProvider/legacy/0
+android.hardware.graphics.allocator 4.0 @4.0::IAllocator/default
+android.hardware.graphics.composer 2.4 @2.4::IComposer/default
+android.hardware.graphics.mapper 4.0 @4.0::IMapper/default
+audio.primary.ums9230.so 729ac0cb0acdbe6a1118174a7d96ee3012943ba7ba525a45b263c772571bef1f
+NEEDED liblog.so libcutils.so libalsautils.so libtinyalsa.so libtinycompress.so libtinycompress_unisoc.so libxml2.so libatci.so libaudioutils.so libprocessgroup.so libc++.so libc.so libm.so libdl.so
+absent from Pie + ST03 Vendor + ODM by name
+ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, for Android 33, BuildID[md5/uuid]=dbe7bc64944601386afff0895a74df2e, stripped
+HMI exported True
+hwcomposer.unisoc.so f725ad7bebb9741f7d1633169237306e1bd41085085774e51d224f3373fa7a61
+NEEDED liblog.so libEGL.so libmemion.so libutils.so libcutils.so libGLESv1_CM.so libGLESv2.so libGLESv3.so libhardware.so libui.so libsync.so libnativewindow.so libbase.so libion.so libmediahdrtosdrtransform.so libdrm.so libpowerhal_cli.so vendor.sprd.hardware.enhance-V1-ndk.so libbinder.so libbinder_ndk.so libhidlbase.so libc++.so libc.so libm.so libdl.so
+absent from Pie + ST03 Vendor + ODM by name libbinder_ndk.so
+ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 33, BuildID[md5/uuid]=05d9e07735354f169f54c870677f7198, stripped
+HMI exported True
+RMX3511 lib/libalsa_utils.so 25c8fcf86641d922b49db5a73822bc3056021d2b188899ed7f9e142b3a9c2728 NEEDED libutils.so libcutils.so liblog.so libtinyalsa.so libc++.so libc.so libm.so libdl.so MISSING
+RMX3511 lib/libaudiodump.so c66ec02455466ed7d5e525d2e005f36f36c65961f0dae8a2bf252d181c18ee6c NEEDED libutils.so libcutils.so liblog.so libatci.so libalsa_utils.so libtinyalsa.so libc++.so libc.so libm.so libdl.so MISSING
+RMX3511 lib/libaudiomiscctl.so 23a130468e7fe89be3308fa01a7fa195c95a6854a5d610f5b7d7f1b23452114e NEEDED liblog.so libhidlbase.so libutils.so libpowerhal_cli.so libc++.so libc.so libm.so libdl.so MISSING
+RMX3511 lib/libtinycompress_util.so 9c1f390c16b77b4550884efb35788e9e6eb13cc2938f8da01c35dad13fd4bf64 NEEDED libcutils.so libutils.so libtinycompress.so libc++.so libc.so libm.so libdl.so MISSING
+RMX3511 lib/libunisocpreprocessing.so 8599a282c133cd45575e8c9225d1ac8bf807317330dc9d8a557001634c37d5e1 NEEDED liblog.so libcutils.so libc++.so libc.so libm.so libdl.so MISSING
+RMX3511 lib64/vendor.sprd.hardware.enhance@1.0.so 813389312445436ecda233500c982f23beda113efd82315e1ebf497c47edebef NEEDED libhidlbase.so liblog.so libutils.so libcutils.so libc++.so libc.so libm.so libdl.so MISSING
+P682LPN lib/libalsa_utils.so 25c8fcf86641d922b49db5a73822bc3056021d2b188899ed7f9e142b3a9c2728 NEEDED libutils.so libcutils.so liblog.so libtinyalsa.so libc++.so libc.so libm.so libdl.so MISSING
+P682LPN lib/libaudiodump.so c66ec02455466ed7d5e525d2e005f36f36c65961f0dae8a2bf252d181c18ee6c NEEDED libutils.so libcutils.so liblog.so libatci.so libalsa_utils.so libtinyalsa.so libc++.so libc.so libm.so libdl.so MISSING
+P682LPN lib/libaudiomiscctl.so 23a130468e7fe89be3308fa01a7fa195c95a6854a5d610f5b7d7f1b23452114e NEEDED liblog.so libhidlbase.so libutils.so libpowerhal_cli.so libc++.so libc.so libm.so libdl.so MISSING
+P682LPN lib/libtinycompress_util.so 9c1f390c16b77b4550884efb35788e9e6eb13cc2938f8da01c35dad13fd4bf64 NEEDED libcutils.so libutils.so libtinycompress.so libc++.so libc.so libm.so libdl.so MISSING
+P682LPN lib/libunisocpreprocessing.so 8599a282c133cd45575e8c9225d1ac8bf807317330dc9d8a557001634c37d5e1 NEEDED liblog.so libcutils.so libc++.so libc.so libm.so libdl.so MISSING
+P682LPN lib64/vendor.sprd.hardware.enhance@1.0.so 813389312445436ecda233500c982f23beda113efd82315e1ebf497c47edebef NEEDED libhidlbase.so liblog.so libutils.so libcutils.so libc++.so libc.so libm.so libdl.so MISSING

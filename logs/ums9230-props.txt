@@ -1,0 +1,31 @@
+https://github.com/xdaGari/tadiphone-buildprop-archive/blob/4f53547b326b17b140fb70e9f2aebd2344cc3af6/nokia/scp_sprout/ShadowcatPlus_Natv-user-11-RP1A.201005.001-29538-release-keys/vendor.build.prop
+ro.product.first_api_level=30
+ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.board.platform=ums9230
+ro.vendor.build.version.release=11
+ro.vendor.build.version.sdk=30
+ro.product.vendor.model=Nokia G21
+
+https://github.com/xdaGari/tadiphone-buildprop-archive/blob/4f53547b326b17b140fb70e9f2aebd2344cc3af6/samsung/a03/a03nnxx-user-13-TP1A.220624.014-A035FXXS5CWK1-release-keys/vendor.build.prop
+ro.product.first_api_level=30
+ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.board.platform=ums9230
+ro.vendor.build.version.release=11
+ro.vendor.build.version.sdk=30
+ro.product.vendor.model=SM-A035F
+
+https://github.com/xdaGari/tadiphone-buildprop-archive/blob/4f53547b326b17b140fb70e9f2aebd2344cc3af6/nokia/sct_sprout/Shadowcat_Natv-user-11-RP1A.201005.001-29538-release-keys/vendor.build.prop
+ro.product.first_api_level=30
+ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.board.platform=ums9230
+ro.vendor.build.version.release=11
+ro.vendor.build.version.sdk=30
+ro.product.vendor.model=Nokia G11
+
+https://github.com/xdaGari/tadiphone-buildprop-archive/blob/4f53547b326b17b140fb70e9f2aebd2344cc3af6/samsung/a03/a03nnxx-user-11-RP1A.200720.012-A035FXXU1AUL4-release-keys/vendor.build.prop
+ro.product.first_api_level=30
+ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.board.platform=ums9230
+ro.vendor.build.version.release=11
+ro.vendor.build.version.sdk=30
+ro.product.vendor.model=SM-A035F
