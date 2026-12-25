@@ -1,10 +1,11 @@
+import sys
 import socket,time,subprocess
 from pathlib import Path
 from PIL import Image
 ppm=Path('cache/kms.ppm')
 ppm.unlink(missing_ok=True)
 exited=False
-with subprocess.Popen(['bash','kms/run.sh'],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True) as p:
+with subprocess.Popen(['bash','kms/run.sh',*sys.argv[1:]],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True) as p:
     for line in p.stdout:
         print(line,end='',flush=True)
         if line.strip()=="frame exit=0":exited=True

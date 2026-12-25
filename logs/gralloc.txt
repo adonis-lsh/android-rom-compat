@@ -1,0 +1,30 @@
+5b80375b480fbacbc662c4dbcb7a9197e5b9a12fd206ea20933a373b3abddda0  cache/kms-root/lab/libdrm.so
+11332 blocks
+[    1.722298] virtio-pci 0000:00:01.0: enabling device (0000 -> 0002)
+[    1.741152] virtio-pci 0000:00:02.0: enabling device (0000 -> 0003)
+[    3.128749] virtio_blk virtio1: 2/0/0 default/read/poll queues
+[    3.153015] virtio_blk virtio1: [vda] 4194304 512-byte logical blocks (2.15 GB/2.00 GiB)
+[    4.047305] [drm] pci: virtio-gpu-pci detected at 0000:00:01.0
+[    4.049153] [drm] features: -virgl +edid -resource_blob -host_visible
+[    4.049714] [drm] features: -context_init
+[    4.057223] [drm] number of scanouts: 1
+[    4.057381] [drm] number of cap sets: 0
+[    4.090082] [drm] Initialized virtio_gpu 0.1.0 for 0000:00:01.0 on minor 0
+[    4.234950] virtio-pci 0000:00:01.0: [drm] fb0: virtio_gpudrmfb frame buffer device
+virtio0  virtio1
+card0       renderD128
+linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+DRM dumb=1 modes=26 selected=800x1280 crtc=36 connector=37
+hw_get_module ret=0
+module=ROM KMS lab
+AddFB2 XR24 ret=0
+FRAME_READY bgra stride=800 fb=43
+GRALLOC clean shutdown
+frame exit=0
+[   11.461074] reboot: Power down
+PASS 800x1280: 1024000 RGB pixels match QEMU scanout

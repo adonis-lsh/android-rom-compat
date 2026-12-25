@@ -1,0 +1,6 @@
+   225: 0000000000006404   124 FUNC    LOCAL  DEFAULT    9 sprd_crtc_enable_vblank
+   284: 0000000000007d44   172 FUNC    LOCAL  DEFAULT    9 sprd_dpu_enable_vblank
+  4825: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND drm_gem_prime_import
+  4924: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND drm_atomic_helper_page_flip
+  4934: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND drm_crtc_send_vblank_event
+  4954: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND drm_crtc_handle_vblank

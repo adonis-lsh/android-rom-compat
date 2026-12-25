@@ -1,0 +1,5 @@
+BUFFER fb=42 pitch=3200 bytes=4096000 prime=-1 ret=-1
+BUFFER fb=44 pitch=3200 bytes=4096000 prime=-1 ret=-1
+VBLANK rc=-1 errno=95 seq=1 elapsed_us=482
+FLIP 1 44 0 6574127 6578328
+frame exit=0
