@@ -40,3 +40,9 @@ bt 组在同一基线上启用 BT_FRAMEWORK。实验板只声明经典蓝牙功�
 SETTINGS_PROBE=1 bash check-probe/build.sh
 BT_FRAMEWORK=1 LAB_CPUS=4 LATE_TOUCH=1 LINEAR_PANEL=1 MID_PANEL=1 TOUCH_PANEL=1 SETTINGS_PROBE=1 LIMIT=1050 bash display/run.sh /dev/shm/resume-82664.ext4
 ```
+
+bt 实验确认开机并启动设置，本次没有在摘要看到对应的 getName 空指针，但 system_server 的界面线程阻塞。渲染线程的[一次抓栈](logs/noir-avd-bt-render.txt)显示 SkiaOpenGLPipeline、SwiftShader 和 LLVM，线程累计等待调度约 54.8 秒。这是采样时的累计等待，不能推断一次编译耗时。人工停止后，因工作区重连遗留同一实验卷的临时硬链接，第一次复用被脚本阻止。确认 QEMU 已停、文件无人占用且两个名字指向相同 inode 后移除临时链接，保留原卷。
+
+legacy 实验在上面的命令额外指定 LEGACY_HWUI=1，使用 105719 卷。该参数向实验 Vendor 写入 debug.hwui.renderer=opengl 请求更换绘制路径，未独立确认运行时是否选用。第 47 帧实际显示了原厂设置菜单。检查截图与当前帧一致后，通过 /dev/uinput 发送 (125,297) 单击，收到抬起回执。与点击前比较没有新增检查事件。此轮出现 Zygote 信号 9，人工停止。不能以输入回执证明应用处理成功。
+
+![原厂设置中的软件更新](logs/screens/settings.png)

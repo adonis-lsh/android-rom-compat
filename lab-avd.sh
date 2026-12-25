@@ -30,6 +30,7 @@ PROPS
 if [[ ${SHOW_BOOTANIM:-0} = 1 && -n ${PANEL_DIR:-} ]];then
  sed -i 's/^debug.sf.nobootanimation=1$/debug.sf.nobootanimation=0/' "$d/prop"
 fi
+if [[ ${LEGACY_HWUI:-0} = 1 ]];then echo debug.hwui.renderer=opengl >>"$d/prop";fi
 if [[ ${AVD_LAZY_GL:-0} = 1 ]];then echo ro.zygote.disable_gl_preload=true >>"$d/prop";fi
 if [[ ${AVD_AUDIO:-0} = 1 ]];then
  echo 'ro.hardware.gatekeeper=ranchu' >> "$d/prop"
