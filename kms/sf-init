@@ -37,12 +37,21 @@ chroot /rom /vendor/bin/hw/android.hardware.configstore@1.1-service &
 chroot /rom /vendor/bin/hw/android.hardware.graphics.allocator@2.0-service &
 sleep 3
 timeout -k 1 6 chroot /rom /system/bin/lshal 2>/dev/null |grep -E "composer|allocator|configstore"
+timeout -k 1 12 chroot /rom /vendor/egl-probe
+echo "egl probe exit=$?"
 echo '=== SurfaceFlinger ==='
 ulimit -c 0
-timeout -k 2 12 chroot /rom /system/bin/surfaceflinger &
+timeout -k 2 24 chroot /rom /system/bin/surfaceflinger &
 pid=$!
-sleep 7
+sleep 10
 chroot /rom /system/bin/service check SurfaceFlinger
+if kill -0 "$pid" 2>/dev/null; then
+ timeout -k 1 5 chroot /rom /system/bin/dumpsys SurfaceFlinger > /dev/sf-dump
+ echo "dumpsys exit=$?"
+ grep -Ei "SwiftShader|Display [0-9]|GLES:|FramebufferSurface|permission denial|HWC display" /dev/sf-dump | head -12 | cut -c1-180
+ sleep 3
+ chroot /rom /system/bin/service check SurfaceFlinger
+fi
 ps | grep -E 'manager|surfaceflinger|composer|allocator|configstore'
 wait $pid
 echo "sf exit=$?"

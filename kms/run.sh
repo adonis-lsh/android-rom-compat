@@ -2,10 +2,12 @@
 set -eu
 source ./env
 testname=${1:-frame}
+export SF_GL=${SF_GL:-emulation}
+case "$SF_GL" in emulation|swift) ;; *) exit 2;; esac
 case "$testname" in frame|flip|gralloc-test|gralloc-flip|ipc|hwc-test|sf) ;; *) exit 2;; esac
 export QEMU_MODULE_DIR=$PWD/cache/amd64/usr/lib/x86_64-linux-gnu/qemu
 fs=cache/kms-root
-if [ "$testname" = sf ]; then fs=cache/sf-root; fi
+if [ "$testname" = sf ]; then fs=cache/sf-$SF_GL-root; fi
 mkdir -p "$fs"/{bin,dev,proc,sys,rom,lab}
 cp cache/arm64/usr/bin/busybox "$fs/bin/"
 cp kms/init "$fs/init"

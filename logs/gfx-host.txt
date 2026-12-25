@@ -1,0 +1,27 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+qemu-system-aarch64: -device help: failed to open module: libcacard.so.0: cannot open shared object file: No such file or directory
+qemu-system-aarch64: -device help: failed to open module: libusbredirparser.so.1: cannot open shared object file: No such file or directory
+qemu-system-aarch64: -device help: failed to open module: libbrlapi.so.0.8: cannot open shared object file: No such file or directory
+name "virtio-gpu-device", bus virtio-bus
+name "virtio-gpu-pci", bus PCI, alias "virtio-gpu"
+CONFIG_DRM_VIRTIO_GPU=m
+CONFIG_DRM_VIRTIO_GPU_KMS=y
+# CONFIG_GOLDFISH is not set
+libOpenglSystemCommon
+%s: failed to connect to opengles pipe
+pipe:%s
+/dev/qemu_pipe
+/dev/goldfish_pipe
+libOpenglCodecCommon
+pipe:%s
+/dev/qemu_pipe
+/dev/goldfish_pipe
+/dev/goldfish_address_space
+cache/gfx/egl/libEGL_swiftshader.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 29, BuildID[md5/uuid]=51dcc2fcab44560e5b2882ff672e34ef, stripped
+[liblog.so] [libcutils.so] [libhardware.so] [libnativewindow.so] [libsync.so] [libc++.so] [libc.so] [libm.so] [libdl.so]
+cache/gfx/egl/libGLESv1_CM_ss.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 29, BuildID[md5/uuid]=521bf97f3e84fec66903613e25403896, stripped
+[liblog.so] [libcutils.so] [libhardware.so] [libnativewindow.so] [libsync.so] [libc++.so] [libc.so] [libm.so] [libdl.so]
+cache/gfx/egl/libGLESv1_CM_swiftshader.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 21, built by NDK r28c (13676358), stripped
+[libGLESv1_CM_ss.so] [libdl.so] [libc.so]
+cache/gfx/egl/libGLESv2_swiftshader.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 29, BuildID[md5/uuid]=417574eba2983aaa6979aa5ea70a7ca2, stripped
+[liblog.so] [libcutils.so] [libhardware.so] [libnativewindow.so] [libsync.so] [libc++.so] [libc.so] [libm.so] [libdl.so]
