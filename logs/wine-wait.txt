@@ -1,0 +1,9 @@
+Wine wine-12.0-rc3, QuarkCloudDrive 7.7.5.841, UTC 2026-12-25T13:58:18Z
+elapsed=6s processes=2 windows=0 1 colors, mean=0 dumps=0
+elapsed=16s processes=7 windows=1 1 colors, mean=1 dumps=0
+elapsed=30s processes=3 windows=1 1 colors, mean=1 dumps=1
+elapsed=46s processes=0 windows=0 1 colors, mean=0 dumps=1
+launcher exit=5
+elapsed=65s processes=0 windows=0
+elapsed=90s processes=0 windows=0
+elapsed=120s processes=0 windows=0
