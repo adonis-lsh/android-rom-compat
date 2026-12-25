@@ -1,0 +1,54 @@
+/dev/shm/x10-inspect-Yfl21S: recovering journal
+/dev/shm/x10-inspect-Yfl21S: clean, 1046/96000 files, 25384/384000 blocks
+appops.xml battery-saver batterystats.bin display-manager-state.xml dropbox entropy.dat graphicsstats heapdump ifw inputmethod install_sessions job last-fstrim locksettings.db locksettings.db-shm locksettings.db-wal ndebugsocket netpolicy.xml netstats overlays.xml package_cache packages.list packages.xml pms_sysapp_removable_list_bak.txt procstats screen_on_time sensor_service shortcut_service.xml sync uiderrors.txt usagestats users watchlist_report.db watchlist_report.db-shm watchlist_report.db-wal watchlist_settings.xml
+system_server_wtf@1798222841527.txt
+Subject: SystemServer
+android.util.Log$TerribleFailure: BOOT FAILURE making Lock Settings Service ready
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:116)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'int android.security.IKeystoreService.exist(java.lang.String, int)' on a null object reference
+system_server_wtf@1798222844632.txt
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+system_server_wtf@1798222856816.txt
+Subject: SystemServer
+android.util.Log$TerribleFailure: BOOT FAILURE making Connectivity Service ready
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:116)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'int android.security.IKeystoreService.exist(java.lang.String, int)' on a null object reference
+system_server_crash@1798222857899.txt
+java.lang.RuntimeException: Failed to boot service com.android.server.trust.TrustManagerService: onBootPhase threw an exception during phase 600
+	at com.android.server.SystemServiceManager.startBootPhase(SystemServiceManager.java:158)
+	at com.android.server.SystemServer.lambda$startOtherServices$4(SystemServer.java:1931)
+	at com.android.server.-$$Lambda$SystemServer$s9erd2iGXiS7bbg_mQJUxyVboQM.run(Unknown Source:53)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'int android.security.IKeystoreService.onKeyguardVisibilityChanged(boolean, int)' on a null object ref
+system_server_wtf@1798222900087.txt
+Subject: SystemServer
+android.util.Log$TerribleFailure: BOOT FAILURE making Lock Settings Service ready
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:116)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'int android.security.IKeystoreService.exist(java.lang.String, int)' on a null object reference
+system_server_wtf@1798222902712.txt
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+system_server_wtf@1798222905186.txt
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+system_server_wtf@1798222905769.txt
+Subject: SystemServer
+android.util.Log$TerribleFailure: BOOT FAILURE making Connectivity Service ready
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:116)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'int android.security.IKeystoreService.exist(java.lang.String, int)' on a null object reference
+system_server_crash@1798222913577.txt
+java.lang.RuntimeException: Failed to boot service com.android.server.trust.TrustManagerService: onBootPhase threw an exception during phase 600
+	at com.android.server.SystemServiceManager.startBootPhase(SystemServiceManager.java:158)
+	at com.android.server.SystemServer.lambda$startOtherServices$4(SystemServer.java:1931)
+	at com.android.server.-$$Lambda$SystemServer$s9erd2iGXiS7bbg_mQJUxyVboQM.run(Unknown Source:53)
+Caused by: java.lang.NullPointerException: Attempt to invoke interface method 'int android.security.IKeystoreService.onKeyguardVisibilityChanged(boolean, int)' on a null object ref

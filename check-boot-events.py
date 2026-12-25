@@ -3,7 +3,7 @@ from pathlib import Path
 import subprocess, time, re, sys
 log=Path(sys.argv[2] if len(sys.argv)>2 else 'logs/x10-resume.txt')
 image=Path(sys.argv[1])
-assert image.parent==Path('cache/goldfish') and image.name.startswith('data.')
+assert image.parent in (Path('cache/goldfish'),Path('/dev/shm')) and image.name.startswith('data.')
 def ls(p):
     r=subprocess.run(['debugfs','-c','-R','ls -p '+p,str(image)],capture_output=True)
     return {i[5]:i[6] for l in r.stdout.decode(errors='replace').splitlines() if len(i:=l.split('/'))>6 and i[5] not in ('.','..')}

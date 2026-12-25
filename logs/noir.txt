@@ -1,0 +1,1327 @@
+debugfs 1.47.2 (1-Jan-2025)
+debugfs 1.47.2 (1-Jan-2025)
+debugfs: rm /etc/permissions/android.hardware.consumerir.xml
+
+debugfs: rm /etc/vintf/manifest.xml
+
+debugfs: write /dev/shm/x10-board.aLCZzJ/manifest.xml /etc/vintf/manifest.xml
+Allocated inode: 185
+debugfs: set_inode_field /etc/vintf/manifest.xml mode 0100644
+debugfs: ea_set -f /dev/shm/x10-board.aLCZzJ/label /etc/vintf/manifest.xml security.selinux
+cache/goldfish/4.4.kernel: OK
+3862 blocks
+cache/goldfish/data.5j21T8: recovering journal
+cache/goldfish/data.5j21T8: clean, 1008/96000 files, 25301/384000 blocks
+Booting Linux on physical CPU 0x0
+Initializing cgroup subsys cpu
+Initializing cgroup subsys cpuacct
+Linux version 4.4.136+ (android-build@wpra11.hot.corp.google.com) (gcc version 4.9.x-google 20140827 (prerelease) (GCC) ) #1 SMP PREEMPT Tue Jun 12 06:29:59 UTC 2018
+Boot CPU: AArch64 Processor [411fd070]
+efi: Getting EFI parameters from FDT:
+efi: UEFI not found.
+psci: probing for conduit method from DT.
+psci: PSCIv1.1 detected in firmware.
+psci: Using standard PSCI v0.2 function IDs
+psci: Trusted OS migration not required
+PERCPU: Embedded 20 pages/cpu @ffffffdffffb6000 s44800 r8192 d28928 u81920
+Detected PIPT I-cache on CPU0
+CPU features: enabling workaround for ARM erratum 832075
+Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 516096
+Kernel command line: console=ttyAMA0 loglevel=7 panic=1 androidboot.hardware=virtlab security=selinux
+PID hash table entries: 4096 (order: 3, 32768 bytes)
+Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes)
+Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes)
+software IO TLB [mem 0xb9a00000-0xbda00000] (64MB) mapped at [ffffffdff9a00000-ffffffdffd9fffff]
+Memory: 1979172K/2097152K available (6288K kernel code, 564K rwdata, 2484K rodata, 3048K init, 467K bss, 117980K reserved, 0K cma-reserved)
+Virtual kernel memory layout:
+    modules : 0xffffff8000000000 - 0xffffff8008000000   (   128 MB)
+    vmalloc : 0xffffff8008000000 - 0xffffffbdbfff0000   (   246 GB)
+      .init : 0xffffff9355316000 - 0xffffff9355610000   (  3048 KB)
+      .text : 0xffffff9354a80000 - 0xffffff93550a6000   (  6296 KB)
+    .rodata : 0xffffff93550a6000 - 0xffffff9355316000   (  2496 KB)
+      .data : 0xffffff9355610000 - 0xffffff935569d200   (   565 KB)
+    vmemmap : 0xffffffbdc0000000 - 0xffffffbfc0000000   (     8 GB maximum)
+              0xffffffbe3e000000 - 0xffffffbe40000000   (    32 MB actual)
+    fixed   : 0xffffffbffe7fb000 - 0xffffffbffec00000   (  4116 KB)
+    PCI I/O : 0xffffffbffee00000 - 0xffffffbfffe00000   (    16 MB)
+    memory  : 0xffffffdf80000000 - 0xffffffe000000000   (  2048 MB)
+SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+Preemptible hierarchical RCU implementation.
+	Build-time adjustment of leaf fanout to 64.
+	RCU restricting CPUs from NR_CPUS=4 to nr_cpu_ids=2.
+RCU: Adjusting geometry for rcu_fanout_leaf=64, nr_cpu_ids=2
+NR_IRQS:64 nr_irqs:64 0
+Architected cp15 timer(s) running at 62.50MHz (virt).
+clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+sched_clock: 56 bits at 62MHz, resolution 16ns, wraps every 4398046511096ns
+Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+pid_max: default: 32768 minimum: 301
+Security Framework initialized
+SELinux:  Initializing.
+Mount-cache hash table entries: 4096 (order: 3, 32768 bytes)
+Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes)
+Initializing cgroup subsys freezer
+Initializing cgroup subsys debug
+/cpus/cpu-map: empty cluster
+sched-energy: CPU device node has no sched-energy-costs
+Invalid sched_group_energy for CPU0
+CPU0: update cpu_capacity 1024
+ASID allocator initialised with 32768 entries
+EFI services will not be available.
+Detected PIPT I-cache on CPU1
+Invalid sched_group_energy for CPU1
+CPU1: update cpu_capacity 1024
+CPU1: Booted secondary processor [411fd070]
+Brought up 2 CPUs
+SMP: Total of 2 processors activated.
+CPU: All CPU(s) started at EL1
+alternatives: patching kernel code
+CPU1: update max cpu_capacity 1024
+CPU1: update max cpu_capacity 1024
+DMI not present or invalid.
+clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+futex hash table entries: 512 (order: 4, 65536 bytes)
+atomic64_test: passed
+NET: Registered protocol family 16
+vdso: 2 pages (1 code @ ffffff93550ad000, 1 data @ ffffff9355614000)
+hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+DMA: preallocated 256 KiB pool for atomic allocations
+Serial: AMBA PL011 UART driver
+9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 39, base_baud = 0) is a PL011 rev1
+console [ttyAMA0] enabled
+SCSI subsystem initialized
+usbcore: registered new interface driver usbfs
+usbcore: registered new interface driver hub
+usbcore: registered new device driver usb
+dmi: Firmware registration failed.
+Advanced Linux Sound Architecture Driver Initialized.
+clocksource: Switched to clocksource arch_sys_counter
+NET: Registered protocol family 2
+TCP established hash table entries: 16384 (order: 5, 131072 bytes)
+TCP bind hash table entries: 16384 (order: 6, 262144 bytes)
+TCP: Hash tables configured (established 16384 bind 16384)
+UDP hash table entries: 1024 (order: 3, 32768 bytes)
+UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes)
+NET: Registered protocol family 1
+Trying to unpack rootfs image as initramfs...
+Freeing initrd memory: 1928K
+hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+audit: initializing netlink subsys (disabled)
+audit: type=2000 audit(0.412:1): initialized
+VFS: Disk quotas dquot_6.6.0
+VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+Registering sdcardfs 0.1
+fuse init (API version 7.23)
+io scheduler noop registered
+io scheduler cfq registered (default)
+Unable to detect cache hierarchy for CPU 0
+brd: module loaded
+loop: module loaded
+tun: Universal TUN/TAP device driver, 1.6
+tun: (C) 1999-2004 Max Krasnyansky <maxk@qualcomm.com>
+PPP generic driver version 2.4.2
+PPP BSD Compression module registered
+PPP Deflate Compression module registered
+PPP MPPE Compression module registered
+NET: Registered protocol family 24
+usbcore: registered new interface driver asix
+usbcore: registered new interface driver ax88179_178a
+usbcore: registered new interface driver cdc_ether
+usbcore: registered new interface driver net1080
+usbcore: registered new interface driver cdc_subset
+usbcore: registered new interface driver zaurus
+usbcore: registered new interface driver cdc_ncm
+ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+mousedev: PS/2 mouse device common for all mice
+usbcore: registered new interface driver xpad
+usbcore: registered new interface driver usb_acecad
+usbcore: registered new interface driver aiptek
+usbcore: registered new interface driver gtco
+usbcore: registered new interface driver hanwang
+usbcore: registered new interface driver kbtab
+device-mapper: uevent: version 1.0.3
+device-mapper: ioctl: 4.34.0-ioctl (2015-10-28) initialised: dm-devel@redhat.com
+hidraw: raw HID events driver (C) Jiri Kosina
+usbcore: registered new interface driver usbhid
+usbhid: USB HID core driver
+ashmem: initialized
+u32 classifier
+    Actions configured
+Netfilter messages via NETLINK v0.30.
+nf_conntrack version 0.5.0 (16384 buckets, 65536 max)
+ctnetlink v0.93: registering with nfnetlink.
+xt_time: kernel timezone is -0000
+IPv4 over IPsec tunneling driver
+ip_tables: (C) 2000-2006 Netfilter Core Team
+arp_tables: (C) 2002 David S. Miller
+Initializing XFRM netlink socket
+NET: Registered protocol family 10
+mip6: Mobile IPv6
+ip6_tables: (C) 2000-2006 Netfilter Core Team
+sit: IPv6 over IPv4 tunneling driver
+NET: Registered protocol family 17
+NET: Registered protocol family 15
+bridge: automatic filtering via arp/ip/ip6tables has been deprecated. Update your scripts to load br_netfilter if you need this.
+Registered cp15_barrier emulation handler
+Registered setend emulation handler
+registered taskstats version 1
+hctosys: unable to open rtc device (rtc0)
+ALSA device list:
+  No soundcards found.
+Freeing unused kernel memory: 3048K
+Fri Dec 25 18:14:34 UTC 2026
+Virtual UTC: Fri Dec 25 18:14:34 UTC 2026
+vda 1048576
+vdb 6291456
+vdc 3072000
+crw-rw----    1 0        0          10,  62 Jan  1  1970 /dev/ashmem
+crw-rw----    1 0        0          10,  60 Jan  1  1970 /dev/binder
+crw-rw----    1 0        0          10,  59 Jan  1  1970 /dev/hwbinder
+brw-rw----    1 0        0         254,   0 Jan  1  1970 /dev/vda
+brw-rw----    1 0        0         254,  16 Jan  1  1970 /dev/vdb
+brw-rw----    1 0        0         254,  32 Jan  1  1970 /dev/vdc
+crw-rw----    1 0        0          10,  58 Jan  1  1970 /dev/vndbinder
+EXT4-fs (vdb): mounted filesystem without journal. Opts: noload
+EXT4-fs (vda): mounted filesystem without journal. Opts: noload
+ro.product.model=X10A
+1: lo: <LOOPBACK> mtu 65536 qdisc noop qlen 1
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast qlen 1000
+    link/ether 52:54:00:12:34:56 brd ff:ff:ff:ff:ff:ff
+3: ip_vti0@NONE: <NOARP> mtu 1480 qdisc noop qlen 1
+    link/ipip 0.0.0.0 brd 0.0.0.0
+4: ip6_vti0@NONE: <NOARP> mtu 1500 qdisc noop qlen 1
+    link/tunnel6 00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00 brd 00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00
+5: sit0@NONE: <NOARP> mtu 1480 qdisc noop qlen 1
+    link/sit 0.0.0.0 brd 0.0.0.0
+6: ip6tnl0@NONE: <NOARP> mtu 1452 qdisc noop qlen 1
+    link/tunnel6 00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00 brd 00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00
+init: init first stage started!
+init: Using Android DT directory /proc/device-tree/firmware/android/
+init: First stage mount skipped (missing/incompatible fstab in device tree)
+init: Skipped setting INIT_AVB_VERSION (not in recovery mode)
+init: Loading SELinux policy
+audit: type=1403 audit(1798222475.352:2): policy loaded auid=4294967295 ses=4294967295
+selinux: SELinux: Loaded policy from /vendor/etc/selinux/precompiled_sepolicy
+
+audit: type=1404 audit(1798222475.360:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295
+selinux: SELinux: Loaded file_contexts
+
+random: init: uninitialized urandom read (40 bytes read, 4 bits of entropy available)
+init: init second stage started!
+init: Using Android DT directory /proc/device-tree/firmware/android/
+selinux: SELinux: Loaded file_contexts
+
+init: Running restorecon...
+selinux: SELinux:  Could not stat /dev/block: No such file or directory.
+
+init: waitid failed: No child processes
+init: Couldn't load property file '/system/ro.prop': open() failed: No such file or directory: No such file or directory
+init: Couldn't load property file '/vendor/ro.prop': open() failed: No such file or directory: No such file or directory
+init: PropSet [security.perf_harden]=[1] Done
+init: PropSet [dalvik.vm.image-dex2oat-Xms]=[64m] Done
+init: PropSet [dalvik.vm.image-dex2oat-Xmx]=[64m] Done
+init: PropSet [dalvik.vm.dex2oat-Xms]=[64m] Done
+init: PropSet [dalvik.vm.dex2oat-Xmx]=[512m] Done
+init: PropSet [dalvik.vm.usejit]=[true] Done
+init: PropSet [dalvik.vm.usejitprofiles]=[true] Done
+init: PropSet [dalvik.vm.dexopt.secondary]=[true] Done
+init: PropSet [dalvik.vm.appimageformat]=[lz4] Done
+init: PropSet [pm.dexopt.first-boot]=[quicken] Done
+init: PropSet [pm.dexopt.boot]=[verify] Done
+init: PropSet [pm.dexopt.install]=[speed-profile] Done
+init: PropSet [pm.dexopt.bg-dexopt]=[speed-profile] Done
+init: PropSet [pm.dexopt.ab-ota]=[speed-profile] Done
+init: PropSet [pm.dexopt.inactive]=[verify] Done
+init: PropSet [pm.dexopt.shared]=[speed] Done
+init: PropSet [dalvik.vm.dex2oat-minidebuginfo]=[true] Done
+init: PropSet [debug.atrace.tags.enableflags]=[0] Done
+init: PropSet [persist.sys.usb.config]=[none] Done
+init: Couldn't load property file '/odm/default.prop': open() failed: No such file or directory: No such file or directory
+init: PropSet [log.tag.stats_log]=[I] Done
+init: PropSet [persist.service.acm.enable]=[0] Done
+selinux: avc:  denied  { set } for  scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.mount.fs' to 'EXT4' in property file '/vendor/default.prop': SELinux permission check failed
+init: PropSet [persist.sys.usb.config]=[mtp] Done
+init: PropSet [camera.disable_zsl_mode]=[1] Done
+init: Created socket '/dev/socket/property_service', mode 666, user 0, group 0
+init: Forked subcontext for 'u:r:vendor_init:s0' with pid 712
+init: Forked subcontext for 'u:r:vendor_init:s0' with pid 713
+init: Parsing file /init.rc...
+random: init: uninitialized urandom read (40 bytes read, 4 bits of entropy available)
+init: Added '/init.environ.rc' to import list
+init: Added '/init.usb.rc' to import list
+random: init: uninitialized urandom read (40 bytes read, 4 bits of entropy available)
+init: Added '/init.virtlab.rc' to import list
+init: Added '/vendor/etc/init/hw/init.virtlab.rc' to import list
+init: Added '/init.usb.configfs.rc' to import list
+init: Added '/init.zygote64_32.rc' to import list
+init: Parsing file /init.environ.rc...
+init: Parsing file /init.usb.rc...
+init: Parsing file /init.virtlab.rc...
+init: Unable to read config file '/init.virtlab.rc': open() failed: No such file or directory
+init: /init.rc: 9: Could not import file '/init.virtlab.rc': No such file or directory
+init: Parsing file /vendor/etc/init/hw/init.virtlab.rc...
+init: Parsing file /init.usb.configfs.rc...
+init: Parsing file /init.zygote64_32.rc...
+init: Parsing directory /system/etc/init...
+init: Parsing file /system/etc/init/android.hidl.allocator@1.0-service.rc...
+init: Parsing file /system/etc/init/atrace.rc...
+init: Parsing file /system/etc/init/audioserver.rc...
+init: Parsing file /system/etc/init/blank_screen.rc...
+init: Parsing file /system/etc/init/bootanim.rc...
+init: Parsing file /system/etc/init/bootlogoupdater.rc...
+init: Parsing file /system/etc/init/bootstat.rc...
+init: Parsing file /system/etc/init/cameraserver.rc...
+init: Parsing file /system/etc/init/cppreopts.rc...
+init: Parsing file /system/etc/init/drmserver.rc...
+init: Parsing file /system/etc/init/dumpstate.rc...
+init: Parsing file /system/etc/init/duraspeed.rc...
+init: Parsing file /system/etc/init/gatekeeperd.rc...
+init: Parsing file /system/etc/init/ged_srv.rc...
+init: Parsing file /system/etc/init/hwservicemanager.rc...
+init: Parsing file /system/etc/init/incidentd.rc...
+init: Parsing file /system/etc/init/init.thermald.rc...
+init: Parsing file /system/etc/init/installd.rc...
+init: Parsing file /system/etc/init/keystore.rc...
+init: Parsing file /system/etc/init/lmkd.rc...
+init: Parsing file /system/etc/init/logd.rc...
+init: Parsing file /system/etc/init/mdnsd.rc...
+init: Parsing file /system/etc/init/mediadrmserver.rc...
+init: Parsing file /system/etc/init/mediaextractor.rc...
+init: Parsing file /system/etc/init/mediametrics.rc...
+init: Parsing file /system/etc/init/mediaserver.rc...
+init: Parsing file /system/etc/init/mtpd.rc...
+init: Parsing file /system/etc/init/netd.rc...
+init: Parsing file /system/etc/init/otapreopt.rc...
+init: Parsing file /system/etc/init/perfetto.rc...
+init: Parsing file /system/etc/init/racoon.rc...
+init: Parsing file /system/etc/init/recovery-persist.rc...
+init: Parsing file /system/etc/init/recovery-refresh.rc...
+init: Parsing file /system/etc/init/servicemanager.rc...
+init: Parsing file /system/etc/init/statsd.rc...
+init: Parsing file /system/etc/init/storaged.rc...
+init: Parsing file /system/etc/init/storagemanagerd.rc...
+init: Parsing file /system/etc/init/surfaceflinger.rc...
+init: Parsing file /system/etc/init/terserver.rc...
+init: Parsing file /system/etc/init/thermalservice.rc...
+init: Parsing file /system/etc/init/tombstoned.rc...
+init: Parsing file /system/etc/init/uncrypt.rc...
+init: Parsing file /system/etc/init/update_engine.rc...
+init: Parsing file /system/etc/init/update_verifier.rc...
+init: Parsing file /system/etc/init/usbd.rc...
+init: Parsing file /system/etc/init/vdc.rc...
+init: Parsing file /system/etc/init/vold.rc...
+init: Parsing file /system/etc/init/wait_for_keymaster.rc...
+init: Parsing file /system/etc/init/wifi-events.rc...
+init: Parsing file /system/etc/init/wificond.rc...
+init: Parsing file /product/etc/init...
+init: Unable to read config file '/product/etc/init': open() failed: No such file or directory
+init: Parsing file /odm/etc/init...
+init: Unable to read config file '/odm/etc/init': open() failed: No such file or directory
+init: Parsing directory /vendor/etc/init...
+init: Parsing file /vendor/etc/init/android.hardware.audio@4.0-service-mediatek.rc...
+init: Parsing file /vendor/etc/init/android.hardware.bluetooth@1.0-service-mediatek.rc...
+init: Parsing file /vendor/etc/init/android.hardware.boot@1.0-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.cas@1.0-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.configstore@1.1-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.drm@1.0-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.drm@1.1-service.clearkey.rc...
+init: Parsing file /vendor/etc/init/android.hardware.drm@1.1-service.widevine.rc...
+init: Parsing file /vendor/etc/init/android.hardware.gatekeeper@1.0-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.graphics.allocator@2.0-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.graphics.composer@2.1-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.health@2.0-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.keymaster@3.0-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.light@2.0-service-mediatek.rc...
+init: Parsing file /vendor/etc/init/android.hardware.media.omx@1.0-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.memtrack@1.0-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.neuralnetworks@1.1-service-apunn.rc...
+init: Parsing file /vendor/etc/init/android.hardware.neuralnetworks@1.1-service-gpunn.rc...
+init: Parsing file /vendor/etc/init/android.hardware.sensors@1.0-service-mediatek.rc...
+init: Parsing file /vendor/etc/init/android.hardware.thermal@1.0-service.rc...
+init: Parsing file /vendor/etc/init/android.hardware.usb@1.1-service-mediatek.rc...
+init: Parsing file /vendor/etc/init/android.hardware.wifi@1.0-service-mediatek.rc...
+init: Parsing file /vendor/etc/init/audiocmdservice_atci.rc...
+init: Parsing file /vendor/etc/init/bootperf.rc...
+init: Parsing file /vendor/etc/init/camerahalserver.rc...
+init: Parsing file /vendor/etc/init/em_hidl_user.rc...
+init: Parsing file /vendor/etc/init/fuelgauged_nvram_init.rc...
+init: Parsing file /vendor/etc/init/gsm0710muxd.rc...
+init: Parsing file /vendor/etc/init/hostapd.android.rc...
+init: Parsing file /vendor/etc/init/init.btmtksdio.rc...
+init: Parsing file /vendor/etc/init/init.thermal.rc...
+init: Parsing file /vendor/etc/init/init.thermal_manager.rc...
+init: Parsing file /vendor/etc/init/init.thermalloadalgod.rc...
+init: Parsing file /vendor/etc/init/init.wlan_mt7663_drv.rc...
+init: Parsing file /vendor/etc/init/kisd.rc...
+init: Parsing file /vendor/etc/init/muxreport.rc...
+init: Parsing file /vendor/etc/init/netdagent.rc...
+init: Parsing file /vendor/etc/init/nvram_daemon.rc...
+init: Parsing file /vendor/etc/init/rild.rc...
+init: Parsing file /vendor/etc/init/rpmb_svc.rc...
+init: Parsing file /vendor/etc/init/vendor.mediatek.hardware.keymanage@1.0-service.rc...
+init: Parsing file /vendor/etc/init/vendor.mediatek.hardware.keymaster_attestation@1.1-service.rc...
+init: Parsing file /vendor/etc/init/vendor.mediatek.hardware.mms@1.5-service.rc...
+init: Parsing file /vendor/etc/init/vendor.mediatek.hardware.mtkcodecservice@1.1-service.rc...
+init: Parsing file /vendor/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc...
+init: Parsing file /vendor/etc/init/vendor.mediatek.hardware.power@2.0-init.rc...
+init: Parsing file /vendor/etc/init/vendor.mediatek.hardware.power@2.0-service.rc...
+init: Added 'vendor.mediatek.hardware.power@2.0-init.rc' to import list
+init: Parsing file vendor.mediatek.hardware.power@2.0-init.rc...
+init: Unable to read config file 'vendor.mediatek.hardware.power@2.0-init.rc': open() failed: No such file or directory
+init: /init.rc: 1: Could not import file 'vendor.mediatek.hardware.power@2.0-init.rc': No such file or directory
+init: Parsing file /vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc...
+init: Parsing file /vendor/etc/init/vndservicemanager.rc...
+init: processing action (early-init) from (/init.rc:14)
+init: Command 'mount cgroup none /acct nodev noexec nosuid cpuacct' action=early-init (/init.rc:28) took 71ms and succeeded
+init: Command 'mount cgroup none /dev/memcg nodev noexec nosuid memory' action=early-init (/init.rc:33) took 55ms and failed: mount() failed: No such file or directory
+init: starting service 'ueventd'...
+init: processing action (wait_for_coldboot_done) from (<Builtin Action>:0)
+random: ueventd: uninitialized urandom read (40 bytes read, 7 bits of entropy available)
+ueventd: ueventd started!
+selinux: SELinux: Loaded file_contexts
+
+ueventd: Parsing file /ueventd.rc...
+ueventd: Parsing file /vendor/ueventd.rc...
+ueventd: Parsing file /odm/ueventd.rc...
+ueventd: Unable to read config file '/odm/ueventd.rc': open() failed: No such file or directory
+ueventd: Parsing file /ueventd.virtlab.rc...
+ueventd: Unable to read config file '/ueventd.virtlab.rc': open() failed: No such file or directory
+ueventd: [libfs_mgr]fs_mgr_read_fstab_dt(): failed to read fstab from dt
+ueventd: Coldboot took 1.608 seconds
+init: wait for '/dev/.coldboot_done' took 1727ms
+init: Command 'wait_for_coldboot_done' action=wait_for_coldboot_done (<Builtin Action>:0) took 1728ms and succeeded
+init: processing action (MixHwrngIntoLinuxRng) from (<Builtin Action>:0)
+init: Command 'MixHwrngIntoLinuxRng' action=MixHwrngIntoLinuxRng (<Builtin Action>:0) took 1ms and failed: Failed to read from /dev/hw_random: No such device
+init: processing action (SetMmapRndBits) from (<Builtin Action>:0)
+init: processing action (SetKptrRestrict) from (<Builtin Action>:0)
+init: processing action (keychord_init) from (<Builtin Action>:0)
+init: processing action (console_init) from (<Builtin Action>:0)
+init: processing action (init) from (/init.rc:41)
+init: Command 'copy /default.prop /dev/urandom' action=init (/init.rc:46) took 1ms and failed: Could not read input file '/default.prop': open() failed: Too many symbolic links encountered
+init: Command 'mount cgroup none /dev/stune nodev noexec nosuid schedtune' action=init (/init.rc:59) took 52ms and failed: mount() failed: No such file or directory
+init: Command 'mount cgroup none /dev/cpuctl nodev noexec nosuid cpu' action=init (/init.rc:152) took 59ms and succeeded
+init: Command 'mount cpuset none /dev/cpuset nodev noexec nosuid' action=init (/init.rc:161) took 2ms and failed: mount() failed: No such device
+init: Command 'mount cgroup2 cg2_bpf /dev/cg2_bpf nodev noexec nosuid' action=init (/init.rc:225) took 1ms and failed: mount() failed: No such device
+Registered swp emulation handler
+init: processing action (init) from (/init.environ.rc:2)
+init: processing action (MixHwrngIntoLinuxRng) from (<Builtin Action>:0)
+init: Command 'MixHwrngIntoLinuxRng' action=MixHwrngIntoLinuxRng (<Builtin Action>:0) took 0ms and failed: Failed to read from /dev/hw_random: No such device
+init: processing action (late-init) from (/init.rc:278)
+init: processing action (late-init) from (/system/etc/init/atrace.rc:3)
+init: processing action (queue_property_triggers) from (<Builtin Action>:0)
+init: processing action (fs) from (/vendor/etc/init/hw/init.virtlab.rc:1)
+init: [libfs_mgr]superblock s_max_mnt_count:65535,/dev/block/vdc
+EXT4-fs (vdc): Ignoring removed nomblk_io_submit option
+EXT4-fs (vdc): mounted filesystem with ordered data mode. Opts: errors=remount-ro,nomblk_io_submit
+init: [libfs_mgr]check_fs(): mount(/dev/block/vdc,/data,ext4)=0: Success
+init: [libfs_mgr]check_fs(): unmount(/data) succeeded
+init: [libfs_mgr]Running /system/bin/e2fsck on /dev/block/vdc
+random: e2fsck: uninitialized urandom read (40 bytes read, 8 bits of entropy available)
+random: e2fsck: uninitialized urandom read (40 bytes read, 10 bits of entropy available)
+audit: type=1400 audit(1798222479.572:4): avc:  denied  { read } for  pid=878 comm="e2fsck" name="vdc" dev="tmpfs" ino=4352 scontext=u:r:fsck:s0 tcontext=u:object_r:block_device:s0 tclass=blk_file permissive=0
+audit: type=1400 audit(1798222479.576:5): avc:  denied  { read write } for  pid=878 comm="e2fsck" name="vdc" dev="tmpfs" ino=4352 scontext=u:r:fsck:s0 tcontext=u:object_r:block_device:s0 tclass=blk_file permissive=0
+e2fsck: e2fsck 1.43.3 (04-Sep-2016)
+
+e2fsck: /system/bin/e2fsck: Permission denied while trying to open /dev/block/vdc
+
+e2fsck:
+
+e2fsck: You must have r/w access to the filesystem or be root
+
+e2fsck: e2fsck terminated by exit(8)
+
+init: [libfs_mgr]e2fsck returned status 0x800
+EXT4-fs (vdc): mounted filesystem with ordered data mode. Opts: (null)
+init: [libfs_mgr]__mount(source=/dev/block/vdc,target=/data,type=ext4)=0: Success
+init: Parsing file /product/etc/init...
+init: Unable to read config file '/product/etc/init': open() failed: No such file or directory
+init: Parsing file /odm/etc/init...
+init: Unable to read config file '/odm/etc/init': open() failed: No such file or directory
+init: Command 'mount_all /vendor/etc/fstab.virtlab' action=fs (/vendor/etc/init/hw/init.virtlab.rc:2) took 549ms and succeeded
+init: processing action (fs) from (/system/etc/init/logd.rc:18)
+init: processing action (fs) from (/system/etc/init/wifi-events.rc:17)
+init: PropSet [sys.wifitracing.started]=[0] Done
+init: processing action (post-fs) from (/init.rc:311)
+init: PropSet [vendor.rild.libpath]=[mtk-ril.so] Done
+init: PropSet [vendor.rild.libargs]=[-d /dev/ttyC0] Done
+init: PropSet [wifi.interface]=[wlan0] Done
+init: PropSet [mediatek.wlan.ctia]=[0] Done
+init: PropSet [wifi.tethering.interface]=[ap0] Done
+init: PropSet [wifi.direct.interface]=[p2p0] Done
+init: PropSet [dalvik.vm.heapgrowthlimit]=[128m] Done
+init: PropSet [dalvik.vm.heapsize]=[256m] Done
+init: PropSet [sys.ipo.pwrdncap]=[2] Done
+init: PropSet [qemu.hw.mainkeys]=[1] Done
+init: PropSet [debug.hwui.render_dirty_regions]=[false] Done
+init: PropSet [sys.ipo.disable]=[1] Done
+init: PropSet [persist.sys.dalvik.vm.lib.2]=[libart.so] Done
+init: PropSet [dalvik.vm.isa.arm64.variant]=[cortex-a53] Done
+init: PropSet [dalvik.vm.isa.arm64.features]=[default] Done
+init: PropSet [dalvik.vm.isa.arm.variant]=[cortex-a53] Done
+init: PropSet [dalvik.vm.isa.arm.features]=[default] Done
+init: PropSet [net.bt.name]=[Android] Done
+init: PropSet [dalvik.vm.stack-trace-dir]=[/data/anr] Done
+init: Couldn't load property file '/odm/build.prop': open() failed: No such file or directory: No such file or directory
+init: Unable to set property 'ro.sf.lcd_density' to '160' in property file '/vendor/build.prop': Read-only property was already set
+init: PropSet [dalvik.vm.heapgrowthlimit]=[128m] Done
+init: PropSet [dalvik.vm.heapsize]=[256m] Done
+selinux: avc:  denied  { set } for property=ro.mediatek.chip_ver pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.mediatek.chip_ver' to 'S01' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.mediatek.platform pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.mediatek.platform' to 'MT8168' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.mtk_sec_video_path_support pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.mtk_sec_video_path_support' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.mtk_venc_inhouse_ready pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.mtk_venc_inhouse_ready' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.mtk_hybrid_encode_support pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.mtk_hybrid_encode_support' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+init: Unable to set property 'ro.opengles.version' to '196610' in property file '/vendor/build.prop': Read-only property was already set
+selinux: avc:  denied  { set } for property=ro.mtk_key_manager_kb_path pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.mtk_key_manager_kb_path' to '4' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.btstack pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.btstack' to 'blueangel' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.sf.hwrotation pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.sf.hwrotation' to '90' in property file '/vendor/build.prop': SELinux permission check failed
+init: PropSet [persist.vendor.connsys.chipid]=[-1] Done
+init: PropSet [service.wcn.driver.ready]=[no] Done
+init: PropSet [drm.service.enabled]=[true] Done
+selinux: avc:  denied  { set } for property=fmradio.driver.enable pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'fmradio.driver.enable' to '0' in property file '/vendor/build.prop': SELinux permission check failed
+init: PropSet [dalvik.vm.mtk-stack-trace-file]=[/data/anr/mtk_traces.txt] Done
+selinux: avc:  denied  { set } for property=mediatek.wlan.chip pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'mediatek.wlan.chip' to 'CONSYS_MT8168' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=mediatek.wlan.module.postfix pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'mediatek.wlan.module.postfix' to '_consys_mt8168' in property file '/vendor/build.prop': SELinux permission check failed
+init: PropSet [vendor.camera.mdp.dre.enable]=[0] Done
+init: PropSet [vendor.camera.mdp.cz.enable]=[0] Done
+selinux: avc:  denied  { set } for property=bt.profiles.avrcp.multiPlayer.enable pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'bt.profiles.avrcp.multiPlayer.enable' to '0' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.mtk_bt_support pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.mtk_bt_support' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.have_aacencode_feature pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.have_aacencode_feature' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.mtk_cta_drm_support pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.mtk_cta_drm_support' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.mtk_bsp_package pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.mtk_bsp_package' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+init: PropSet [persist.vendor.pms_removable]=[1] Done
+selinux: avc:  denied  { set } for property=ro.mtk_multi_patition pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.mtk_multi_patition' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+init: PropSet [persist.service.acm.enable]=[0] Done
+init: PropSet [persist.vendor.vilte_support]=[0] Done
+init: PropSet [persist.vendor.viwifi_support]=[0] Done
+selinux: avc:  denied  { set } for property=persist.radio.mobile.data pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:radio_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'persist.radio.mobile.data' to '0,0' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=persist.meta.dumpdata pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'persist.meta.dumpdata' to '0' in property file '/vendor/build.prop': SELinux permission check failed
+init: PropSet [persist.vendor.radio.mtk_ps2_rat]=[G] Done
+init: PropSet [vendor.mtk.vdec.waitkeyframeforplay]=[1] Done
+selinux: avc:  denied  { set } for property=ro.sys.sdcardfs pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.sys.sdcardfs' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+init: PropSet [persist.vendor.duraspeed.support]=[0] Done
+init: PropSet [persist.vendor.duraspeed.app.on]=[0] Done
+init: PropSet [debug.sf.disable_backpressure]=[1] Done
+selinux: avc:  denied  { set } for property=ro.ksc5601_write pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.ksc5601_write' to '0' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.email_support_ucs2 pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.email_support_ucs2' to '0' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.ussd_ksc5601 pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.ussd_ksc5601' to '0' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=ro.com.google.clientidbase.gmm pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'ro.com.google.clientidbase.gmm' to 'android-mtk' in property file '/vendor/build.prop': SELinux permission check failed
+selinux: avc:  denied  { set } for property=Build.BRAND pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'Build.BRAND' to 'MTK' in property file '/vendor/build.prop': SELinux permission check failed
+init: PropSet [persist.sys.language]=[zh] Done
+init: PropSet [persist.sys.country]=[CN] Done
+init: PropSet [persist.sys.timezone]=[Asia/Shanghai] Done
+init: PropSet [persist.vendor.sys.pq.bluelight.strength]=[210] Done
+init: PropSet [net.hostname]=[XiaoAiTongXueX10A] Done
+init: PropSet [dalvik.vm.foreground-heap-growth-multiplier]=[2.0] Done
+init: PropSet [debug.sf.nobootanimation]=[1] Done
+init: Couldn't load property file '/factory/factory.prop': open() failed: No such file or directory: No such file or directory
+init: [libfs_mgr]fs_mgr_read_fstab_dt(): failed to read fstab from dt
+init: /recovery not specified in fstab
+init: Command 'load_system_props' action=post-fs (/init.rc:317) took 165ms and succeeded
+init: starting service 'logd'...
+init: starting service 'servicemanager'...
+init: Created socket '/dev/socket/logd', mode 666, user 1036, group 1036
+init: Created socket '/dev/socket/logdr', mode 666, user 1036, group 1036
+init: Created socket '/dev/socket/logdw', mode 222, user 1036, group 1036
+init: Opened file '/proc/kmsg', flags 0
+init: Opened file '/dev/kmsg', flags 1
+init: starting service 'hwservicemanager'...
+init: starting service 'vndservicemanager'...
+random: logd: uninitialized urandom read (40 bytes read, 10 bits of entropy available)
+random: servicemanager: uninitialized urandom read (40 bytes read, 10 bits of entropy available)
+random: hwservicemanage: uninitialized urandom read (40 bytes read, 10 bits of entropy available)
+init: Command 'chown system cache /cache' action=post-fs (/init.rc:338) took 1ms and failed: lchown() failed: Read-only file system
+init: Command 'chmod 0770 /cache' action=post-fs (/init.rc:339) took 1ms and failed: fchmodat() failed: Read-only file system
+random: vndservicemanag: uninitialized urandom read (40 bytes read, 10 bits of entropy available)
+init: Command 'restorecon_recursive /cache' action=post-fs (/init.rc:341) took 53ms and succeeded
+selinux: SELinux:  Could not stat /metadata: No such file or directory.
+
+init: processing action (post-fs) from (/system/etc/init/recovery-refresh.rc:1)
+init: starting service 'exec 1 (/system/bin/recovery-refresh)'...
+init: processing action (late-fs) from (/init.rc:376)
+init: starting service 'vendor.boot-hal-1-0'...
+init: starting service 'vendor.keymaster-3-0'...
+init: Command 'class_start early_hal' action=late-fs (/init.rc:382) took 134ms and succeeded
+init: processing action (post-fs-data) from (/init.rc:384)
+init: starting service 'vold'...
+init: Command 'start vold' action=post-fs-data (/init.rc:392) took 91ms and succeeded
+logd.auditd: start
+init: Command 'mkdir /data/bootchart 0755 shell shell' action=post-fs-data (/init.rc:397) took 63ms and succeeded
+init: Command 'write /data/misc/recovery/ro.build.fingerprint ${ro.build.fingerprint}' action=post-fs-data (/init.rc:409) took 111ms and succeeded
+init: Service 'exec 1 (/system/bin/recovery-refresh)' (pid 886) exited with status 254
+init: Command 'mkdir /data/misc/net 0750 root shell' action=post-fs-data (/init.rc:428) took 69ms and succeeded
+binder: 884:884 ioctl 4018620d 7fed949a20 returned -22
+init: PropSet [hwservicemanager.ready]=[true] Done
+init: starting service 'exec 2 (/system/bin/vdc --wait cryptfs init_user0)'...
+init: SVC_EXEC pid 897 (uid 0 gid 0+0 context default) started; waiting...
+init: PropSet [vold.has_adoptable]=[0] Done
+init: PropSet [vold.has_quota]=[0] Done
+init: PropSet [vold.has_reserved]=[0] Done
+init: Service 'vendor.keymaster-3-0' (pid 888) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 888) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 888 in 7ms
+init: Service 'exec 2 (/system/bin/vdc --wait cryptfs init_user0)' (pid 897) exited with status 0 waiting took 1.274000 seconds
+selinux: SELinux: Skipping restorecon_recursive(/data)
+
+init: starting service 'exec 3 (/system/bin/tzdatacheck /system/usr/share/zoneinfo /data/misc/zoneinfo)'...
+init: SVC_EXEC pid 929 (uid 1000 gid 1000+0 context default) started; waiting...
+init: Service 'exec 3 (/system/bin/tzdatacheck /system/usr/share/zoneinfo /data/misc/zoneinfo)' (pid 929) exited with status 0 waiting took 0.163000 seconds
+init: processing action (post-fs-data) from (/init.usb.rc:6)
+init: processing action (post-fs-data) from (/system/etc/init/bootstat.rc:7)
+init: processing action (post-fs-data) from (/system/etc/init/incidentd.rc:21)
+init: processing action (post-fs-data) from (/system/etc/init/otapreopt.rc:3)
+init: starting service 'exec 4 (/system/bin/otapreopt_slot)'...
+init: SVC_EXEC pid 933 (uid 0 gid 0+0 context default) started; waiting...
+init: Service 'exec 4 (/system/bin/otapreopt_slot)' (pid 933) exited with status 1 waiting took 0.460000 seconds
+selinux: SELinux:  Could not stat /data/dalvik-cache/mips: No such file or directory.
+
+selinux: SELinux:  Could not stat /data/dalvik-cache/mips64: No such file or directory.
+
+selinux: SELinux:  Could not stat /data/dalvik-cache/x86: No such file or directory.
+
+selinux: SELinux:  Could not stat /data/dalvik-cache/x86_64: No such file or directory.
+
+init: Command 'restorecon_recursive /data/dalvik-cache/arm /data/dalvik-cache/arm64 /data/dalvik-cache/mips /data/dalvik-cache/mips64 /data/dalvik-cache/x86 /data/dalvik-cache/x86_64' action=post-fs-data (/system/etc/init/otapreopt.rc:8) took 188ms and succeeded
+init: processing action (post-fs-data) from (/system/etc/init/recovery-persist.rc:1)
+init: starting service 'exec 5 (/system/bin/recovery-persist)'...
+init: processing action (post-fs-data) from (/system/etc/init/statsd.rc:25)
+init: processing action (post-fs-data) from (/vendor/etc/init/android.hardware.audio@4.0-service-mediatek.rc:1)
+init: processing action (post-fs-data) from (/vendor/etc/init/hostapd.android.rc:9)
+init: processing action (post-fs-data) from (/vendor/etc/init/kisd.rc:6)
+init: starting service 'kisd'...
+init: processing action (post-fs-data) from (/vendor/etc/init/rild.rc:1)
+init: processing action (post-fs-data) from (/vendor/etc/init/vendor.mediatek.hardware.power@2.0-init.rc:1)
+init: Service 'exec 5 (/system/bin/recovery-persist)' (pid 936) exited with status 0
+init: processing action (ro.crypto.state=unsupported && zygote-start) from (/init.rc:567)
+init: starting service 'update_verifier_nonencrypted'...
+init: SVC_EXEC pid 938 (uid 0 gid 2001+1 context default) started; waiting...
+init: Service 'update_verifier_nonencrypted' (pid 938) exited with status 0 waiting took 0.204000 seconds
+init: starting service 'netd'...
+init: starting service 'zygote'...
+init: Created socket '/dev/socket/netd', mode 660, user 0, group 1000
+init: Created socket '/dev/socket/dnsproxyd', mode 660, user 0, group 3003
+init: Created socket '/dev/socket/mdns', mode 660, user 0, group 1000
+init: starting service 'zygote_secondary'...
+init: Created socket '/dev/socket/fwmarkd', mode 660, user 0, group 3003
+init: Created socket '/dev/socket/zygote', mode 660, user 0, group 1000
+init: processing action (load_persist_props_action) from (/init.rc:268)
+init: Created socket '/dev/socket/zygote_secondary', mode 660, user 0, group 1000
+init: PropSet [persist.sys.locale]=[zh-CN] Done
+init: PropSet [persist.sys.language]=[] Done
+init: PropSet [persist.sys.country]=[] Done
+init: PropSet [persist.sys.localevar]=[] Done
+init: PropSet [persist.vendor.sys.pq.mdp.color.idx]=[0] Done
+init: PropSet [persist.vendor.sys.pq.adl.idx]=[0] Done
+init: PropSet [persist.vendor.sys.pq.iso.shp.en]=[2] Done
+init: PropSet [persist.sys.dalvik.vm.lib.2]=[libart.so] Done
+init: PropSet [persist.vendor.sys.pq.ultrares.en]=[2] Done
+init: PropSet [persist.vendor.sys.pq.mdp.color.dbg]=[1] Done
+init: PropSet [persist.vendor.sys.pq.hdr.en]=[1] Done
+init: PropSet [persist.vendor.sys.pq.mdp.ccorr.en]=[2] Done
+init: PropSet [persist.vendor.sys.pq.mdp.dre.en]=[2] Done
+init: PropSet [persist.vendor.sys.pq.bluelight.default]=[128] Done
+init: PropSet [persist.vendor.sys.pq.shp.idx]=[2] Done
+init: Couldn't load property file '/system/rw.prop': open() failed: No such file or directory: No such file or directory
+init: Couldn't load property file '/vendor/rw.prop': open() failed: No such file or directory: No such file or directory
+init: Command 'load_persist_props' action=load_persist_props_action (/init.rc:269) took 266ms and succeeded
+init: starting service 'logd-reinit'...
+init: Command 'start logd-reinit' action=load_persist_props_action (/init.rc:271) took 153ms and succeeded
+init: processing action (firmware_mounts_complete) from (/init.rc:274)
+init: processing action (early-boot) from (/system/etc/init/installd.rc:5)
+init: Command 'mkdir /config/sdcardfs/extensions/1055' action=early-boot (/system/etc/init/installd.rc:6) took 75ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056' action=early-boot (/system/etc/init/installd.rc:7) took 109ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1057' action=early-boot (/system/etc/init/installd.rc:8) took 122ms and succeeded
+init: starting service 'vendor.keymaster-3-0'...
+init: Command 'mkdir /config/sdcardfs/extensions/1056/3gpp' action=early-boot (/system/etc/init/installd.rc:9) took 579ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/3gp' action=early-boot (/system/etc/init/installd.rc:10) took 373ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/3g2' action=early-boot (/system/etc/init/installd.rc:12) took 361ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/m4v' action=early-boot (/system/etc/init/installd.rc:18) took 184ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/mpg' action=early-boot (/system/etc/init/installd.rc:21) took 252ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/mp4' action=early-boot (/system/etc/init/installd.rc:23) took 262ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/qt' action=early-boot (/system/etc/init/installd.rc:25) took 113ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/webm' action=early-boot (/system/etc/init/installd.rc:28) took 937ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/lsx' action=early-boot (/system/etc/init/installd.rc:30) took 378ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/mkv' action=early-boot (/system/etc/init/installd.rc:31) took 301ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/asf' action=early-boot (/system/etc/init/installd.rc:33) took 279ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/asx' action=early-boot (/system/etc/init/installd.rc:34) took 82ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/wm' action=early-boot (/system/etc/init/installd.rc:35) took 179ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/wmv' action=early-boot (/system/etc/init/installd.rc:36) took 127ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1056/movie' action=early-boot (/system/etc/init/installd.rc:39) took 508ms and succeeded
+init: Command 'mkdir /config/sdcardfs/extensions/1057/gif' action=early-boot (/system/etc/init/installd.rc:42) took 108ms and succeeded
+logd.daemon: reinit
+init: Command 'mkdir /config/sdcardfs/extensions/1057/jpe' action=early-boot (/system/etc/init/installd.rc:45) took 127ms and succeeded
+init: Service 'logd-reinit' (pid 942) exited with status 0
+type=1400 audit(1798222494.740:6): avc: denied { read } for pid=940 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+init: processing action (boot) from (/init.rc:581)
+init: PropSet [net.tcp.default_init_rwnd]=[60] Done
+init: starting service 'hidl_memory'...
+init: starting service 'vendor.audio-hal-4-0'...
+init: starting service 'bluetooth-1-0'...
+init: starting service 'vendor.cas-hal-1-0'...
+init: starting service 'vendor.configstore-hal'...
+init: starting service 'vendor.drm-hal-1-0'...
+init: starting service 'vendor.drm-clearkey-hal-1-1'...
+init: starting service 'vendor.drm-widevine-hal-1-1'...
+init: starting service 'vendor.gatekeeper-1-0'...
+init: starting service 'vendor.gralloc-2-0'...
+init: starting service 'vendor.hwcomposer-2-1'...
+init: starting service 'health-hal-2-0'...
+init: Opened file '/dev/kmsg', flags 1
+init: starting service 'light-hal-2-0'...
+init: starting service 'vendor.memtrack-hal-1-0'...
+init: starting service 'neuralnetworks_hal_service_apunn'...
+init: starting service 'neuralnetworks_hal_service_gpunn'...
+init: starting service 'vendor.thermal-hal-1-0'...
+init: starting service 'vendor.usb-hal-1-1'...
+init: starting service 'vendor.wifi_hal_legacy'...
+init: starting service 'keymanage-1-0'...
+init: starting service 'mtkcodecservice-1-1'...
+capability: warning: `main' uses 32-bit capabilities (legacy support in use)
+init: starting service 'nvram-hidl-1-1'...
+init: starting service 'power-hal-2-0'...
+init: Command 'class_start hal' action=boot (/init.rc:676) took 6853ms and succeeded
+init: Service 'vendor.keymaster-3-0' (pid 943) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 943) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 943 in 2ms
+init: starting service 'audioserver'...
+init: starting service 'bootlogoupdater'...
+init: starting service 'lmkd'...
+init: starting service 'surfaceflinger'...
+init: Created socket '/dev/socket/lmkd', mode 660, user 1000, group 1000
+healthd: No battery devices found
+init: Failed to bind socket 'pdx/system/vr/display/client': No such file or directory
+init: Could not start service 'terservice' as part of class 'core': File /system/bin/terservice(labeled "u:object_r:system_file:s0") has incorrect label or no domain transition from u:r:init:s0 to another SELinux domain defined. Have you configured your service correctly? https://source.android.com/security/selinux/device-policy#label_new_services_and_address_denials
+init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+init: starting service 'thermalservice'...
+init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+init: Command 'class_start core' action=boot (/init.rc:678) took 2704ms and succeeded
+init: starting service 'vendor.keymaster-3-0'...
+healthd: battery none chg=
+init: processing action (boot) from (/init.usb.rc:21)
+init: PropSet [sys.usb.configfs]=[0] Done
+init: Command 'setprop sys.usb.configfs 0' action=boot (/init.usb.rc:22) took 79ms and succeeded
+init: processing action (persist.sys.usb.config=* && boot) from (/init.usb.rc:102)
+init: PropSet [sys.usb.config]=[mtp] Done
+init: processing action (boot) from (/vendor/etc/init/hw/init.virtlab.rc:13)
+type=1400 audit(1798222494.760:9): avc: denied { read } for pid=940 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0 duplicate messages suppressed
+type=1400 audit(1798222506.072:10): avc: denied { getattr } for pid=1 comm="init" path="/system/bin/logcat" dev="vdb" ino=2979 scontext=u:r:init:s0 tcontext=u:object_r:logcat_exec:s0 tclass=file permissive=0
+init: Command 'start virt_trace' action=boot (/vendor/etc/init/hw/init.virtlab.rc:14) took 178ms and failed: Could not start service: Cannot find '/system/bin/logcat': Permission denied
+init: processing action (boot) from (/system/etc/init/bootstat.rc:61)
+init: PropSet [sys.logbootcomplete]=[1] Done
+init: Command 'setprop sys.logbootcomplete 1' action=boot (/system/etc/init/bootstat.rc:62) took 161ms and succeeded
+init: processing action (boot) from (/system/etc/init/dumpstate.rc:1)
+init: processing action (boot) from (/system/etc/init/duraspeed.rc:1)
+init: Command 'chown system system /proc/cpu_loading/poltime_nsecs' action=boot (/system/etc/init/duraspeed.rc:7) took 81ms and failed: lchown() failed: No such file or directory
+init: Command 'chown system system /proc/cpu_loading/uevent_enable' action=boot (/system/etc/init/duraspeed.rc:11) took 57ms and failed: lchown() failed: No such file or directory
+init: processing action (boot) from (/system/etc/init/ged_srv.rc:12)
+init: processing action (boot) from (/vendor/etc/init/android.hardware.usb@1.1-service-mediatek.rc:1)
+init: processing action (boot) from (/vendor/etc/init/init.wlan_mt7663_drv.rc:1)
+wlan_drv_gen4_mt7663_prealloc: disagrees about version of symbol module_layout
+init: Command 'insmod /vendor/lib/modules/wlan_drv_gen4_mt7663_prealloc.ko' action=boot (/vendor/etc/init/init.wlan_mt7663_drv.rc:2) took 73ms and failed: finit_module for "/vendor/lib/modules/wlan_drv_gen4_mt7663_prealloc.ko" failed: Exec format error
+wlan_drv_gen4_mt7663: disagrees about version of symbol module_layout
+init: Command 'insmod /vendor/lib/modules/wlan_drv_gen4_mt7663.ko' action=boot (/vendor/etc/init/init.wlan_mt7663_drv.rc:3) took 260ms and failed: finit_module for "/vendor/lib/modules/wlan_drv_gen4_mt7663.ko" failed: Exec format error
+init: processing action (enable_property_trigger) from (<Builtin Action>:0)
+init: processing action (security.perf_harden=1) from (/init.rc:735)
+init: processing action (nonencrypted) from (/init.rc:680)
+init: Could not start service 'flash_recovery' as part of class 'main': Cannot find '/system/bin/install-recovery.sh': No such file or directory
+init: starting service 'cameraserver'...
+init: couldn't write 997 to /dev/cpuset/camera-daemon/tasks: No such file or directory
+init: starting service 'drm'...
+init: starting service 'incidentd'...
+init: starting service 'thermald'...
+init: starting service 'installd'...
+init: starting service 'keystore'...
+init: starting service 'mediadrm'...
+init: starting service 'mediaextractor'...
+init: starting service 'mediametrics'...
+init: starting service 'media'...
+init: starting service 'statsd'...
+init: starting service 'storaged'...
+init: Created socket '/dev/socket/statsdw', mode 222, user 1066, group 1066
+init: Failed to open file '/d/mmc0/mmc0:0001/ext_csd': No such file or directory
+init: starting service 'wificond'...
+init: starting service 'mediacodec'...
+init: starting service 'sensors-hal-1-0'...
+init: starting service 'camerahalserver'...
+init: couldn't write 1034 to /dev/cpuset/camera-daemon/tasks: No such file or directory
+init: starting service 'fuelgauged_nvram'...
+init: starting service 'thermal'...
+init: starting service 'thermal_manager'...
+init: starting service 'thermalloadalgod'...
+init: starting service 'nvram_daemon'...
+init: starting service 'pq-2-2'...
+init: Command 'class_start main' action=nonencrypted (/init.rc:681) took 5664ms and succeeded
+init: Service 'vendor.keymaster-3-0' (pid 987) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 987) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 987 in 1ms
+init: starting service 'gatekeeperd'...
+init: starting service 'tombstoned'...
+init: starting service 'usbd'...
+init: Created socket '/dev/socket/tombstoned_crash', mode 666, user 1000, group 1000
+init: Created socket '/dev/socket/tombstoned_intercept', mode 666, user 1000, group 1000
+init: starting service 'netdagent'...
+init: Created socket '/dev/socket/tombstoned_java_trace', mode 666, user 1000, group 1000
+init: starting service 'rpmb_svc'...
+init: Command 'class_start late_start' action=nonencrypted (/init.rc:682) took 1446ms and succeeded
+init: starting service 'vendor.keymaster-3-0'...
+selinux: avc:  denied  { set } for property=vendor.sys.boot.reason pid=982 uid=0 gid=1003 scontext=u:r:boot_logo_updater:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=property_service permissive=0
+
+init: Unable to set property 'vendor.sys.boot.reason' to '0' from uid:0 gid:1003 pid:982: SELinux permission check failed
+type=1400 audit(1798222506.072:10): avc: denied { getattr } for pid=1 comm="init" path="/system/bin/logcat" dev="vdb" ino=2979 scontext=u:r:init:s0 tcontext=u:object_r:logcat_exec:s0 tclass=file permissive=0
+type=1400 audit(1798222514.872:11): avc: denied { read } for pid=982 comm="boot_logo_updat" name="cmdline" dev="proc" ino=4026531913 scontext=u:r:boot_logo_updater:s0 tcontext=u:object_r:proc_cmdline:s0 tclass=file permissive=0
+init: processing action (init.svc.mediadrm=running) from (/vendor/etc/init/android.hardware.drm@1.1-service.widevine.rc:1)
+init: Command 'start vendor.move_data_sh' action=init.svc.mediadrm=running (/vendor/etc/init/android.hardware.drm@1.1-service.widevine.rc:3) took 90ms and failed: Could not start service: File /system/bin/move_widevine_data.sh(labeled "u:object_r:system_file:s0") has incorrect label or no domain transition from u:r:init:s0 to another SELinux domain defined. Have you configured your service correctly? https://source.android.com/security/selinux/device-policy#label_new_services_and_address_denials
+type=1400 audit(1798222514.872:11): avc: denied { read } for pid=982 comm="boot_logo_updat" name="cmdline" dev="proc" ino=4026531913 scontext=u:r:boot_logo_updater:s0 tcontext=u:object_r:proc_cmdline:s0 tclass=file permissive=0
+type=1400 audit(1798222515.712:12): avc: denied { module_request } for pid=1031 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+init: Service 'bootlogoupdater' (pid 982) exited with status 0
+init: Service 'thermal_manager' (pid 1037) exited with status 255
+type=1400 audit(1798222516.212:14): avc: denied { module_request } for pid=1031 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0 duplicate messages suppressed
+type=1400 audit(1798222517.016:16): avc: denied { read } for pid=984 comm="surfaceflinger" name="u:object_r:persist_aee_prop:s0" dev="tmpfs" ino=3416 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:persist_aee_prop:s0 tclass=file permissive=0
+type=1400 audit(1798222517.016:16): avc: denied { read } for pid=984 comm="surfaceflinger" name="u:object_r:persist_aee_prop:s0" dev="tmpfs" ino=3416 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:persist_aee_prop:s0 tclass=file permissive=0
+type=1400 audit(1798222516.996:15): avc: denied { module_request } for pid=1038 comm="thermalloadalgo" kmod="net-pf-16-proto-27" scontext=u:r:thermalloadalgod:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+init: Service 'rpmb_svc' (pid 1049) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1049) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1049 in 1ms
+init: Service 'usbd' (pid 1047) exited with status 0
+init: Service 'nvram_daemon' (pid 1039) exited with status 1
+init: Received control message 'interface_start' for 'android.hardware.keymaster@3.0::IKeymasterDevice/default' from pid: 884 (/system/bin/hwservicemanager)
+init: Could not find service hosting interface android.hardware.keymaster@3.0::IKeymasterDevice/default
+init: Received control message 'interface_start' for 'android.hardware.keymaster@3.0::IKeymasterDevice/default' from pid: 884 (/system/bin/hwservicemanager)
+init: Could not find service hosting interface android.hardware.keymaster@3.0::IKeymasterDevice/default
+init: Service 'vendor.keymaster-3-0' (pid 1050) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1050) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1050 in 0ms
+init: starting service 'rpmb_svc'...
+init: starting service 'vendor.keymaster-3-0'...
+init: PropSet [vendor.debug.pq.shp.en]=[2] Done
+init: PropSet [vendor.debug.pq.dshp.en]=[2] Done
+init: PropSet [persist.vendor.sys.pq.mdp.color.idx]=[0] Done
+init: PropSet [persist.vendor.sys.pq.adl.idx]=[0] Done
+init: PropSet [persist.vendor.sys.pq.iso.shp.en]=[2] Done
+init: PropSet [persist.vendor.sys.pq.ultrares.en]=[2] Done
+init: PropSet [persist.vendor.sys.pq.mdp.color.dbg]=[1] Done
+init: PropSet [persist.vendor.sys.pq.hdr.en]=[1] Done
+init: PropSet [vendor.debug.pq.adl.dbg]=[0] Done
+init: PropSet [vendor.debug.pq.hdr.dbg]=[0] Done
+init: PropSet [vendor.debug.pq.hdrdriver.dbg]=[0] Done
+init: Service 'rpmb_svc' (pid 1068) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1068) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1068 in 1ms
+init: PropSet [persist.sys.dalvik.vm.lib.2]=[libart.so] Done
+init: PropSet [persist.vendor.sys.pq.mdp.ccorr.en]=[2] Done
+init: PropSet [persist.vendor.sys.pq.mdp.dre.en]=[2] Done
+init: PropSet [vendor.debug.pq.dre.dbg]=[0] Done
+init: PropSet [vendor.debug.pq.acaltm.dbg]=[0] Done
+init: PropSet [vendor.debug.pq.dredriver.dbg]=[0] Done
+init: PropSet [vendor.debug.pq.dre.demowin.x]=[536805376] Done
+init: PropSet [vendor.debug.pq.dredriver.blk]=[0] Done
+init: PropSet [vendor.debug.pq.dre.isp.tuning]=[0] Done
+init: PropSet [vendor.debug.pq.cz.isp.tuning]=[0] Done
+init: PropSet [persist.vendor.sys.pq.bluelight.default]=[128] Done
+init: PropSet [persist.vendor.sys.pq.shp.idx]=[2] Done
+init: Service 'vendor.keymaster-3-0' (pid 1069) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1069) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1069 in 1ms
+type=1400 audit(1798222516.996:15): avc: denied { module_request } for pid=1038 comm="thermalloadalgo" kmod="net-pf-16-proto-27" scontext=u:r:thermalloadalgod:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+type=1400 audit(1798222524.112:17): avc: denied { read } for pid=1034 comm="camerahalserver" name="u:object_r:default_prop:s0" dev="tmpfs" ino=3224 scontext=u:r:mtk_hal_camera:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+type=1400 audit(1798222524.112:17): avc: denied { read } for pid=1034 comm="camerahalserver" name="u:object_r:default_prop:s0" dev="tmpfs" ino=3224 scontext=u:r:mtk_hal_camera:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+type=1400 audit(1798222524.208:18): avc: denied { read } for pid=1032 comm="omx@1.0-service" name="u:object_r:default_prop:s0" dev="tmpfs" ino=3224 scontext=u:r:mediacodec:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+init: PropSet [service.sf.present_timestamp]=[1] Done
+init: PropSet [service.bootanim.exit]=[0] Done
+init: Received control message 'start' for 'bootanim' from pid: 984 (/system/bin/surfaceflinger)
+init: starting service 'bootanim'...
+init: starting service 'rpmb_svc'...
+init: starting service 'vendor.keymaster-3-0'...
+type=1400 audit(1798222524.208:18): avc: denied { read } for pid=1032 comm="omx@1.0-service" name="u:object_r:default_prop:s0" dev="tmpfs" ino=3224 scontext=u:r:mediacodec:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+type=1400 audit(1798222526.156:19): avc: denied { read } for pid=1022 comm="mediaextractor" name="uptime" dev="proc" ino=4026531921 scontext=u:r:mediaextractor:s0 tcontext=u:object_r:proc_uptime:s0 tclass=file permissive=0
+init: Service 'rpmb_svc' (pid 1091) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1091) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1091 in 1ms
+type=1400 audit(1798222526.156:19): avc: denied { read } for pid=1022 comm="mediaextractor" name="uptime" dev="proc" ino=4026531921 scontext=u:r:mediaextractor:s0 tcontext=u:object_r:proc_uptime:s0 tclass=file permissive=0
+type=1400 audit(1798222526.836:20): avc: denied { read } for pid=1028 comm="mediaserver" name="uptime" dev="proc" ino=4026531921 scontext=u:r:mediaserver:s0 tcontext=u:object_r:proc_uptime:s0 tclass=file permissive=0
+init: Service 'vendor.keymaster-3-0' (pid 1092) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1092) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1092 in 7ms
+init: starting service 'rpmb_svc'...
+init: starting service 'vendor.keymaster-3-0'...
+init: Service 'rpmb_svc' (pid 1121) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1121) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1121 in 1ms
+init: Service 'vendor.keymaster-3-0' (pid 1122) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1122) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1122 in 0ms
+type=1400 audit(1798222526.836:20): avc: denied { read } for pid=1028 comm="mediaserver" name="uptime" dev="proc" ino=4026531921 scontext=u:r:mediaserver:s0 tcontext=u:object_r:proc_uptime:s0 tclass=file permissive=0
+type=1400 audit(1798222532.376:21): avc: denied { read } for pid=1034 comm="camerahalserver" name="u:object_r:default_prop:s0" dev="tmpfs" ino=3224 scontext=u:r:mtk_hal_camera:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+init: PropSet [sys.rescue_boot_count]=[1] Done
+init: starting service 'rpmb_svc'...
+type=1400 audit(1798222532.412:24): avc: denied { read } for pid=1034 comm="camerahalserver" name="u:object_r:default_prop:s0" dev="tmpfs" ino=3224 scontext=u:r:mtk_hal_camera:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0 duplicate messages suppressed
+type=1400 audit(1798222534.836:25): avc: denied { read } for pid=1090 comm="bootanimation" name="uptime" dev="proc" ino=4026531921 scontext=u:r:bootanim:s0 tcontext=u:object_r:proc_uptime:s0 tclass=file permissive=0
+init: starting service 'vendor.keymaster-3-0'...
+init: Service 'rpmb_svc' (pid 1145) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1145) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1145 in 1ms
+init: Service 'bootanim' (pid 1090) exited with status 0
+init: Service 'vendor.keymaster-3-0' (pid 1146) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1146) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1146 in 1ms
+healthd: battery none chg=
+init: starting service 'rpmb_svc'...
+init: starting service 'vendor.keymaster-3-0'...
+init: Service 'rpmb_svc' (pid 1168) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1168) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1168 in 2ms
+init: Service 'vendor.keymaster-3-0' (pid 1169) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1169) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1169 in 1ms
+healthd: battery none chg=
+healthd: battery none chg=
+init: starting service 'rpmb_svc'...
+init: starting service 'vendor.keymaster-3-0'...
+init: Service 'rpmb_svc' (pid 1196) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1196) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1196 in 1ms
+type=1400 audit(1798222534.836:25): avc: denied { read } for pid=1090 comm="bootanimation" name="uptime" dev="proc" ino=4026531921 scontext=u:r:bootanim:s0 tcontext=u:object_r:proc_uptime:s0 tclass=file permissive=0
+type=1400 audit(1798222546.472:26): avc: denied { read } for pid=941 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+init: Service 'vendor.keymaster-3-0' (pid 1197) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1197) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1197 in 1ms
+init: starting service 'rpmb_svc'...
+init: starting service 'vendor.keymaster-3-0'...
+init: Service 'rpmb_svc' (pid 1210) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1210) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1210 in 12ms
+init: Service 'vendor.keymaster-3-0' (pid 1211) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1211) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1211 in 1ms
+random: nonblocking pool is initialized
+init: starting service 'rpmb_svc'...
+init: starting service 'vendor.keymaster-3-0'...
+init: Service 'rpmb_svc' (pid 1220) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1220) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1220 in 7ms
+init: Service 'vendor.keymaster-3-0' (pid 1221) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1221) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1221 in 1ms
+init: starting service 'rpmb_svc'...
+init: starting service 'vendor.keymaster-3-0'...
+init: Service 'rpmb_svc' (pid 1232) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1232) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1232 in 1ms
+init: Service 'vendor.keymaster-3-0' (pid 1233) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1233) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1233 in 1ms
+type=1400 audit(1798222546.540:29): avc: denied { read } for pid=941 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0 duplicate messages suppressed
+type=1400 audit(1798222563.644:30): avc: denied { open } for pid=941 comm="main" path="/vendor/lib/libpq_cust.so" dev="vda" ino=766 scontext=u:r:zygote:s0 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0
+init: starting service 'rpmb_svc'...
+init: starting service 'vendor.keymaster-3-0'...
+init: Service 'rpmb_svc' (pid 1238) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1238) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1238 in 1ms
+init: Service 'vendor.keymaster-3-0' (pid 1239) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1239) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1239 in 1ms
+init: Untracked pid 1222 exited with status 0
+init: Untracked pid 1225 exited with status 0
+binder: release 989:1190 transaction 4644 out, still active
+init: Service 'zygote' (pid 940) received signal 9
+init: Sending signal 9 to service 'zygote' (pid 940) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 940 in 1ms
+init: Command 'write /sys/power/state on' action=onrestart (<Service 'zygote' onrestart>:2) took 1ms and failed: Unable to write to file '/sys/power/state': Unable to write file contents: Invalid argument
+init: Sending signal 9 to service 'audioserver' (pid 981) process group...
+libprocessgroup: Successfully killed process cgroup uid 1041 pid 981 in 32ms
+init: Sending signal 9 to service 'cameraserver' (pid 997) process group...
+libprocessgroup: Successfully killed process cgroup uid 1047 pid 997 in 20ms
+init: Sending signal 9 to service 'media' (pid 1028) process group...
+libprocessgroup: Successfully killed process cgroup uid 1013 pid 1028 in 19ms
+init: Sending signal 9 to service 'netd' (pid 939) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 939 in 47ms
+init: Sending signal 9 to service 'wificond' (pid 1031) process group...
+libprocessgroup: Successfully killed process cgroup uid 1010 pid 1031 in 17ms
+init: Service 'netd' (pid 939) received signal 9
+init: Sending signal 9 to service 'zygote_secondary' (pid 941) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 941 in 86ms
+init: Command 'restart zygote_secondary' action=onrestart (<Service 'netd' onrestart>:2) took 90ms and succeeded
+init: Service 'zygote_secondary' (pid 941) received signal 9
+init: Service 'audioserver' (pid 981) received signal 9
+init: Sending signal 9 to service 'vendor.audio-hal-4-0' (pid 955) process group...
+libprocessgroup: Successfully killed process cgroup uid 1041 pid 955 in 24ms
+init: Command 'restart audio-hal-4-0' action=onrestart (<Service 'audioserver' onrestart>:2) took 0ms and failed: service audio-hal-4-0 not found
+init: Service 'vendor.audio-hal-4-0' (pid 955) received signal 9
+init: Service 'cameraserver' (pid 997) received signal 9
+init: Service 'media' (pid 1028) received signal 9
+init: Service 'wificond' (pid 1031) received signal 9
+init: Untracked pid 957 received signal 9
+init: Untracked pid 958 received signal 9
+init: starting service 'zygote'...
+init: starting service 'zygote_secondary'...
+init: Created socket '/dev/socket/zygote', mode 660, user 0, group 1000
+init: starting service 'audioserver'...
+init: Created socket '/dev/socket/zygote_secondary', mode 660, user 0, group 1000
+init: starting service 'cameraserver'...
+init: couldn't write 1246 to /dev/cpuset/camera-daemon/tasks: No such file or directory
+init: starting service 'media'...
+init: starting service 'netd'...
+init: starting service 'wificond'...
+init: Created socket '/dev/socket/netd', mode 660, user 0, group 1000
+init: starting service 'vendor.audio-hal-4-0'...
+init: Created socket '/dev/socket/dnsproxyd', mode 660, user 0, group 3003
+init: Created socket '/dev/socket/mdns', mode 660, user 0, group 1000
+init: starting service 'vendor.keymaster-3-0'...
+init: Created socket '/dev/socket/fwmarkd', mode 660, user 0, group 3003
+init: starting service 'rpmb_svc'...
+type=1400 audit(1798222563.644:30): avc: denied { open } for pid=941 comm="main" path="/vendor/lib/libpq_cust.so" dev="vda" ino=766 scontext=u:r:zygote:s0 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0
+type=1400 audit(1798222575.860:31): avc: denied { read } for pid=1243 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+init: Service 'rpmb_svc' (pid 1262) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1262) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1262 in 26ms
+type=1400 audit(1798222575.872:34): avc: denied { read } for pid=1243 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0 duplicate messages suppressed
+type=1400 audit(1798222578.452:35): avc: denied { module_request } for pid=1251 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+init: Service 'vendor.keymaster-3-0' (pid 1253) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1253) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1253 in 1ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1267) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1267) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1267 in 54ms
+init: Service 'vendor.keymaster-3-0' (pid 1263) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1263) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1263 in 1ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+type=1400 audit(1798222578.824:37): avc: denied { module_request } for pid=1251 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0 duplicate messages suppressed
+type=1400 audit(1798222586.012:38): avc: denied { read } for pid=1247 comm="mediaserver" name="uptime" dev="proc" ino=4026531921 scontext=u:r:mediaserver:s0 tcontext=u:object_r:proc_uptime:s0 tclass=file permissive=0
+init: Service 'rpmb_svc' (pid 1295) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1295) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1295 in 6ms
+init: Service 'vendor.keymaster-3-0' (pid 1287) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1287) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1287 in 2ms
+init: PropSet [persist.sys.dalvik.vm.lib.2]=[libart.so] Done
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: PropSet [sys.rescue_boot_count]=[2] Done
+init: Service 'vendor.keymaster-3-0' (pid 1333) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1333) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1333 in 16ms
+init: Service 'rpmb_svc' (pid 1335) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1335) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1335 in 1ms
+binder: release 1033:1033 transaction 4644 in, still active
+binder: send failed reply for transaction 4644, target dead
+binder: release 1033:1188 transaction 7756 in, still active
+binder: send failed reply for transaction 7756 to 1290:1364
+init: Service 'sensors-hal-1-0' (pid 1033) exited with status 255
+init: Sending signal 9 to service 'sensors-hal-1-0' (pid 1033) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1033 in 1ms
+healthd: battery none chg=
+healthd: battery none chg=
+init: starting service 'sensors-hal-1-0'...
+init: starting service 'vendor.keymaster-3-0'...
+init: Received control message 'interface_start' for 'android.hardware.sensors@1.0::ISensors/default' from pid: 884 (/system/bin/hwservicemanager)
+init: Could not find service hosting interface android.hardware.sensors@1.0::ISensors/default
+init: Received control message 'interface_start' for 'android.hardware.sensors@1.0::ISensors/default' from pid: 884 (/system/bin/hwservicemanager)
+init: Could not find service hosting interface android.hardware.sensors@1.0::ISensors/default
+init: starting service 'rpmb_svc'...
+type=1400 audit(1798222586.012:38): avc: denied { read } for pid=1247 comm="mediaserver" name="uptime" dev="proc" ino=4026531921 scontext=u:r:mediaserver:s0 tcontext=u:object_r:proc_uptime:s0 tclass=file permissive=0
+type=1400 audit(1798222596.016:39): avc: denied { read } for pid=1244 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+init: Service 'vendor.keymaster-3-0' (pid 1369) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1369) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1369 in 1ms
+init: Service 'rpmb_svc' (pid 1373) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1373) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1373 in 1ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1386) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1386) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1386 in 1ms
+init: Service 'vendor.keymaster-3-0' (pid 1385) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1385) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1385 in 1ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1388) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1388) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1388 in 15ms
+init: Service 'vendor.keymaster-3-0' (pid 1387) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1387) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1387 in 1ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'vendor.keymaster-3-0' (pid 1390) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1390) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1390 in 6ms
+init: Service 'rpmb_svc' (pid 1391) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1391) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1391 in 1ms
+type=1400 audit(1798222596.096:42): avc: denied { read } for pid=1244 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0 duplicate messages suppressed
+type=1400 audit(1798222612.572:43): avc: denied { open } for pid=1244 comm="main" path="/vendor/lib/libpq_cust.so" dev="vda" ino=766 scontext=u:r:zygote:s0 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0
+init: Untracked pid 1380 exited with status 0
+init: Untracked pid 1383 exited with status 0
+binder: release 1290:1377 transaction 7919 out, still active
+init: Service 'zygote' (pid 1243) received signal 9
+init: Sending signal 9 to service 'zygote' (pid 1243) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1243 in 2ms
+init: Command 'write /sys/power/state on' action=onrestart (<Service 'zygote' onrestart>:2) took 2ms and failed: Unable to write to file '/sys/power/state': Unable to write file contents: Invalid argument
+init: Sending signal 9 to service 'audioserver' (pid 1245) process group...
+libprocessgroup: Successfully killed process cgroup uid 1041 pid 1245 in 73ms
+init: Command 'restart audioserver' action=onrestart (<Service 'zygote' onrestart>:3) took 78ms and succeeded
+init: Sending signal 9 to service 'cameraserver' (pid 1246) process group...
+libprocessgroup: Successfully killed process cgroup uid 1047 pid 1246 in 39ms
+init: Sending signal 9 to service 'media' (pid 1247) process group...
+libprocessgroup: Successfully killed process cgroup uid 1013 pid 1247 in 33ms
+init: Sending signal 9 to service 'netd' (pid 1250) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1250 in 41ms
+init: Sending signal 9 to service 'wificond' (pid 1251) process group...
+libprocessgroup: Successfully killed process cgroup uid 1010 pid 1251 in 11ms
+init: Service 'audioserver' (pid 1245) received signal 9
+init: Sending signal 9 to service 'vendor.audio-hal-4-0' (pid 1252) process group...
+libprocessgroup: Successfully killed process cgroup uid 1041 pid 1252 in 15ms
+init: Command 'restart audio-hal-4-0' action=onrestart (<Service 'audioserver' onrestart>:2) took 0ms and failed: service audio-hal-4-0 not found
+init: Service 'cameraserver' (pid 1246) received signal 9
+init: Service 'media' (pid 1247) received signal 9
+init: Service 'netd' (pid 1250) received signal 9
+init: Sending signal 9 to service 'zygote_secondary' (pid 1244) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1244 in 91ms
+init: Command 'restart zygote_secondary' action=onrestart (<Service 'netd' onrestart>:2) took 94ms and succeeded
+init: Service 'zygote_secondary' (pid 1244) received signal 9
+init: Service 'wificond' (pid 1251) received signal 9
+init: Service 'vendor.audio-hal-4-0' (pid 1252) received signal 9
+init: Untracked pid 1266 received signal 9
+init: Untracked pid 1268 received signal 9
+init: starting service 'zygote'...
+init: starting service 'zygote_secondary'...
+init: Created socket '/dev/socket/zygote', mode 660, user 0, group 1000
+init: starting service 'audioserver'...
+init: Created socket '/dev/socket/zygote_secondary', mode 660, user 0, group 1000
+init: starting service 'cameraserver'...
+init: couldn't write 1398 to /dev/cpuset/camera-daemon/tasks: No such file or directory
+init: starting service 'media'...
+init: starting service 'netd'...
+init: starting service 'wificond'...
+init: Created socket '/dev/socket/netd', mode 660, user 0, group 1000
+init: starting service 'vendor.audio-hal-4-0'...
+type=1400 audit(1798222612.572:43): avc: denied { open } for pid=1244 comm="main" path="/vendor/lib/libpq_cust.so" dev="vda" ino=766 scontext=u:r:zygote:s0 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0
+type=1400 audit(1798222622.548:44): avc: denied { read } for pid=1395 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+init: Created socket '/dev/socket/dnsproxyd', mode 660, user 0, group 3003
+init: Created socket '/dev/socket/mdns', mode 660, user 0, group 1000
+init: starting service 'vendor.keymaster-3-0'...
+init: Created socket '/dev/socket/fwmarkd', mode 660, user 0, group 3003
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1414) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1414) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1414 in 22ms
+type=1400 audit(1798222622.560:47): avc: denied { read } for pid=1395 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0 duplicate messages suppressed
+type=1400 audit(1798222625.948:48): avc: denied { module_request } for pid=1403 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+init: Service 'vendor.keymaster-3-0' (pid 1413) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1413) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1413 in 5ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1422) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1422) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1422 in 66ms
+init: Service 'vendor.keymaster-3-0' (pid 1420) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1420) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1420 in 14ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1452) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1452) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1452 in 11ms
+init: Service 'vendor.keymaster-3-0' (pid 1448) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1448) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1448 in 10ms
+type=1400 audit(1798222626.316:50): avc: denied { module_request } for pid=1403 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0 duplicate messages suppressed
+type=1400 audit(1798222635.984:51): avc: denied { read } for pid=1400 comm="mediaserver" name="uptime" dev="proc" ino=4026531921 scontext=u:r:mediaserver:s0 tcontext=u:object_r:proc_uptime:s0 tclass=file permissive=0
+init: PropSet [persist.sys.dalvik.vm.lib.2]=[libart.so] Done
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1474) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1474) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1474 in 1ms
+init: Service 'vendor.keymaster-3-0' (pid 1472) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1472) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1472 in 4ms
+init: PropSet [sys.rescue_boot_count]=[3] Done
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1494) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1494) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1494 in 2ms
+init: Service 'vendor.keymaster-3-0' (pid 1493) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1493) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1493 in 2ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+binder: release 1367:1367 transaction 7919 in, still active
+binder: send failed reply for transaction 7919, target dead
+binder: release 1367:1375 transaction 11090 in, still active
+binder: send failed reply for transaction 11090 to 1423:1521
+init: Service 'sensors-hal-1-0' (pid 1367) exited with status 255
+init: Sending signal 9 to service 'sensors-hal-1-0' (pid 1367) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1367 in 1ms
+healthd: battery none chg=
+healthd: battery none chg=
+init: starting service 'sensors-hal-1-0'...
+init: Service 'rpmb_svc' (pid 1515) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1515) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1515 in 1ms
+init: Received control message 'interface_start' for 'android.hardware.sensors@1.0::ISensors/default' from pid: 884 (/system/bin/hwservicemanager)
+init: Could not find service hosting interface android.hardware.sensors@1.0::ISensors/default
+init: Service 'vendor.keymaster-3-0' (pid 1514) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1514) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1514 in 1ms
+init: Received control message 'interface_start' for 'android.hardware.sensors@1.0::ISensors/default' from pid: 884 (/system/bin/hwservicemanager)
+init: Could not find service hosting interface android.hardware.sensors@1.0::ISensors/default
+type=1400 audit(1798222635.984:51): avc: denied { read } for pid=1400 comm="mediaserver" name="uptime" dev="proc" ino=4026531921 scontext=u:r:mediaserver:s0 tcontext=u:object_r:proc_uptime:s0 tclass=file permissive=0
+type=1400 audit(1798222652.280:52): avc: denied { read } for pid=1396 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1535) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1535) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1535 in 18ms
+init: Service 'vendor.keymaster-3-0' (pid 1533) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1533) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1533 in 1ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1543) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1543) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1543 in 58ms
+hrtimer: interrupt took 46114240 ns
+init: Service 'vendor.keymaster-3-0' (pid 1542) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1542) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1542 in 19ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1545) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1545) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1545 in 1ms
+init: Service 'vendor.keymaster-3-0' (pid 1544) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1544) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1544 in 1ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1547) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1547) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1547 in 1ms
+init: Service 'vendor.keymaster-3-0' (pid 1546) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1546) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1546 in 1ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1549) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1549) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1549 in 2ms
+init: Service 'vendor.keymaster-3-0' (pid 1548) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1548) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1548 in 1ms
+init: starting service 'vendor.keymaster-3-0'...
+init: starting service 'rpmb_svc'...
+init: Service 'rpmb_svc' (pid 1552) exited with status 255
+init: Sending signal 9 to service 'rpmb_svc' (pid 1552) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1552 in 1ms
+init: Service 'vendor.keymaster-3-0' (pid 1551) exited with status 1
+init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 1551) process group...
+libprocessgroup: Successfully killed process cgroup uid 1000 pid 1551 in 1ms
+type=1400 audit(1798222652.456:55): avc: denied { read } for pid=1396 comm="main" name="u:object_r:mtk_bluetooth_prop:s0" dev="tmpfs" ino=3291 scontext=u:r:zygote:s0 tcontext=u:object_r:mtk_bluetooth_prop:s0 tclass=file permissive=0 duplicate messages suppressed
+type=1400 audit(1798222679.668:56): avc: denied { open } for pid=1396 comm="main" path="/vendor/lib/libpq_cust.so" dev="vda" ino=766 scontext=u:r:zygote:s0 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0
+init: Untracked pid 1538 exited with status 0
+init: Untracked pid 1540 exited with status 0
+binder: release 1423:1532 transaction 11236 out, still active
+init: Service 'zygote' (pid 1395) received signal 9
+init: Sending signal 9 to service 'zygote' (pid 1395) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1395 in 2ms
+init: Command 'write /sys/power/state on' action=onrestart (<Service 'zygote' onrestart>:2) took 2ms and failed: Unable to write to file '/sys/power/state': Unable to write file contents: Invalid argument
+init: Sending signal 9 to service 'audioserver' (pid 1397) process group...
+libprocessgroup: Successfully killed process cgroup uid 1041 pid 1397 in 90ms
+init: Command 'restart audioserver' action=onrestart (<Service 'zygote' onrestart>:3) took 102ms and succeeded
+init: Sending signal 9 to service 'cameraserver' (pid 1398) process group...
+libprocessgroup: Successfully killed process cgroup uid 1047 pid 1398 in 88ms
+init: Command 'restart cameraserver' action=onrestart (<Service 'zygote' onrestart>:4) took 91ms and succeeded
+init: Sending signal 9 to service 'media' (pid 1400) process group...
+libprocessgroup: Successfully killed process cgroup uid 1013 pid 1400 in 76ms
+init: Command 'restart media' action=onrestart (<Service 'zygote' onrestart>:5) took 80ms and succeeded
+init: Sending signal 9 to service 'netd' (pid 1402) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1402 in 30ms
+init: Sending signal 9 to service 'wificond' (pid 1403) process group...
+libprocessgroup: Successfully killed process cgroup uid 1010 pid 1403 in 27ms
+init: Service 'audioserver' (pid 1397) received signal 9
+init: Sending signal 9 to service 'vendor.audio-hal-4-0' (pid 1412) process group...
+libprocessgroup: Successfully killed process cgroup uid 1041 pid 1412 in 17ms
+init: Command 'restart audio-hal-4-0' action=onrestart (<Service 'audioserver' onrestart>:2) took 0ms and failed: service audio-hal-4-0 not found
+init: Service 'cameraserver' (pid 1398) received signal 9
+init: Service 'media' (pid 1400) received signal 9
+init: Service 'netd' (pid 1402) received signal 9
+init: Sending signal 9 to service 'zygote_secondary' (pid 1396) process group...
+libprocessgroup: Successfully killed process cgroup uid 0 pid 1396 in 91ms
+init: Command 'restart zygote_secondary' action=onrestart (<Service 'netd' onrestart>:2) took 94ms and succeeded
+init: Service 'zygote_secondary' (pid 1396) received signal 9
+init: Service 'wificond' (pid 1403) received signal 9
+init: Service 'vendor.audio-hal-4-0' (pid 1412) received signal 9
+init: Untracked pid 1415 received signal 9
+init: Untracked pid 1416 received signal 9
+init: starting service 'zygote'...
+init: starting service 'zygote_secondary'...
+init: Created socket '/dev/socket/zygote', mode 660, user 0, group 1000
+init: starting service 'audioserver'...
+init: Created socket '/dev/socket/zygote_secondary', mode 660, user 0, group 1000
+init: starting service 'cameraserver'...
+init: couldn't write 1559 to /dev/cpuset/camera-daemon/tasks: No such file or directory
+init: starting service 'media'...
+init: starting service 'netd'...
+qemu-system-aarch64: terminating on signal 15 from pid 60005 (timeout)

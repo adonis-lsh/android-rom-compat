@@ -2,7 +2,9 @@
 set -euo pipefail
 source ./env
 ver=${1:-4.4}
+if [[ ${2:-} = noir ]]; then : "${BOARD_NOIR:?use lab-noir.sh}";fi
 vendor=cache/x10a/updatecheck.img
+if [[ ${2:-} = noir ]];then vendor=$BOARD_NOIR;fi
 if [[ ${2:-} = virtio ]]; then vendor=cache/x10a/virtio.img;fi
 if [[ ${2:-} = lab ]]; then vendor=cache/x10a/lab-performance.img;fi
 case "$ver" in
@@ -49,16 +51,22 @@ date -u +%s > "$d/epoch"
 if [ "${2:-}" = clock ]; then touch "$d/clocktest"; elif [ -e "$d/clocktest" ]; then unlink "$d/clocktest"; fi
 chmod +x "$d/init"
 (cd "$d" && find .|cpio -o -H newc) > "$d.cpio"
-data=$(mktemp cache/goldfish/data.XXXXXX)
+scratch=cache/goldfish
+if [[ ${BOARD_NOIR:-} = /dev/shm/x10-avd.* ]];then scratch=/dev/shm;fi
+data=$(mktemp "$scratch/data.XXXXXX")
 run_name=${2:-base}
+if [[ ${SDK_BOARD:-0} = 1 ]];then run_name+=-sdk;fi
+if [[ ${NO_GROUPING:-0} = 1 ]];then run_name+=-alarm;fi
+if [[ ${NO_SENSORS:-0} = 1 ]];then run_name+=-nosensors;fi
 if [[ ${TASK_REPORT:-0} = 1 ]]; then run_name+=-tasks; fi
 finish_lab() {
+ if [[ $scratch = /dev/shm ]];then unlink "$data";return;fi
  bash x10-tombstones.sh "$data" >"logs/x10-$ver-$run_name-${RESUME_LAB:-0}-stacks.txt" || true
  unlink "$data"
 }
 trap finish_lab EXIT
 if [ "${RESUME_LAB:-0}" = 1 ]; then
- [[ ${2:-} = lab || ${2:-} = virtio ]]
+ [[ ${2:-} = lab || ${2:-} = noir || ${2:-} = virtio ]]
  cp --sparse=always cache/goldfish/boot-cache.ext4 "$data"
  e2fsck -p "$data" || [ "$?" = 1 ]
 else
@@ -75,4 +83,12 @@ if [ "${KEEP_LAB:-0}" = 1 ]; then ln "$data" cache/goldfish/boot-cache.ext4; fi
 if [ "${RESUME_LAB:-0}" = 1 ]; then ln "$data" cache/goldfish/resume-$$.ext4; fi
 serial=stdio
 if [[ ${TASK_REPORT:-0} = 1 ]]; then serial=mon:stdio; fi
-timeout "${LIMIT:-225}" qemu-system-aarch64 -M virt,gic-version=2 -accel tcg,thread=multi -cpu cortex-a57 -m 2048 -smp 2 -display none -monitor none -nodefaults -serial "$serial" -no-reboot -kernel "$d.kernel" -initrd "$d.cpio" -append 'console=ttyAMA0 loglevel=7 panic=1 androidboot.hardware=virtlab security=selinux' -drive file="$data",format=raw,if=none,id=usr -device virtio-blk-device,drive=usr -drive file=cache/x10a/system.img,format=raw,if=none,id=sys,readonly=on -device virtio-blk-device,drive=sys -drive file="$vendor",format=raw,if=none,id=ven,readonly=on -device virtio-blk-device,drive=ven -netdev user,id=lan -device virtio-net-device,netdev=lan
+diag=""
+if [[ ${IPC_EVENTS:-0} = 1 ]];then diag="binder.debug_mask=512";fi
+lan=user,id=lan
+if [[ ${SDK_BOARD:-0} = 1 ]];then
+ [[ ${RESUME_LAB:-0} = 0 && ${KEEP_LAB:-0} = 0 ]]
+ lan+=,restrict=on
+ ln "$data" "$scratch/resume-$$.ext4"
+fi
+timeout "${LIMIT:-225}" qemu-system-aarch64 -M virt,gic-version=2 -accel tcg,thread=multi -cpu cortex-a57 -m 2048 -smp 2 -display none -monitor none -nodefaults -serial "$serial" -no-reboot -kernel "$d.kernel" -initrd "$d.cpio" -append "console=ttyAMA0 loglevel=7 panic=1 androidboot.hardware=virtlab security=selinux $diag" -drive file="$data",format=raw,if=none,id=usr -device virtio-blk-device,drive=usr -drive file=cache/x10a/system.img,format=raw,if=none,id=sys,readonly=on -device virtio-blk-device,drive=sys -drive file="$vendor",format=raw,if=none,id=ven,readonly=on -device virtio-blk-device,drive=ven -netdev "$lan" -device virtio-net-device,netdev=lan

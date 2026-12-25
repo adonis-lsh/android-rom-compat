@@ -1,0 +1,132 @@
+cache/goldfish/data.UailCc7B: recovering journal
+cache/goldfish/data.UailCc7B: clean, 1015/96000 files, 25555/384000 blocks
+system entries 17
+system/dropbox entries 0
+anr entries 1
+tombstones entries 12
+data/com.xiaomi.mico.romupdate entries 2
+/tombstones/tombstone_00 04181761da8e7dd94cc94efe42407b8867d8eb9527a80c85cd6e6ba7ec92acf9  -
+/tombstones/tombstone_01 2dfd2cc1ca0b6a77856ee85dd00039f3ac1699ac5d9b036ca0768ef3d2295014  -
+/tombstones/tombstone_02 32baf026ed55efcfd6105eeb90bcab57822c41811758d6cb57ebef1dc2c3f60c  -
+/tombstones/tombstone_03 a43d5c90d2cc4d44b9bec507e332ac1c3f8b69407295fac6dcb0e42d6a9c6b56  -
+/tombstones/tombstone_04 d3aa282946854c212e5f150bc579aad8c384c86f4d07e2d547a7596f8ba72b49  -
+/tombstones/tombstone_05 1527d881e659500bbc54ee55cc6dd0d744f2c01fa269c33c2ca7f0255c9a9ae6  -
+/tombstones/tombstone_06 b89ca57bc2bf8a0755f4e0380799e03a642bc6b8e026d476cc04eb3643911ac7  -
+/tombstones/tombstone_07 6519523461d74a28bf4446d3c0e2d013cffb415dd2b7a561985478555c4ad064  -
+/tombstones/tombstone_08 a378a5a56871e7f1978ac46f749d0cd786ef2a51aef368d85b6bc452cb349394  -
+/tombstones/tombstone_09 8632f83cbaefee76d74e350dd61f7100c501311969d25da14853f488197a581c  -
+/anr/mtk_traces.txt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  -
+pid: 1690, tid: 1690, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:f0a83000>
+pid: 1701, tid: 1701, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:e9727000>
+pid: 1712, tid: 1712, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:f5336000>
+pid: 1723, tid: 1723, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:f4f3c000>
+pid: 1734, tid: 1734, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:f5767000>
+pid: 1635, tid: 1635, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:f1469000>
+pid: 1646, tid: 1646, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:ef9fb000>
+pid: 1657, tid: 1657, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:ee85d000>
+pid: 1668, tid: 1668, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:ea958000>
+pid: 1679, tid: 1679, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:f6cb9000>
+pid: 999, tid: 999, name: system_server  >>> system_server <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+    #00 pc 0000000000021a7c  /system/lib64/libc.so (abort+124)
+    #01 pc 000000000006f41c  /system/lib64/libc.so (__stack_chk_fail+20)
+    #02 pc 000000000027c54c  /system/lib64/libart.so (bool art::interpreter::DoCall<false, false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, art::JValue*)+1420)
+    #03 pc 00000000ddeeaadd  <unknown>
+pid: 999, tid: 1014, name: Signal Catcher  >>> system_server <<<
+    #00 pc 000000000006f7a0  /system/lib64/libc.so (__rt_sigtimedwait+8)
+    #01 pc 000000000002dad8  /system/lib64/libc.so (sigwait+64)
+    #02 pc 0000000000484228  /system/lib64/libart.so (art::SignalCatcher::WaitForSignal(art::Thread*, art::SignalSet&)+416)
+    #03 pc 0000000000482bc8  /system/lib64/libart.so (art::SignalCatcher::Run(void*)+272)
+    #04 pc 00000000000830f4  /system/lib64/libc.so (__pthread_start(void*)+36)
+    #05 pc 000000000002337c  /system/lib64/libc.so (__start_thread+68)
+pid: 999, tid: 1017, name: ReferenceQueueD  >>> system_server <<<
+    #00 pc 000000000001ecec  /system/lib64/libc.so (syscall+28)
+    #01 pc 00000000000d7424  /system/lib64/libart.so (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+148)
+    #02 pc 00000000003c2fe8  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, long, int, bool, art::ThreadState)+640)
+    #03 pc 00000000003c4aac  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, art::mirror::Object*, long, int, bool, art::ThreadState)+428)
+    #04 pc 000000000010d30c  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Object.notify [DEDUPED]+124)
+    #05 pc 0000000000182d30  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$ReferenceQueueDaemon.runInternal+112)
+    #06 pc 000000000010eb0c  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$Daemon.run+76)
+    #07 pc 00000000002582f8  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Thread.run+72)
+pid: 1275, tid: 1275, name: system_server  >>> system_server <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+    #00 pc 0000000000021a7c  /system/lib64/libc.so (abort+124)
+    #01 pc 000000000006f41c  /system/lib64/libc.so (__stack_chk_fail+20)
+    #02 pc 0000000000255ffc  /system/lib64/libart.so (_ZN3art11interpreterL7ExecuteEPNS_6ThreadERKNS_20CodeItemDataAccessorERNS_11ShadowFrameENS_6JValueEb.llvm.2229181634+892)
+    #03 pc 00000000ddeeaadd  <unknown>
+pid: 1275, tid: 1281, name: Signal Catcher  >>> system_server <<<
+    #00 pc 000000000006f7a0  /system/lib64/libc.so (__rt_sigtimedwait+8)
+    #01 pc 000000000002dad8  /system/lib64/libc.so (sigwait+64)
+    #02 pc 0000000000484228  /system/lib64/libart.so (art::SignalCatcher::WaitForSignal(art::Thread*, art::SignalSet&)+416)
+    #03 pc 0000000000482bc8  /system/lib64/libart.so (art::SignalCatcher::Run(void*)+272)
+    #04 pc 00000000000830f4  /system/lib64/libc.so (__pthread_start(void*)+36)
+    #05 pc 000000000002337c  /system/lib64/libc.so (__start_thread+68)
+pid: 1275, tid: 1282, name: ReferenceQueueD  >>> system_server <<<
+    #00 pc 000000000001ecec  /system/lib64/libc.so (syscall+28)
+    #01 pc 00000000000d7424  /system/lib64/libart.so (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+148)
+    #02 pc 00000000003c2fe8  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, long, int, bool, art::ThreadState)+640)
+    #03 pc 00000000003c4aac  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, art::mirror::Object*, long, int, bool, art::ThreadState)+428)
+    #04 pc 000000000010d30c  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Object.notify [DEDUPED]+124)
+    #05 pc 0000000000182d30  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$ReferenceQueueDaemon.runInternal+112)
+    #06 pc 000000000010eb0c  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$Daemon.run+76)
+    #07 pc 00000000002582f8  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Thread.run+72)

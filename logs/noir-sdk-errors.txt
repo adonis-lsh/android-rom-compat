@@ -1,0 +1,8 @@
+/dev/shm/x10-inspect-ilYb4A: recovering journal
+/dev/shm/x10-inspect-ilYb4A: Clearing orphaned inode 733 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/x10-inspect-ilYb4A: clean, 765/96000 files, 25127/384000 blocks
+batterystats.bin display-manager-state.xml entropy.dat heapdump ifw inputmethod install_sessions last-fstrim overlays.xml package_cache packages.list packages.xml pms_sysapp_removable_list_bak.txt procstats screen_on_time sensor_service uiderrors.txt usagestats users watchlist_report.db watchlist_report.db-shm watchlist_report.db-wal watchlist_settings.xml
+/dev/shm/x10-stacks-2hWaa0: recovering journal
+/dev/shm/x10-stacks-2hWaa0: Clearing orphaned inode 733 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/x10-stacks-2hWaa0: clean, 765/96000 files, 25127/384000 blocks
+Registered updater count 1
