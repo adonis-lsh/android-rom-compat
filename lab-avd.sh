@@ -30,6 +30,7 @@ PROPS
 if [[ ${SHOW_BOOTANIM:-0} = 1 && -n ${PANEL_DIR:-} ]];then
  sed -i 's/^debug.sf.nobootanimation=1$/debug.sf.nobootanimation=0/' "$d/prop"
 fi
+if [[ ${LOW_RAM_BOARD:-0} = 1 ]];then echo ro.config.low_ram=true >>"$d/prop";fi
 if [[ ${LEGACY_HWUI:-0} = 1 ]];then echo debug.hwui.renderer=opengl >>"$d/prop";fi
 if [[ ${AVD_LAZY_GL:-0} = 1 ]];then echo ro.zygote.disable_gl_preload=true >>"$d/prop";fi
 if [[ ${AVD_AUDIO:-0} = 1 ]];then
@@ -144,6 +145,10 @@ PYTHON
  if [[ ${CHECK_PROBE:-0} = 1 ]];then
   apk=cache/check-probe.apk
   if [[ ${SETTINGS_PROBE:-0} = 1 ]];then apk=cache/settings-probe.apk;fi
+  if [[ ${DEFER_SETTINGS:-0} = 1 ]];then
+   [[ ${SETTINGS_PROBE:-0} = 1 && ${OTA_TUNNEL:-0} = 0 ]]
+   apk=cache/later-probe.apk
+  fi
   test -s "$apk"
   echo 'mkdir /app'
   echo 'set_inode_field /app mode 040755'

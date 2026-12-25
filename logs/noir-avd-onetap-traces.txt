@@ -1,0 +1,12 @@
+trace process thread state cumulative_cpu_ns cumulative_runnable_wait_ns stack_labels
+trace_16 com.xiaomi.mico.romupdate main S 3123163792 10740072928 __epoll_pwait,MessageQueue.nativePollOnce
+trace_17 system_server main S 23493375552 15257905504 __epoll_pwait,MessageQueue.nativePollOnce
+trace_17 system_server android.ui S 1261830592 4461785904 ThreadedRenderer.nSetStopped
+trace_17 system_server InputDispatcher S 381350672 4123455888 __epoll_pwait
+trace_17 system_server InputReader S 230981584 270903968 __epoll_pwait
+trace_17 system_server RenderThread R 2651309872 18033102176 libGLESv2_swiftshader,llvm::
+trace_18 system_server main S 23847479280 16284832448 __epoll_pwait,MessageQueue.nativePollOnce
+trace_18 system_server android.ui S 1271102736 4461785904 ThreadedRenderer.nSetStopped
+trace_18 system_server InputDispatcher S 471073616 4149030352 __epoll_pwait
+trace_18 system_server InputReader S 240303376 272455904 __epoll_pwait
+trace_18 system_server RenderThread R 4616055680 49817272720 libGLESv2_swiftshader,llvm::

@@ -1,0 +1,13 @@
+X10A roots: 137
+host
+HTTP 403 TLS verify 0
+exit 0
+X10A
+curl: (60) SSL certificate problem: self-signed certificate in certificate chain
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.
+HTTP 000 TLS verify 19
+exit 60

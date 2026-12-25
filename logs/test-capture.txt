@@ -1,0 +1,2 @@
+PASS nonopaque frame RGB only
+PASS unrelated frame rejected

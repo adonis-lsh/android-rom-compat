@@ -51,3 +51,13 @@ onetap 与 legacy 使用相同卷和参数。并发运行 python3 display/select
 
 * [操作前](logs/screens/before-touch.png) 与 [操作后](logs/screens/after-touch.png)
 * 可以确认显式 Intent 进入检查页和检查服务实际执行。仍未验证菜单点按成功切换页面。下一轮需要确认 InputDispatcher 是否及时投递，以及 RenderThread 的调度等待。检查服务联网还有独立的 TLS 信任问题。
+
+## 输入与渲染线程复查
+
+display/traces.py 在实验数据卷的临时副本上回放日志，按文件名和内容哈希排除复用卷里的旧 ANR，仅导出有限线程的累计调度时间和栈标签。用法为 python3 display/traces.py 旧卷 新卷。上轮 [onetap 两次采样](logs/noir-avd-onetap-traces.txt) 中 android.ui 位于 nSetStopped，RenderThread 在 SwiftShader 的 LLVM 路径上，累计等待调度由约 18 秒升到约 50 秒。InputDispatcher 与 InputReader 采样时在等待事件，不能证明具体事件已经分发到应用。
+
+lowram 组从 105719 卷采用 onetap 参数，只额外指定 LOW_RAM_BOARD=1，在虚拟板 Vendor 请求 ro.config.low_ram=true。未观测到 Zygote 信号 9，新采样中 android.ui 进入消息等待。画面实际出现 [MicoProvision 错误覆盖设置菜单](logs/screens/lowram-dialog.png)，原先的 32 位 EGL_NOT_INITIALIZED 仍出现在崩溃记录中。三次 (344,369) 只用于关闭系统崩溃提示，完整次数见 [输入](logs/noir-avd-lowram-input.txt)，tap 时间文件只记录了第二次。此轮有后台定时检查和三次 UnknownHostException。未点软件更新，回到 MIUI Home 标志后人工停止。
+
+截图说明：lowram-error.png 的 RGB 转换无法还原匹配的 RGBA 哈希，不作为核验依据。lowram-media.png 的同一画面曾多次出现，脚本只列第一条匹配。后续启用新版 display/read.py 时同时记录 RGB 和 RGBA 哈希。display/test-capture.py 用非不透明样本和错误匹配样本做回归测试。
+
+[再次比较信任库](logs/x10-host-retest.txt)仍然只有宿主 HEAD 完成握手。原厂证书库返回 curl 60，未改动系统信任库。

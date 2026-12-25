@@ -15,6 +15,11 @@ if [[ ${SETTINGS_PROBE:-0} = 1 ]];then
  sed 's|lab/x10/check/|lab/x10/settings/|g;s/com.xiaomi.mico.romupdate.CheckUpdateActivity/com.xiaomi.mico.settings.bigscreen.BigSettingActivity/g;s/"com.xiaomi.mico.romupdate"/"com.xiaomi.mico.settings"/g' "$src" > "$d/Boot.smali"
  src=$d/Boot.smali
  apk=cache/settings-probe.apk
+ if [[ ${DEFER_SETTINGS:-0} = 1 ]];then
+  sed -i 's/lab.x10.settings/lab.x10.later/' "$manifest"
+  src=check-probe/Later.smali
+  apk=cache/later-probe.apk
+ fi
 fi
 "$tools/bin/aapt" package -M "$manifest" -I "$d/framework-res.apk" -F "$d/base.apk"
 java -cp cache/x10a/lib/jadx-1.5.1-all.jar com.android.tools.smali.smali.Main assemble "$src" -o "$d/classes.dex"

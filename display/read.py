@@ -36,4 +36,4 @@ while True:
     screen.save(d/'next.png',compress_level=1)
     (d/'next.png').replace(d/'screen.png')
     if index%5==1:screen.resize((w*2//5,h*2//5)).save(d/f'view-{(index//5)%24}.png')
-    print(int(time.time()),index,sha,screen.getbbox(),flush=True)
+    print(int(time.time()),index,sha,screen.getbbox(),"rgb="+hashlib.sha256(screen.tobytes()).hexdigest(),flush=True)
