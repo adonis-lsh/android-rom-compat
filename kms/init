@@ -9,6 +9,7 @@ mount -t ext4 -o ro,noload /dev/vda /rom || poweroff -f
 for i in proc dev sys; do mount --bind /$i /rom/$i; done
 mount --bind /lab /rom/vendor || poweroff -f
 sleep 1
+if [ -f /vgem.ko ]; then insmod /vgem.ko || poweroff -f; fi
 dmesg | grep -Ei "drm|virtio|gpu" | tail -18
 ls /sys/bus/virtio/devices
 ls /dev/dri

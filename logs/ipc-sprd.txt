@@ -1,0 +1,7 @@
+  4764: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND dma_fence_wait_timeout
+  4768: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND drm_atomic_helper_setup_commit
+  4777: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND dma_fence_release
+  4787: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND drm_atomic_helper_commit_hw_done
+  4823: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND drm_gem_prime_handle_to_fd
+  4824: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND drm_gem_prime_fd_to_handle
+  4825: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND drm_gem_prime_import
