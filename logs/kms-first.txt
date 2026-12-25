@@ -1,0 +1,11 @@
+11316 blocks
+ls: /dev/dri: No such file or directory
+linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+FAIL fd>=0 errno=2
+frame exit=1
+[    4.908043] reboot: Power down

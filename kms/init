@@ -1,0 +1,17 @@
+#!/bin/busybox sh
+/bin/busybox --install -s /bin
+export PATH=/bin
+mount -t devtmpfs devtmpfs /dev
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+for i in virtio_blk crc16 crc32c_generic mbcache jbd2 ext4 drm drm_kms_helper drm_shmem_helper virtio_dma_buf virtio-gpu; do insmod /$i.ko || poweroff -f; done
+mount -t ext4 -o ro,noload /dev/vda /rom || poweroff -f
+for i in proc dev sys; do mount --bind /$i /rom/$i; done
+mount --bind /lab /rom/vendor || poweroff -f
+sleep 1
+dmesg | grep -Ei "drm|virtio|gpu" | tail -18
+ls /sys/bus/virtio/devices
+ls /dev/dri
+LD_LIBRARY_PATH=/vendor:/system/lib64:/system/lib64/vndk-sp-28:/system/lib64/vndk-28 chroot /rom /vendor/frame
+echo "frame exit=$?"
+poweroff -f
