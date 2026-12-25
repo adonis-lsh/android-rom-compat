@@ -1,0 +1,9 @@
+Boot completed; stock Settings task recorded
+settings [73] 87b62ddfd830aa7b0cb949fc6d570bbe9889bbe82b87fc761ab54bd87c268d1c
+checking [75, 77] fedbefabee7f5ae64e68951e7e937dc90b3ae591ad9d298e06c18d4419bfa2a1
+recheck [76, 78] 14f9be12a62042c4d57080626538bbd7d85b3618dc1fc8ca1aabf1fbdeaec9e7
+Tap ['125', '297'] 1798233428 before frame 75
+Tap ['449', '504'] 1798233446 before frame 77
+Immediate check, 3 DNS failures, no HTTP result
+Immediate check, 3 DNS failures, no HTTP result
+PASS offline UI evidence only. No release metadata or payload received.

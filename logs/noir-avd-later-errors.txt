@@ -1,0 +1,394 @@
+/dev/shm/x10-inspect-WQR6t2: recovering journal
+/dev/shm/x10-inspect-WQR6t2: Clearing orphaned inode 1921 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/x10-inspect-WQR6t2: Clearing orphaned inode 1427 (uid=1037, gid=1037, mode=0100444, size=1736704)
+/dev/shm/x10-inspect-WQR6t2: clean, 1959/96000 files, 40440/384000 blocks
+appops.xml battery-saver batterystats.bin cachequota.xml device_policies.xml display-manager-state.xml dropbox entropy.dat graphicsstats heapdump ifw inputmethod install_sessions job last-fstrim last-header.txt locksettings.db log-files.xml log-files.xml.bak ndebugsocket netpolicy.xml netstats notification_log.db notification_log.db-shm notification_log.db-wal notification_policy.xml overlays.xml package_cache packages.list packages.xml procstats screen_on_time sensor_service shortcut_service.xml slice sync uiderrors.txt usagestats users watchlist_report.db watchlist_report.db-shm watchlist_report.db-wal watchlist_settings.xml
+system_app_native_crash@1798233303608.txt
+Process: com.xiaomi.mico.provision
+system_app_native_crash@1798233344059.txt
+Process: com.xiaomi.mico.provision
+system_server_wtf@1798226310911.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_anr@1798226311007.txt
+Process: com.android.systemui
+Subject: executing service com.android.systemui/.ImageWallpaper
+system_app_native_crash@1798226384297.txt
+Process: com.xiaomi.mico.provision
+system_app_native_crash@1798226481317.txt
+Process: com.xiaomi.mico.provision
+system_server_wtf@1798231177025.txt
+Process: system_server
+Subject: SystemServerTiming
+android.util.Log$TerribleFailure: SystemServer init took too long. uptimeMillis=117621
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.SystemServer.run(SystemServer.java:468)
+	at com.android.server.SystemServer.main(SystemServer.java:305)
+system_server_wtf@1798231192318.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_native_crash@1798231297329.txt
+Process: com.xiaomi.mico.provision
+system_server_wtf@1798233004457.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798233011403.txt
+Process: system_server
+Subject: SystemServerTiming
+android.util.Log$TerribleFailure: SystemServer init took too long. uptimeMillis=175990
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.SystemServer.run(SystemServer.java:468)
+	at com.android.server.SystemServer.main(SystemServer.java:305)
+system_app_native_crash@1798233085641.txt
+Process: com.android.bluetooth
+system_server_wtf@1798226265785.txt
+Process: system_server
+Subject: SystemServerTiming
+android.util.Log$TerribleFailure: SystemServer init took too long. uptimeMillis=113415
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.SystemServer.run(SystemServer.java:468)
+	at com.android.server.SystemServer.main(SystemServer.java:305)
+system_app_anr@1798233315596.txt.gz
+Process: com.miui.hybrid.soundbox
+Subject: Broadcast of Intent { act=android.intent.action.BOOT_COMPLETED flg=0x9000010 cmp=com.miui.hybrid.soundbox/com.miui.hybrid.BootCompletedReceiver (has extras) }
+system_server_wtf@1798226312098.txt
+Process: system_server
+Subject: SystemServerTiming
+android.util.Log$TerribleFailure: finishUserBoot took too long. uptimeSeconds=159
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.am.UserController.finishUserBoot(UserController.java:349)
+	at com.android.server.am.UserController.sendBootCompleted(UserController.java:1615)
+system_server_wtf@1798226311155.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_native_crash@1798233247361.txt
+Process: com.xiaomi.mico.provision
+system_app_native_crash@1798233143518.txt
+Process: com.xiaomi.mico.provision
+system_app_native_crash@1798233271739.txt
+Process: com.xiaomi.mico.provision
+system_app_crash@1798226388667.txt
+Process: android.process.media
+android.database.sqlite.SQLiteException: no such column: drm_right_valid (code 1 SQLITE_ERROR): , while compiling: SELECT lastmod AS last_modified_timestamp, OMA_Download, is_visib
+	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:903)
+	at android.database.sqlite.SQLiteConnection.prepare(SQLiteConnection.java:514)
+	at android.database.sqlite.SQLiteSession.prepare(SQLiteSession.java:588)
+	at android.database.sqlite.SQLiteDatabase.validateSql(SQLiteDatabase.java:1795)
+system_app_anr@1798226616775.txt
+Process: com.xiaomi.smarthome
+Subject: executing service com.xiaomi.smarthome/.service.MiuiService
+system_app_crash@1798226628080.txt.gz
+Process: com.android.systemui
+android.view.InflateException: Binary XML file line #59: Binary XML file line #59: Error inflating class com.android.systemui.qs.QSPanel
+Caused by: android.view.InflateException: Binary XML file line #59: Error inflating class com.android.systemui.qs.QSPanel
+Caused by: java.lang.reflect.InvocationTargetException
+	at android.view.LayoutInflater.createView(LayoutInflater.java:647)
+	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:807)
+	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:730)
+Caused by: android.view.InflateException: Binary XML file line #14: Binary XML file line #17: Binary XML file line #17: Error inflating class com.android.systemui.qs.PagedTileLayou
+Caused by: android.view.InflateException: Binary XML file line #17: Binary XML file line #17: Error inflating class com.android.systemui.qs.PagedTileLayout$TilePage
+Caused by: android.view.InflateException: Binary XML file line #17: Error inflating class com.android.systemui.qs.PagedTileLayout$TilePage
+Caused by: java.lang.reflect.InvocationTargetException
+Caused by: android.content.res.Resources$NotFoundException: Resource ID #0x7f070404
+system_app_anr@1798231271081.txt.gz
+Process: com.xiaomi.micolauncher
+Subject: executing service com.xiaomi.micolauncher/.module.multicp.HookThirdPartyAppsService
+  at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1154)
+  at android.app.ActivityThread.handleBindApplication(ActivityThread.java:5902)
+  at android.app.ActivityThread.access$1200(ActivityThread.java:206)
+  at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1678)
+  at android.os.Handler.dispatchMessage(Handler.java:106)
+system_server_wtf@1798233027631.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798233027818.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798233039370.txt
+Process: system_server
+Subject: SystemServerTiming
+android.util.Log$TerribleFailure: finishUserBoot took too long. uptimeSeconds=204
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.am.UserController.finishUserBoot(UserController.java:349)
+	at com.android.server.am.UserController.sendBootCompleted(UserController.java:1615)
+system_app_anr@1798233112666.txt.gz
+Process: com.xiaomi.micolauncher
+Subject: executing service com.xiaomi.micolauncher/.module.multicp.HookThirdPartyAppsService
+  at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1154)
+  at android.app.ActivityThread.handleBindApplication(ActivityThread.java:5902)
+  at android.app.ActivityThread.access$1200(ActivityThread.java:206)
+  at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1678)
+  at android.os.Handler.dispatchMessage(Handler.java:106)
+system_app_anr@1798226509587.txt
+Process: com.android.systemui
+Subject: Broadcast of Intent { act=android.intent.action.BOOT_COMPLETED flg=0x9000010 (has extras) }
+system_app_anr@1798226668987.txt.gz
+Process: com.xiaomi.smarthome
+Subject: executing service com.xiaomi.smarthome/.service.MiuiService
+  at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1154)
+  at android.app.ActivityThread.handleBindApplication(ActivityThread.java:5902)
+  at android.app.ActivityThread.access$1200(ActivityThread.java:206)
+  at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1678)
+  at android.os.Handler.dispatchMessage(Handler.java:106)
+system_app_anr@1798226556649.txt.gz
+Process: com.xiaomi.micolauncher
+Subject: executing service com.xiaomi.micolauncher/.common.services.deviceservice.MicoDeviceService
+  at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1154)
+  at android.app.ActivityThread.handleBindApplication(ActivityThread.java:5902)
+  at android.app.ActivityThread.access$1200(ActivityThread.java:206)
+  at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1678)
+  at android.os.Handler.dispatchMessage(Handler.java:106)
+system_server_wtf@1798231168579.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798231171269.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798231200261.txt
+Process: system_server
+Subject: SystemServerTiming
+android.util.Log$TerribleFailure: finishUserBoot took too long. uptimeSeconds=139
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.am.UserController.finishUserBoot(UserController.java:349)
+	at com.android.server.am.UserController.sendBootCompleted(UserController.java:1615)
+system_server_wtf@1798233006514.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_native_crash@1798233179149.txt
+Process: com.xiaomi.mico.provision
+system_app_native_crash@1798233212011.txt
+Process: com.xiaomi.mico.provision
+system_app_native_crash@1798226448190.txt
+Process: com.xiaomi.mico.provision
+system_server_wtf@1798226259899.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_crash@1798231225284.txt
+Process: android.process.media
+android.database.sqlite.SQLiteException: no such column: drm_right_valid (code 1 SQLITE_ERROR): , while compiling: SELECT lastmod AS last_modified_timestamp, OMA_Download, is_visib
+	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:903)
+	at android.database.sqlite.SQLiteConnection.prepare(SQLiteConnection.java:514)
+	at android.database.sqlite.SQLiteSession.prepare(SQLiteSession.java:588)
+	at android.database.sqlite.SQLiteDatabase.validateSql(SQLiteDatabase.java:1795)
+system_app_anr@1798233170267.txt
+Process: com.xiaomi.smarthome
+Subject: executing service com.xiaomi.smarthome/.service.MiuiService
+system_app_crash@1798233173811.txt
+Process: android.process.media
+android.database.sqlite.SQLiteException: no such column: drm_right_valid (code 1 SQLITE_ERROR): , while compiling: SELECT lastmod AS last_modified_timestamp, OMA_Download, is_visib
+	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:903)
+	at android.database.sqlite.SQLiteConnection.prepare(SQLiteConnection.java:514)
+	at android.database.sqlite.SQLiteSession.prepare(SQLiteSession.java:588)
+	at android.database.sqlite.SQLiteDatabase.validateSql(SQLiteDatabase.java:1795)
+system_app_anr@1798226738482.txt
+Process: com.miui.hybrid.soundbox
+Subject: Broadcast of Intent { act=android.intent.action.BOOT_COMPLETED flg=0x9000010 cmp=com.miui.hybrid.soundbox/com.miui.hybrid.BootCompletedReceiver (has extras) }
+system_server_wtf@1798226257922.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_native_crash@1798231230358.txt
+Process: com.android.bluetooth
+system_app_crash@1798226532491.txt
+Process: android.process.media
+android.database.sqlite.SQLiteException: no such column: drm_right_valid (code 1 SQLITE_ERROR): , while compiling: SELECT lastmod AS last_modified_timestamp, OMA_Download, is_visib
+	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:903)
+	at android.database.sqlite.SQLiteConnection.prepare(SQLiteConnection.java:514)
+	at android.database.sqlite.SQLiteSession.prepare(SQLiteSession.java:588)
+	at android.database.sqlite.SQLiteDatabase.validateSql(SQLiteDatabase.java:1795)
+system_server_wtf@1798231192129.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798226311343.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_native_crash@1798231248773.txt
+Process: com.xiaomi.mico.provision
+system_app_anr@1798231348689.txt.gz
+Process: com.xiaomi.micolauncher
+Subject: executing service com.xiaomi.micolauncher/.common.services.deviceservice.MicoDeviceService
+  at com.android.server.wm.Dimmer.resetDimStates(Dimmer.java:276)
+  at com.android.server.wm.Task.prepareSurfaces(Task.java:697)
+  at com.android.server.wm.WindowContainer.prepareSurfaces(WindowContainer.java:1088)
+  at com.android.server.wm.TaskStack.prepareSurfaces(TaskStack.java:1815)
+  at com.android.server.wm.WindowContainer.prepareSurfaces(WindowContainer.java:1088)
+system_server_watchdog@1798231365116.txt.gz
+Process: system_server
+Subject: Blocked in handler on ui thread (android.ui)
+system_app_crash@1798233062239.txt
+Process: android.process.media
+android.database.sqlite.SQLiteException: no such column: drm_right_valid (code 1 SQLITE_ERROR): , while compiling: SELECT lastmod AS last_modified_timestamp, OMA_Download, is_visib
+	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:903)
+	at android.database.sqlite.SQLiteConnection.prepare(SQLiteConnection.java:514)
+	at android.database.sqlite.SQLiteSession.prepare(SQLiteSession.java:588)
+	at android.database.sqlite.SQLiteDatabase.validateSql(SQLiteDatabase.java:1795)
+/dev/shm/x10-stacks-a4QiYq: recovering journal
+/dev/shm/x10-stacks-a4QiYq: Clearing orphaned inode 1921 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/x10-stacks-a4QiYq: Clearing orphaned inode 1427 (uid=1037, gid=1037, mode=0100444, size=1736704)
+/dev/shm/x10-stacks-a4QiYq: clean, 1959/96000 files, 40440/384000 blocks
+pid: 2550, tid: 2615, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to create context, error = EGL_BAD_ALLOC'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 001527bd  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+1488)
+    #03 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #04 pc 00150fbd  /system/lib/libhwui.so (android::uirenderer::renderthread::OpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, andro
+    #05 pc 0014f481  /system/lib/libhwui.so (android::uirenderer::renderthread::CanvasContext::setSurface(android::sp<android::Surface>&&)+64)
+    #06 pc 0043070f  /system/lib/libhwui.so (android::uirenderer::WorkQueue::process()+122)
+pid: 2352, tid: 2378, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to create context, error = EGL_BAD_ALLOC'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 001527bd  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+1488)
+    #03 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #04 pc 00150fbd  /system/lib/libhwui.so (android::uirenderer::renderthread::OpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, andro
+    #05 pc 0014f481  /system/lib/libhwui.so (android::uirenderer::renderthread::CanvasContext::setSurface(android::sp<android::Surface>&&)+64)
+    #06 pc 0043070f  /system/lib/libhwui.so (android::uirenderer::WorkQueue::process()+122)
+pid: 1778, tid: 1869, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to create context, error = EGL_BAD_ALLOC'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 001527bd  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+1488)
+    #03 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #04 pc 00150fbd  /system/lib/libhwui.so (android::uirenderer::renderthread::OpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, andro
+    #05 pc 0014f481  /system/lib/libhwui.so (android::uirenderer::renderthread::CanvasContext::setSurface(android::sp<android::Surface>&&)+64)
+    #06 pc 0043070f  /system/lib/libhwui.so (android::uirenderer::WorkQueue::process()+122)
+pid: 2156, tid: 2195, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to create context, error = EGL_BAD_ALLOC'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 001527bd  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+1488)
+    #03 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #04 pc 00150fbd  /system/lib/libhwui.so (android::uirenderer::renderthread::OpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, andro
+    #05 pc 0014f481  /system/lib/libhwui.so (android::uirenderer::renderthread::CanvasContext::setSurface(android::sp<android::Surface>&&)+64)
+    #06 pc 0043070f  /system/lib/libhwui.so (android::uirenderer::WorkQueue::process()+122)
+pid: 2300, tid: 2332, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to create context, error = EGL_BAD_ALLOC'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 001527bd  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+1488)
+    #03 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #04 pc 00150fbd  /system/lib/libhwui.so (android::uirenderer::renderthread::OpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, andro
+    #05 pc 0014f481  /system/lib/libhwui.so (android::uirenderer::renderthread::CanvasContext::setSurface(android::sp<android::Surface>&&)+64)
+    #06 pc 0043070f  /system/lib/libhwui.so (android::uirenderer::WorkQueue::process()+122)
+pid: 2427, tid: 2483, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to create context, error = EGL_BAD_ALLOC'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 001527bd  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+1488)
+    #03 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #04 pc 00150fbd  /system/lib/libhwui.so (android::uirenderer::renderthread::OpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, andro
+    #05 pc 0014f481  /system/lib/libhwui.so (android::uirenderer::renderthread::CanvasContext::setSurface(android::sp<android::Surface>&&)+64)
+    #06 pc 0043070f  /system/lib/libhwui.so (android::uirenderer::WorkQueue::process()+122)
+pid: 1458, tid: 1685, name: hci_thread  >>> com.android.bluetooth <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: '[1225/211107.974010:FATAL:hci_layer_android.cc(134)] Check failed: btHci != nullptr.
+    #00 pc 0000000000021a7c  /system/lib64/libc.so (abort+124)
+    #01 pc 00000000000954ac  /system/lib64/libchrome.so (base::debug::BreakDebugger()+20)
+    #02 pc 00000000000ac1d8  /system/lib64/libchrome.so (logging::LogMessage::~LogMessage()+1136)
+    #03 pc 00000000001d638c  /system/lib64/libbluetooth.so (hci_initialize() [clone .cfi]+284)
+    #04 pc 0000000000096aec  /system/lib64/libchrome.so (base::debug::TaskAnnotator::RunTask(char const*, base::PendingTask*)+244)
+    #05 pc 00000000000b0388  /system/lib64/libchrome.so (base::MessageLoop::RunTask(base::PendingTask*)+416)
+    #06 pc 00000000000b0634  /system/lib64/libchrome.so (base::MessageLoop::DeferOrRunPendingTask(base::PendingTask)+52)
+pid: 1553, tid: 1672, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to create context, error = EGL_BAD_ALLOC'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 001527bd  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+1488)
+    #03 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #04 pc 00150fbd  /system/lib/libhwui.so (android::uirenderer::renderthread::OpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, andro
+    #05 pc 0014f481  /system/lib/libhwui.so (android::uirenderer::renderthread::CanvasContext::setSurface(android::sp<android::Surface>&&)+64)
+    #06 pc 0043070f  /system/lib/libhwui.so (android::uirenderer::WorkQueue::process()+122)
+pid: 1994, tid: 2085, name: RenderThread  >>> com.xiaomi.mico.provision <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Failed to create context, error = EGL_BAD_ALLOC'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 001527bd  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::initialize()+1488)
+    #03 pc 00152cdb  /system/lib/libhwui.so (android::uirenderer::renderthread::EglManager::createSurface(ANativeWindow*, bool)+22)
+    #04 pc 00150fbd  /system/lib/libhwui.so (android::uirenderer::renderthread::OpenGLPipeline::setSurface(android::Surface*, android::uirenderer::renderthread::SwapBehavior, andro
+    #05 pc 0014f481  /system/lib/libhwui.so (android::uirenderer::renderthread::CanvasContext::setSurface(android::sp<android::Surface>&&)+64)
+    #06 pc 0043070f  /system/lib/libhwui.so (android::uirenderer::WorkQueue::process()+122)
+Registered updater count 1

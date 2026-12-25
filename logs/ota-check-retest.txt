@@ -1,0 +1,3 @@
+GET https://api.miwifi.com/rs/grayupgrade/v2/x10a?model=x10a&version=2.11.3&channel=stable&locale=zh_CN&time=1798233482243
+HTTP 401 None 0
+No JSON update result

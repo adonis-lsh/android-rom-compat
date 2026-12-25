@@ -1,0 +1,49 @@
+Prior bytes 22317 new bytes 15576
+lab.x10.check boot-received no new marker
+lab.x10.check startActivity-returned no new marker
+lab.x10.settings boot-received no new marker
+lab.x10.settings startActivity-returned no new marker
+RomUpdateEngineCallback.onStatusUpdate, status = 0
+RomUpdateService: process startup
+onProcessStartup
+MSG_CHECK_UPDATE will be sent after 180000 ms
+MSG_TRY_SILENT_UPDATE
+Network becomes available
+MSG_CHECK_UPDATE will be sent after 180000 ms
+MSG_TRY_SILENT_UPDATE
+handleCheckUpdate
+checking rom update, retry = 0
+UnknownHostException
+null http response
+checking rom update, retry = 1
+UnknownHostException
+null http response
+checking rom update, retry = 2
+UnknownHostException
+null http response
+MSG_CHECK_UPDATE will be sent after 14400000 ms
+MSG_TRY_SILENT_UPDATE
+MSG_CHECK_UPDATE will be sent after 0 ms
+handleCheckUpdate
+checking rom update, retry = 0
+UnknownHostException
+null http response
+checking rom update, retry = 1
+UnknownHostException
+null http response
+checking rom update, retry = 2
+UnknownHostException
+null http response
+MSG_CHECK_UPDATE will be sent after 14400000 ms
+MSG_CHECK_UPDATE will be sent after 0 ms
+handleCheckUpdate
+checking rom update, retry = 0
+UnknownHostException
+null http response
+checking rom update, retry = 1
+UnknownHostException
+null http response
+checking rom update, retry = 2
+UnknownHostException
+null http response
+MSG_CHECK_UPDATE will be sent after 14400000 ms
