@@ -1,0 +1,92 @@
+/dev/shm/x10-inspect-bnMrk4: recovering journal
+/dev/shm/x10-inspect-bnMrk4: Clearing orphaned inode 1206 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/x10-inspect-bnMrk4: clean, 1252/96000 files, 33499/384000 blocks
+appops.xml battery-saver batterystats.bin cachequota.xml device_policies.xml display-manager-state.xml dropbox entropy.dat graphicsstats heapdump ifw inputmethod install_sessions job last-fstrim locksettings.db ndebugsocket netpolicy.xml netstats notification_policy.xml overlays.xml package_cache packages.list packages.xml procstats screen_on_time sensor_service shortcut_service.xml sync uiderrors.txt usagestats users watchlist_report.db watchlist_report.db-shm watchlist_report.db-wal watchlist_settings.xml
+system_server_wtf@1798228135246.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798228147944.txt
+Process: system_server
+Subject: SystemServerTiming
+android.util.Log$TerribleFailure: SystemServer init took too long. uptimeMillis=151321
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.SystemServer.run(SystemServer.java:468)
+	at com.android.server.SystemServer.main(SystemServer.java:305)
+system_server_wtf@1798228158302.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798228159274.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_anr@1798228211072.txt
+Process: com.android.systemui
+Subject: executing service com.android.systemui/.ImageWallpaper
+system_server_watchdog@1798228322098.txt
+Process: system_server
+Subject: Blocked in handler on ui thread (android.ui)
+system_server_wtf@1798228468639.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798228472182.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798228481868.txt
+Process: system_server
+Subject: SystemServerTiming
+android.util.Log$TerribleFailure: SystemServer init took too long. uptimeMillis=485842
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.server.SystemServer.run(SystemServer.java:468)
+	at com.android.server.SystemServer.main(SystemServer.java:305)
+system_server_wtf@1798228497210.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798228497683.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_anr@1798228537768.txt
+Process: com.android.systemui
+Subject: executing service com.android.systemui/.ImageWallpaper
+system_server_watchdog@1798228653497.txt
+Process: system_server
+Subject: Blocked in handler on ui thread (android.ui)
+/dev/shm/x10-stacks-RIUWG6: recovering journal
+/dev/shm/x10-stacks-RIUWG6: Clearing orphaned inode 1206 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/x10-stacks-RIUWG6: clean, 1252/96000 files, 33499/384000 blocks
+Registered updater count 1

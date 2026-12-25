@@ -27,6 +27,9 @@ persist.vendor.duraspeed.app.on=0
 persist.vendor.alarmgroup=0
 ro.vendor.mtk_bg_power_saving_support=0
 PROPS
+if [[ ${SHOW_BOOTANIM:-0} = 1 && -n ${PANEL_DIR:-} ]];then
+ sed -i 's/^debug.sf.nobootanimation=1$/debug.sf.nobootanimation=0/' "$d/prop"
+fi
 if [[ ${AVD_LAZY_GL:-0} = 1 ]];then echo ro.zygote.disable_gl_preload=true >>"$d/prop";fi
 if [[ ${AVD_AUDIO:-0} = 1 ]];then
  echo 'ro.hardware.gatekeeper=ranchu' >> "$d/prop"

@@ -1,0 +1,11 @@
+Prior bytes 20404 new bytes 1913
+boot-received no new marker
+startActivity-returned no new marker
+RomUpdateEngineCallback.onStatusUpdate, status = 0
+RomUpdateService: process startup
+onProcessStartup
+MSG_CHECK_UPDATE will be sent after 180000 ms
+MSG_TRY_SILENT_UPDATE
+Network becomes available
+MSG_CHECK_UPDATE will be sent after 180000 ms
+MSG_TRY_SILENT_UPDATE
