@@ -1,0 +1,6 @@
+sprd-drm ['drm_atomic_helper_check', 'drm_crtc_init_with_planes', 'drm_dev_register', 'drm_gem_prime_import', 'drm_ioctl', 'drm_universal_plane_init']
+snd-soc-sprd-card ['devm_snd_soc_register_card']
+gsl3670_ts ['input_event', 'input_register_device', 'input_set_abs_params']
+playback {'channels': '2', 'rate': '48000', 'period_size': '960', 'period_count': '4', 'format': '0', 'card': 'sprdphone-sc2730', 'device': '3', 'FE_device': 'FE_ST_FAST'}
+record {'channels': '2', 'period_size': '1920', 'period_count': '4', 'format': '0', 'start_threshold': '1920', 'rate': '48000', 'card': 'sprdphone-sc2730', 'device': '2', 'FE_device': 'FE_ST_CAPTURE_DSP'}
+Configured speaker controls ['HP mix mode', 'DAC LRCLK Select', 'HPL EAR Sel', 'HPL Mixer DACLHPL Switch', 'HPR Mixer DACRHPR Switch', 'HPR Pin Switch', 'Speaker Function', 'Speaker1 Function', 'SpkrLeftOne Sipa Audio Scene', 'SpkrLeftTwo Sipa Audio Scene', 'SpkrRightOne Sipa Audio Scene', 'SpkrRightTwo Sipa Audio Scene']
