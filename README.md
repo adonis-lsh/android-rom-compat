@@ -90,3 +90,17 @@ python3 verify.py
 ```
 
 依次运行，避免争用同一个 initramfs。verify.py 检查仓库所存实测日志及存在时的 raw 散列，新日志在 cache 中，需另行比较。静态扫描可用 python3 inspect_rom.py 解包后的system目录。公开检索脚本 search.py 需 beautifulsoup4，catalog.py 和 refs.py 使用标准库及 curl。不要以 root 处理来源未知的镜像。
+
+## MS-ST03 1223 版补充核验
+
+已通过夸克提取码读取目录。下载及预览要求登录，见 logs/ms-st03-share.txt。网友包文件名不足以证明该包包含 Vendor，也不能说明当前机器使用哪个版本。
+
+已授权 ADB 的终端可执行以下命令（Windows 使用 cmd，Linux/macOS 使用 shell）。
+
+```sh
+adb shell sh < vendor-probe.sh > ms-st03.txt
+```
+
+脚本只读取硬件和兼容性相关配置，已做 sh 语法检查，未做真机运行。返回空项或权限错误时保留原文。ro.vendor.build.version.sdk 表示 Vendor 构建 SDK，ro.vndk.version 表示运行环境中选定的 VNDK，manifest target-level 表示设备面向的 FCM。三个数值分开核实。优先对照 /vendor/build.prop，防止第三方系统属性覆盖影响判断。
+
+本仓库 PHH Pie 对照样本只有 legacy、1、2、3 的矩阵和 26.0、27.0、28.0 的策略映射。更高的设备 target-level 或未覆盖的策略需求均需先解决，再评估启动。低于或等于 3 也无法仅凭版本保证启动。应复核实际 HAL 实例、内核位数兼容、文件系统、分区容量和验证启动要求。未获得真机或镜像证据前不推荐直接刷入。
