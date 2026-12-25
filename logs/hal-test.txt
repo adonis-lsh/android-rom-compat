@@ -1,0 +1,122 @@
+CONTROL 32
+OK dlopen + dlsym __android_log_print
+exit=0
+PIE_HMI 32
+OK dlopen + dlsym HMI
+exit=0
+PART 32 RMX3511 libtinycompress
+OK dlopen + dlsym compress_get_error
+exit=0
+PART 32 RMX3511 libalsautils
+OK dlopen + dlsym profile_get_highest_sample_rate
+exit=0
+PART 32 RMX3511 libatci
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android4hidl4base4V1_05IBase11linkToDeathERKNS_2spINS_8hardware20hidl_death_recipientEEEy" referenced by "/vendor/old-RMX3511/lib/vendor.sprd.hardware.radio@1.0.so"...
+exit=2
+TRANSPORT 32 RMX3511
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android4hidl4base4V1_05IBase11linkToDeathERKNS_2spINS_8hardware20hidl_death_recipientEEEy" referenced by "/vendor/old-RMX3511/lib/vendor.sprd.hardware.radio@1.0.so"...
+exit=2
+GROUP 32 RMX3511
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZNK7android4hidl4base4V1_08BnHwBase13checkSubclassEPKv" referenced by "/vendor/old-RMX3511/lib/vendor.sprd.hardware.radio@1.0.so"...
+exit=2
+TEST 32 RMX3511 pie
+DLOPEN_ERROR dlopen failed: library "libtinycompress.so" not found
+exit=2
+TEST 32 RMX3511 mixed
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 32 RMX3511 donor
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 32 RMX3511 extended
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android23sp_report_stack_pointerEv" referenced by "/vendor/RMX3511/lib/libaudiomiscctl.so"...
+exit=2
+TEST 32 RMX3511 utils
+DLOPEN_ERROR dlopen failed: cannot locate symbol "SetTaskProfiles" referenced by "/vendor/utils-RMX3511/lib/libutils.so"...
+exit=2
+PART 32 P682LPN libtinycompress
+OK dlopen + dlsym compress_get_error
+exit=0
+PART 32 P682LPN libalsautils
+OK dlopen + dlsym profile_get_highest_sample_rate
+exit=0
+PART 32 P682LPN libatci
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android4hidl4base4V1_05IBase11linkToDeathERKNS_2spINS_8hardware20hidl_death_recipientEEEy" referenced by "/vendor/old-P682LPN/lib/vendor.sprd.hardware.radio@1.0.so"...
+exit=2
+TRANSPORT 32 P682LPN
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android4hidl4base4V1_05IBase11linkToDeathERKNS_2spINS_8hardware20hidl_death_recipientEEEy" referenced by "/vendor/old-P682LPN/lib/vendor.sprd.hardware.radio@1.0.so"...
+exit=2
+GROUP 32 P682LPN
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZNK7android4hidl4base4V1_08BnHwBase13checkSubclassEPKv" referenced by "/vendor/old-P682LPN/lib/vendor.sprd.hardware.radio@1.0.so"...
+exit=2
+TEST 32 P682LPN pie
+DLOPEN_ERROR dlopen failed: library "libtinycompress.so" not found
+exit=2
+TEST 32 P682LPN mixed
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 32 P682LPN donor
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 32 P682LPN extended
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android23sp_report_stack_pointerEv" referenced by "/vendor/P682LPN/lib/libaudiomiscctl.so"...
+exit=2
+TEST 32 P682LPN utils
+DLOPEN_ERROR dlopen failed: cannot locate symbol "SetTaskProfiles" referenced by "/vendor/utils-P682LPN/lib/libutils.so"...
+exit=2
+CONTROL 64
+OK dlopen + dlsym __android_log_print
+exit=0
+PIE_HMI 64
+OK dlopen + dlsym HMI
+exit=0
+PART 64 RMX3511 libmemion
+OK dlopen + dlsym _ZN7android6MemIon10free_kaddrEv
+exit=0
+PART 64 RMX3511 libdrm
+OK dlopen + dlsym drmAgpUnbind
+exit=0
+PART 64 RMX3511 libpowerhal_cli
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android23sp_report_stack_pointerEv" referenced by "/vendor/old-RMX3511/lib64/libpowerhal_cli.so"...
+exit=2
+TEST 64 RMX3511 pie
+DLOPEN_ERROR dlopen failed: library "libmemion.so" not found
+exit=2
+TEST 64 RMX3511 mixed
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 64 RMX3511 donor
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 64 RMX3511 extended
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android23sp_report_stack_pointerEv" referenced by "/vendor/RMX3511/lib64/hw/hwcomposer.ums9230.so"...
+exit=2
+TEST 64 RMX3511 utils
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android13GraphicBuffer4lockEjPPvPiS3_" referenced by "/vendor/RMX3511/lib64/hw/hwcomposer.ums9230.so"...
+exit=2
+PART 64 P682LPN libmemion
+OK dlopen + dlsym _ZN7android6MemIon10free_kaddrEv
+exit=0
+PART 64 P682LPN libdrm
+OK dlopen + dlsym drmAgpUnbind
+exit=0
+PART 64 P682LPN libpowerhal_cli
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android23sp_report_stack_pointerEv" referenced by "/vendor/old-P682LPN/lib64/libpowerhal_cli.so"...
+exit=2
+TEST 64 P682LPN pie
+DLOPEN_ERROR dlopen failed: library "libmemion.so" not found
+exit=2
+TEST 64 P682LPN mixed
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 64 P682LPN donor
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 64 P682LPN extended
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android23sp_report_stack_pointerEv" referenced by "/vendor/P682LPN/lib64/hw/hwcomposer.ums9230.so"...
+exit=2
+TEST 64 P682LPN utils
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android13GraphicBuffer4lockEjPPvPiS3_" referenced by "/vendor/P682LPN/lib64/hw/hwcomposer.ums9230.so"...
+exit=2
+LAB DONE
+[   16.171254] reboot: Power down

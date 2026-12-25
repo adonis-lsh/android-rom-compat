@@ -1,0 +1,44 @@
+CONTROL 32
+OK dlopen + dlsym __android_log_print
+exit=0
+TEST 32 RMX3511 pie
+DLOPEN_ERROR dlopen failed: library "libtinycompress.so" not found
+exit=2
+TEST 32 RMX3511 mixed
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 32 RMX3511 donor
+DLOPEN_ERROR dlopen failed: library "vendor.sprd.hardware.radio@1.0.so" not found
+exit=2
+TEST 32 P682LPN pie
+DLOPEN_ERROR dlopen failed: library "libtinycompress.so" not found
+exit=2
+TEST 32 P682LPN mixed
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 32 P682LPN donor
+DLOPEN_ERROR dlopen failed: library "vendor.sprd.hardware.radio@1.0.so" not found
+exit=2
+CONTROL 64
+OK dlopen + dlsym __android_log_print
+exit=0
+TEST 64 RMX3511 pie
+DLOPEN_ERROR dlopen failed: library "libmemion.so" not found
+exit=2
+TEST 64 RMX3511 mixed
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 64 RMX3511 donor
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 64 P682LPN pie
+DLOPEN_ERROR dlopen failed: library "libmemion.so" not found
+exit=2
+TEST 64 P682LPN mixed
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 64 P682LPN donor
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+LAB DONE
+[    8.113616] reboot: Power down

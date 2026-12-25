@@ -1,0 +1,57 @@
+#!/bin/busybox sh
+/bin/busybox --install -s /bin
+export PATH=/bin
+mount -t devtmpfs devtmpfs /dev
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+for i in virtio_blk crc16 crc32c_generic mbcache jbd2 ext4; do insmod /$i.ko; done
+mount -t ext4 -o ro,noload /dev/vda /rom || poweroff -f
+for i in proc dev sys; do mount --bind /$i /rom/$i; done
+mount --bind /lab /rom/vendor || poweroff -f
+for arch in 32 64; do
+  l=lib; module=audio.primary.ums9230.so
+  if [ "$arch" = 64 ]; then l=lib64; module=hwcomposer.ums9230.so; fi
+  path=/system/$l:/system/$l/vndk-sp-28:/system/$l/vndk-28
+  echo "CONTROL $arch"
+  LD_LIBRARY_PATH=$path timeout 5 chroot /rom /vendor/probe$arch liblog.so __android_log_print
+  echo "exit=$?"
+  echo "PIE_HMI $arch"
+  LD_LIBRARY_PATH=$path timeout 5 chroot /rom /vendor/probe$arch /system/$l/hw/audio.a2dp.default.so HMI
+  echo "exit=$?"
+  for model in RMX3511 P682LPN; do
+    d=/vendor/$model/$l
+    old=/vendor/old-$model/$l
+    if [ "$arch" = 32 ]; then
+      checks="libtinycompress:compress_get_error libalsautils:profile_get_highest_sample_rate libatci:sendATCmd"
+    else
+      checks="libmemion:_ZN7android6MemIon10free_kaddrEv libdrm:drmAgpUnbind libpowerhal_cli:_ZN7android14PowerHintScene15unregisterSceneEv"
+    fi
+    for item in $checks; do
+      echo "PART $arch $model ${item%:*}"
+      LD_LIBRARY_PATH=$d:$old:/vendor/old-$model/system/$l:$path timeout 5 chroot /rom /vendor/probe$arch $old/${item%:*}.so ${item#*:}
+      echo "exit=$?"
+    done
+    if [ "$arch" = 32 ]; then
+      echo "TRANSPORT $arch $model"
+      LD_LIBRARY_PATH=$d:$old:/vendor/old-$model/system/$l:$path timeout 5 chroot /rom /vendor/hidl32 $old/libatci.so sendATCmd
+      echo "exit=$?"
+      echo "GROUP $arch $model"
+      LD_LIBRARY_PATH=$d:$old:/vendor/old-$model/system/$l:$path timeout 5 chroot /rom /vendor/probe32 $d/transport-group.so sendATCmd
+      echo "exit=$?"
+    fi
+    for mode in pie mixed donor extended utils; do
+      libs=$path
+      case $mode in
+        mixed) libs=$d:/vendor/ST03/$l:$path;;
+        donor) libs=$d:/vendor/old-$model/$l:$path;;
+        extended) libs=$d:/vendor/old-$model/$l:/vendor/old-$model/system/$l:$path;;
+        utils) libs=/vendor/utils-$model/$l:$d:/vendor/old-$model/$l:/vendor/old-$model/system/$l:$path;;
+      esac
+      echo "TEST $arch $model $mode"
+      LD_LIBRARY_PATH=$libs timeout 5 chroot /rom /vendor/probe$arch $d/hw/$module HMI
+      echo "exit=$?"
+    done
+  done
+done
+echo 'LAB DONE'
+poweroff -f
