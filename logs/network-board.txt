@@ -1,0 +1,45 @@
+X10A 2.11.3
+mediatek,mt7663-wifi
+mediatek,mt7663_wifi_ctrl
+wlan_drv_gen4_mt7663_prealloc.ko
+wlan_drv_gen4_mt7663.ko
+  [    40]  alias=sdio:c*v037Ad7603*
+  [    60]  depends=wlan_drv_gen4_mt7663_prealloc
+  [    a0]  vermagic=4.14.87+ SMP preempt mod_unload modversions aarch64
+        <name>android.hardware.wifi</name>
+        <transport>hwbinder</transport>
+        <version>1.2</version>
+        <interface>
+            <name>IWifi</name>
+            <instance>default</instance>
+        </interface>
+MS-ST03 V39 candidate 6H10 Go
+			compatible = "sprd,sc2355-sipc-wifi";
+    insmod /vendor/lib/modules/sprd_wlan_combo.ko
+  [   1ed]  vermagic=5.15.123-android13-8-g1b795705b0a7-ab3411112 SMP preempt mod_unload modversions aarch64
+  [   263]  depends=unisoc_wcn_bsp,sipc-core,cfg80211
+  [   2d7]  alias=of:N*T*Csprd,sc2355-pcie-wifi
+  [   2fb]  alias=of:N*T*Csprd,sc2355-pcie-wifiC*
+  [   321]  alias=of:N*T*Csprd,sc2355-sdio-wifi
+  [   345]  alias=of:N*T*Csprd,sc2355-sdio-wifiC*
+  [   36b]  alias=of:N*T*Csprd,sc2355-sipc-wifi
+  [   38f]  alias=of:N*T*Csprd,sc2355-sipc-wifiC*
+wifi.interface=wlan0
+        <name>android.hardware.wifi</name>
+        <transport>hwbinder</transport>
+        <version>1.6</version>
+        <interface>
+            <name>IWifi</name>
+            <instance>default</instance>
+        </interface>
+QEMU replay
+virtio-net-device,netdev=lan
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast qlen 1000
+      1 Network becomes available
+     12 SSLHandshakeException
+     12 Trust anchor for certification path not found
+Stock updater network availability predicate
+    public static boolean isNetworkAvailable() {
+        NetworkInfo activeNetworkInfo = getActiveNetworkInfo();
+        return activeNetworkInfo != null && activeNetworkInfo.isConnected();
+    }
