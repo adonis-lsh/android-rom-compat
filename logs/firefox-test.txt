@@ -1,0 +1,7 @@
+Debian amd64, local install under cache/amd64
+Firefox ESR 153.5.1esr-1~deb13u1
+deb SHA256 bb5e541b496e62533742322d3de176d4c0e10aa81032057e437fa61eff827206
+Independent profile configured to use cloud proxy and its CA.
+Headless local HTML rendered, initial Quark share screenshot blank.
+Xvfb + Firefox GUI: blank at 12 seconds, file list and login dialog visible at 27 seconds.
+Login choices: Quark QR or mobile SMS. No credentials or screenshots tracked.
