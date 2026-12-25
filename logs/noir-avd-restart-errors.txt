@@ -1,0 +1,187 @@
+/dev/shm/x10-inspect-coAnXV: recovering journal
+/dev/shm/x10-inspect-coAnXV: clean, 1192/96000 files, 33387/384000 blocks
+appops.xml battery-saver batterystats.bin display-manager-state.xml dropbox entropy.dat graphicsstats heapdump ifw inputmethod install_sessions job last-fstrim locksettings.db locksettings.db-shm locksettings.db-wal ndebugsocket netpolicy.xml netstats overlays.xml package_cache packages.list packages.xml procstats screen_on_time sensor_service shortcut_service.xml sync uiderrors.txt usagestats users watchlist_report.db watchlist_report.db-shm watchlist_report.db-wal watchlist_settings.xml
+system_server_wtf@1798224290960.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_crash@1798224310735.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_server_wtf@1798224313457.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798224313558.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_app_crash@1798224315221.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_app_crash@1798224319053.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_app_crash@1798224322446.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_app_crash@1798224325785.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_app_crash@1798224329661.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_app_crash@1798224344157.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_app_crash@1798224350141.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_app_crash@1798224354917.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_app_crash@1798224361077.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_app_crash@1798224369281.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_app_crash@1798224380784.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_app_crash@1798224392717.txt
+Process: com.android.systemui
+java.lang.RuntimeException: Unable to create service com.android.systemui.SystemUIService: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content
+	at android.app.ActivityThread.handleCreateService(ActivityThread.java:3575)
+	at android.app.ActivityThread.access$1400(ActivityThread.java:206)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1694)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:193)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method 'boolean android.content.Intent.getBooleanExtra(java.lang.String, boolean)' on a null object reference
+system_server_watchdog@1798224392984.txt.gz
+Process: system_server
+Subject: Blocked in handler on main thread (main)
+  at com.android.server.location.GnssLocationProvider.class_init_native(Native method)
+  at com.android.server.location.GnssLocationProvider.<clinit>(GnssLocationProvider.java:2776)
+  at com.android.server.LocationManagerService.loadProvidersLocked(LocationManagerService.java:619)
+  at com.android.server.LocationManagerService.systemRunning(LocationManagerService.java:368)
+  at com.android.server.SystemServer.lambda$startOtherServices$4(SystemServer.java:1937)
+system_server_wtf@1798224452849.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798224457095.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798224479756.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+system_server_wtf@1798224480094.txt
+Process: system_server
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+	at com.android.internal.os.KernelWakelockReader.readKernelWakelockStats(KernelWakelockReader.java:84)
+	at com.android.internal.os.BatteryStatsImpl.updateKernelWakelocksLocked(BatteryStatsImpl.java:11811)
+/dev/shm/x10-stacks-IdzPNu: recovering journal
+/dev/shm/x10-stacks-IdzPNu: clean, 1192/96000 files, 33387/384000 blocks
+Registered updater count 1

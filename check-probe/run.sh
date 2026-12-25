@@ -1,0 +1,3 @@
+#!/bin/bash
+set -eu
+CHECK_PROBE=1 POWER_LABEL=1 GOLDFISH_POWER=1 AVD_LIMITED=gnss AVD_RESTART="${1:?stopped AVD volume required}" AVD_EGL32=1 AVD_AUDIO=1 AVD_MINIMAL=1 MTK_AUDIO=1 LIMIT=${LIMIT:-390} bash lab-avd.sh

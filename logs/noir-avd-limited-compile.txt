@@ -1,0 +1,9 @@
+18:42:28 arm files=0 bytes=0 arm64 files=12 bytes=186926 system entries=22
+18:42:59 arm files=2 bytes=137672 arm64 files=16 bytes=297859 system entries=22
+18:43:29 arm files=2 bytes=137672 arm64 files=16 bytes=297859 system entries=22
+18:44:00 arm files=2 bytes=358582 arm64 files=18 bytes=2584619 system entries=22
+18:44:31 arm files=2 bytes=358582 arm64 files=24 bytes=26866834 system entries=22
+18:45:01 arm files=2 bytes=358582 arm64 files=24 bytes=26866834 system entries=22
+18:45:32 arm files=2 bytes=358582 arm64 files=24 bytes=26866834 system entries=22
+18:46:03 arm files=2 bytes=358582 arm64 files=24 bytes=26866834 system entries=22
+18:46:34 arm files=4 bytes=2245810 arm64 files=24 bytes=28416170 system entries=22

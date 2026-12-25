@@ -27,6 +27,8 @@ mount -t proc proc /proc
 mount -t sysfs sysfs /sys
 mount -t tmpfs tmpfs /dev
 mdev -s
+for supply in /sys/class/power_supply/*;do readlink -f "$supply";done
+for file in /sys/class/power_supply/*/uevent;do if test -r "$file";then cat "$file";fi;done
 date -u -s "@$(cat /epoch)" || poweroff -f
 echo "Virtual UTC: $(date -u)"
 if [ -e /clocktest ]; then poweroff -f; fi
@@ -99,4 +101,17 @@ if [[ ${SDK_BOARD:-0} = 1 ]];then
  ln "$data" "$scratch/resume-$$.ext4"
  echo "Isolated AVD volume $scratch/resume-$$.ext4 ($data)"
 fi
-timeout "${LIMIT:-225}" qemu-system-aarch64 -M virt,gic-version=2 -accel tcg,thread=multi -cpu cortex-a57 -m 2048 -smp 2 -display none -monitor none -nodefaults -serial "$serial" -no-reboot -kernel "$d.kernel" -initrd "$d.cpio" -append "console=ttyAMA0 loglevel=7 panic=1 androidboot.hardware=virtlab security=selinux $diag" -drive file="$data",format=raw,if=none,id=usr -device virtio-blk-device,drive=usr -drive file=cache/x10a/system.img,format=raw,if=none,id=sys,readonly=on -device virtio-blk-device,drive=sys -drive file="$vendor",format=raw,if=none,id=ven,readonly=on -device virtio-blk-device,drive=ven -netdev "$lan" -device virtio-net-device,netdev=lan
+if [[ ${AVD_SLOT_A:-0} = 1 ]];then
+ [[ ${SDK_BOARD:-0} = 1 && $scratch = /dev/shm ]]
+ # Select the single read-only system/vendor pair as slot a. No inactive slot.
+ diag+=" androidboot.slot_suffix=_a"
+fi
+hardware=()
+if [[ ${GOLDFISH_POWER:-0} = 1 ]];then
+ [[ $ver = 4.4 && $scratch = /dev/shm ]]
+ power=$d-power-$$
+ bash goldfish-power.sh "$power"
+ diag+=" mem=2032M"
+ hardware=(-dtb "$power.dtb" -device "loader,file=$power.bin,addr=0xbf100000,force-raw=on")
+fi
+timeout "${LIMIT:-225}" qemu-system-aarch64 -M virt,gic-version=2 -accel tcg,thread=multi -cpu cortex-a57 -m 2048 -smp 2 -display none -monitor none -nodefaults -serial "$serial" -no-reboot "${hardware[@]}" -kernel "$d.kernel" -initrd "$d.cpio" -append "console=ttyAMA0 loglevel=7 panic=1 androidboot.hardware=virtlab security=selinux $diag" -drive file="$data",format=raw,if=none,id=usr -device virtio-blk-device,drive=usr -drive file=cache/x10a/system.img,format=raw,if=none,id=sys,readonly=on -device virtio-blk-device,drive=sys -drive file="$vendor",format=raw,if=none,id=ven,readonly=on -device virtio-blk-device,drive=ven -netdev "$lan" -device virtio-net-device,netdev=lan

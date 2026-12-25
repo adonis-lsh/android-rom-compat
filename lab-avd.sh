@@ -4,7 +4,7 @@ set -euo pipefail
 source ./env
 d=$(mktemp -d /dev/shm/x10-avd.XXXXXX)
 cleanup() {
- for f in "$d"/audio_param/*.xml "$d"/egl32-*.so "$d"/{vendor.img,dirlabel,dirlabel-lib,dirlabel-egl,features.xml,mtk-impl,mtk-intf,manifest.xml,prop,commands,config,rc,fstab,vendor_file,vendor_configs_file,same_process_hal_file,egl-list};do
+ for f in "$d"/audio_param/*.xml "$d"/egl32-*.so "$d"/{vendor.img,battery.cil,vendor_app_file,dirlabel,dirlabel-lib,dirlabel-egl,features.xml,mtk-impl,mtk-intf,manifest.xml,prop,commands,config,rc,fstab,vendor_file,vendor_configs_file,same_process_hal_file,egl-list};do
   if [[ -f $f ]];then unlink "$f";fi
  done
  if [[ -d $d/audio_param ]];then rmdir "$d/audio_param";fi
@@ -35,7 +35,10 @@ if [[ ${AVD_AUDIO:-0} = 1 ]];then
 fi
 echo '/dev/block/vdc /data ext4 noatime,nosuid,nodev wait,check' >"$d/fstab"
 printf 'on fs\n    mount_all /vendor/etc/fstab.virtlab\n' >"$d/rc"
-sed '/^on boot/,$d' x10-check.rc >>"$d/rc"
+if [[ ${CHECK_PROBE:-0} != 1 ]];then sed '/^on boot/,$d' x10-check.rc >>"$d/rc";fi
+if [[ ${AVD_ENGINE:-0} = 1 ]];then
+ printf '\non boot\n    start update_engine\n' >>"$d/rc"
+fi
 add(){
  printf 'u:object_r:%s:s0\0' "$3" > "$d/$3"
  printf 'u:object_r:vendor_file:s0\0' >"$d/vendor_file"
@@ -59,15 +62,17 @@ import sys
 t=ET.parse('cache/sf/extract/manifest.xml')
 root=t.getroot()
 targets=['android.hardware.sensors','android.hardware.camera.provider']
-if sys.argv[2]=='1': targets.extend(['android.hardware.gnss','android.hardware.media.omx'])
+if sys.argv[2] in ('1','gnss'): targets.append('android.hardware.gnss')
+if sys.argv[2]=='1': targets.append('android.hardware.media.omx')
 for tag in targets:
     matches=[h for h in root.findall('hal') if h.findtext('name')==tag]
     assert len(matches)==1
     root.remove(matches[0])
 t.write(sys.argv[1])
 PYTHON
-  if [[ ${AVD_LIMITED:-0} = 1 ]];then
-   for v in gnss media.omx;do echo "rm /etc/init/android.hardware.$v@1.0-service.rc";done
+  if [[ ${AVD_LIMITED:-0} = 1 || ${AVD_LIMITED:-0} = gnss ]];then
+   echo 'rm /etc/init/android.hardware.gnss@1.0-service.rc'
+   if [[ $AVD_LIMITED = 1 ]];then echo 'rm /etc/init/android.hardware.media.omx@1.0-service.rc';fi
    core=/etc/permissions/handheld_core_hardware.xml
    sed -E '/<feature name="android.hardware.(location.gps|camera[^"]*|sensor[.][^"]*)"/d' "cache/sf/extract$core" >"$d/features.xml"
    echo "rm $core"
@@ -97,6 +102,22 @@ PYTHON
    echo "ea_set -f $d/dirlabel-${dir##*/} $dir security.selinux"
   done
   while read -r path label;do add "$d/egl32-${path##*/}" "/lib/$path" "$label";done <"$d/egl-list"
+ fi
+ if [[ ${GOLDFISH_POWER:-0} = 1 && ${POWER_LABEL:-0} = 1 ]];then
+  # Match the SDK battery type to this board's physical MMIO address.
+  # No permission rules or security attributes of other devices change.
+  cil=/etc/selinux/vendor_sepolicy.cil
+  cp "cache/sf/extract$cil" "$d/battery.cil"
+  grep '^[(]genfscon sysfs /devices/platform/a040000.goldfish_battery/power_supply ' "cache/sf/extract$cil" |sed 's@/a040000.goldfish_battery/@/bf100000.battery/@' >>"$d/battery.cil"
+  echo "rm $cil"
+  add "$d/battery.cil" "$cil" vendor_configs_file
+ fi
+ if [[ ${CHECK_PROBE:-0} = 1 ]];then
+  test -s cache/check-probe.apk
+  echo 'mkdir /app'
+  echo 'set_inode_field /app mode 040755'
+  add cache/check-probe.apk /app/CheckProbe.apk vendor_app_file
+  echo "ea_set -f $d/vendor_app_file /app security.selinux"
  fi
  echo 'rm /build.prop'
  add "$d/prop" /build.prop vendor_file

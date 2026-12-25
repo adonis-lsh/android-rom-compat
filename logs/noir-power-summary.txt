@@ -1,0 +1,133 @@
+noir-avd-limited.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 1 exits {}
+netd starts 1 exits {}
+zygote starts 1 exits {}
+zygote_secondary starts 1 exits {}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 0 exits {}
+vendor.gnss_service starts 0 exits {}
+virt_check starts 0 exits {}
+update_engine starts 0 exits {}
+sys.rescue_boot_count ['1']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout True
+noir-avd-restart.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 2 exits {'received signal 9': 1}
+netd starts 2 exits {'received signal 9': 1}
+zygote starts 2 exits {'received signal 9': 1}
+zygote_secondary starts 2 exits {'received signal 9': 1}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 55 exits {'received signal 31': 54}
+vendor.gnss_service starts 59 exits {'exited with status 1': 59}
+virt_check starts 0 exits {}
+update_engine starts 0 exits {}
+sys.rescue_boot_count ['1', '2']
+service.bootanim.exit ['0', '1', '1']
+sys.boot_completed []
+timeout False
+noir-avd-power.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 1 exits {}
+netd starts 1 exits {}
+zygote starts 1 exits {}
+zygote_secondary starts 1 exits {}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 7 exits {'received signal 31': 6}
+vendor.gnss_service starts 9 exits {'exited with status 1': 9}
+virt_check starts 0 exits {}
+update_engine starts 0 exits {}
+sys.rescue_boot_count ['1']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout False
+noir-avd-combined.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 1 exits {}
+netd starts 1 exits {}
+zygote starts 1 exits {}
+zygote_secondary starts 1 exits {}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 0 exits {}
+vendor.gnss_service starts 0 exits {}
+virt_check starts 0 exits {}
+update_engine starts 0 exits {}
+sys.rescue_boot_count ['1']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout True
+noir-avd-battery.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 1 exits {}
+netd starts 1 exits {}
+zygote starts 1 exits {}
+zygote_secondary starts 1 exits {}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 0 exits {}
+vendor.gnss_service starts 0 exits {}
+virt_check starts 0 exits {}
+update_engine starts 0 exits {}
+sys.rescue_boot_count ['1']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout True
+noir-avd-gnss.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 1 exits {}
+netd starts 1 exits {}
+zygote starts 1 exits {}
+zygote_secondary starts 1 exits {}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 46 exits {'received signal 31': 45}
+vendor.gnss_service starts 0 exits {}
+virt_check starts 0 exits {}
+update_engine starts 0 exits {}
+sys.rescue_boot_count ['1']
+service.bootanim.exit ['0', '1', '1']
+sys.boot_completed ['1']
+timeout True
+noir-avd-slot.txt
+vendor.keymaster-3-0 starts 1 exits {'received signal 15': 1}
+keystore starts 0 exits {}
+vendor.gatekeeper-1-0 starts 0 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 0 exits {}
+netd starts 0 exits {}
+zygote starts 0 exits {}
+zygote_secondary starts 0 exits {}
+surfaceflinger starts 0 exits {}
+vendor.media.omx starts 0 exits {}
+vendor.gnss_service starts 0 exits {}
+virt_check starts 0 exits {}
+update_engine starts 0 exits {}
+sys.rescue_boot_count []
+service.bootanim.exit []
+sys.boot_completed []
+timeout False
