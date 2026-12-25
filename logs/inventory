@@ -1,0 +1,545 @@
+compatibility_matrix.1.xml hidl android.hardware.audio 2.0 false IDevicesFactory/default 
+compatibility_matrix.1.xml hidl android.hardware.audio.effect 2.0 false IEffectsFactory/default 
+compatibility_matrix.1.xml hidl android.hardware.automotive.evs 1.0 true IEvsEnumerator/default 
+compatibility_matrix.1.xml hidl android.hardware.automotive.vehicle 2.0 true IVehicle/default 
+compatibility_matrix.1.xml hidl android.hardware.biometrics.fingerprint 2.1 true IBiometricsFingerprint/default 
+compatibility_matrix.1.xml hidl android.hardware.bluetooth 1.0 true IBluetoothHci/default 
+compatibility_matrix.1.xml hidl android.hardware.boot 1.0 true IBootControl/default 
+compatibility_matrix.1.xml hidl android.hardware.broadcastradio 1.0 true IBroadcastRadioFactory/default 
+compatibility_matrix.1.xml hidl android.hardware.camera.provider 2.4 true ICameraProvider/legacy/0 
+compatibility_matrix.1.xml hidl android.hardware.configstore 1.0 false ISurfaceFlingerConfigs/default 
+compatibility_matrix.1.xml hidl android.hardware.contexthub 1.0 true IContexthub/default 
+compatibility_matrix.1.xml hidl android.hardware.drm 1.0 false ICryptoFactory/default,IDrmFactory/default 
+compatibility_matrix.1.xml hidl android.hardware.dumpstate 1.0 true IDumpstateDevice/default 
+compatibility_matrix.1.xml hidl android.hardware.gatekeeper 1.0 false IGatekeeper/default 
+compatibility_matrix.1.xml hidl android.hardware.gnss 1.0 true IGnss/default 
+compatibility_matrix.1.xml hidl android.hardware.graphics.allocator 2.0 false IAllocator/default 
+compatibility_matrix.1.xml hidl android.hardware.graphics.composer 2.1 false IComposer/default 
+compatibility_matrix.1.xml hidl android.hardware.graphics.mapper 2.0 false IMapper/default 
+compatibility_matrix.1.xml hidl android.hardware.health 1.0 true IHealth/default 
+compatibility_matrix.1.xml hidl android.hardware.ir 1.0 true  
+compatibility_matrix.1.xml hidl android.hardware.keymaster 3.0 false IKeymasterDevice/default 
+compatibility_matrix.1.xml hidl android.hardware.light 2.0 true ILight/default 
+compatibility_matrix.1.xml hidl android.hardware.media.omx 1.0 false IOmx/default,IOmxStore/default 
+compatibility_matrix.1.xml hidl android.hardware.memtrack 1.0 true IMemtrack/default 
+compatibility_matrix.1.xml hidl android.hardware.nfc 1.0 true INfc/default 
+compatibility_matrix.1.xml hidl android.hardware.power 1.0 true IPower/default 
+compatibility_matrix.1.xml hidl android.hardware.radio 1.0 true IRadio/slot1,ISap/slot1 
+compatibility_matrix.1.xml hidl android.hardware.radio.deprecated 1.0 true IOemHook/slot1 
+compatibility_matrix.1.xml hidl android.hardware.renderscript 1.0 true IDevice/default 
+compatibility_matrix.1.xml hidl android.hardware.sensors 1.0 true ISensors/default 
+compatibility_matrix.1.xml hidl android.hardware.soundtrigger 2.0 true ISoundTriggerHw/default 
+compatibility_matrix.1.xml hidl android.hardware.thermal 1.0 true IThermal/default 
+compatibility_matrix.1.xml hidl android.hardware.tv.cec 1.0 true IHdmiCec/default 
+compatibility_matrix.1.xml hidl android.hardware.tv.input 1.0 true ITvInput/default 
+compatibility_matrix.1.xml hidl android.hardware.usb 1.0 true IUsb/default 
+compatibility_matrix.1.xml hidl android.hardware.vibrator 1.0 true IVibrator/default 
+compatibility_matrix.1.xml hidl android.hardware.vr 1.0 true IVr/default 
+compatibility_matrix.1.xml hidl android.hardware.wifi 1.0 true IWifi/default 
+compatibility_matrix.1.xml hidl android.hardware.wifi.supplicant 1.0 true ISupplicant/default 
+compatibility_matrix.2.xml hidl android.hardware.audio 2.0 false IDevicesFactory/default 
+compatibility_matrix.2.xml hidl android.hardware.audio.effect 2.0 false IEffectsFactory/default 
+compatibility_matrix.2.xml hidl android.hardware.automotive.evs 1.0 true IEvsEnumerator/default 
+compatibility_matrix.2.xml hidl android.hardware.automotive.vehicle 2.0 true IVehicle/default 
+compatibility_matrix.2.xml hidl android.hardware.biometrics.fingerprint 2.1 true IBiometricsFingerprint/default 
+compatibility_matrix.2.xml hidl android.hardware.bluetooth 1.0 true IBluetoothHci/default 
+compatibility_matrix.2.xml hidl android.hardware.boot 1.0 true IBootControl/default 
+compatibility_matrix.2.xml hidl android.hardware.broadcastradio 1.0-1 true IBroadcastRadioFactory/default 
+compatibility_matrix.2.xml hidl android.hardware.camera.provider 2.4 true ICameraProvider/legacy/0 
+compatibility_matrix.2.xml hidl android.hardware.cas 1.0 true IMediaCasService/default 
+compatibility_matrix.2.xml hidl android.hardware.configstore 1.0 false ISurfaceFlingerConfigs/default 
+compatibility_matrix.2.xml hidl android.hardware.contexthub 1.0 true IContexthub/default 
+compatibility_matrix.2.xml hidl android.hardware.drm 1.0 false ICryptoFactory/default,IDrmFactory/default 
+compatibility_matrix.2.xml hidl android.hardware.dumpstate 1.0 true IDumpstateDevice/default 
+compatibility_matrix.2.xml hidl android.hardware.gatekeeper 1.0 false IGatekeeper/default 
+compatibility_matrix.2.xml hidl android.hardware.gnss 1.0 true IGnss/default 
+compatibility_matrix.2.xml hidl android.hardware.graphics.allocator 2.0 false IAllocator/default 
+compatibility_matrix.2.xml hidl android.hardware.graphics.composer 2.1 false IComposer/default 
+compatibility_matrix.2.xml hidl android.hardware.graphics.mapper 2.0 false IMapper/default 
+compatibility_matrix.2.xml hidl android.hardware.health 1.0 true IHealth/default 
+compatibility_matrix.2.xml hidl android.hardware.ir 1.0 true  
+compatibility_matrix.2.xml hidl android.hardware.keymaster 3.0 false IKeymasterDevice/default 
+compatibility_matrix.2.xml hidl android.hardware.light 2.0 true ILight/default 
+compatibility_matrix.2.xml hidl android.hardware.media.omx 1.0 false IOmx/default,IOmxStore/default 
+compatibility_matrix.2.xml hidl android.hardware.memtrack 1.0 true IMemtrack/default 
+compatibility_matrix.2.xml hidl android.hardware.nfc 1.0 true INfc/default 
+compatibility_matrix.2.xml hidl android.hardware.oemlock 1.0 true IOemLock/default 
+compatibility_matrix.2.xml hidl android.hardware.power 1.0-1 true IPower/default 
+compatibility_matrix.2.xml hidl android.hardware.radio 1.0-1 true IRadio/slot1,ISap/slot1 
+compatibility_matrix.2.xml hidl android.hardware.radio.deprecated 1.0 true IOemHook/slot1 
+compatibility_matrix.2.xml hidl android.hardware.renderscript 1.0 true IDevice/default 
+compatibility_matrix.2.xml hidl android.hardware.sensors 1.0 true ISensors/default 
+compatibility_matrix.2.xml hidl android.hardware.soundtrigger 2.0 true ISoundTriggerHw/default 
+compatibility_matrix.2.xml hidl android.hardware.tetheroffload.config 1.0 true IOffloadConfig/default 
+compatibility_matrix.2.xml hidl android.hardware.tetheroffload.control 1.0 true IOffloadControl/default 
+compatibility_matrix.2.xml hidl android.hardware.thermal 1.0-1 true IThermal/default 
+compatibility_matrix.2.xml hidl android.hardware.tv.cec 1.0 true IHdmiCec/default 
+compatibility_matrix.2.xml hidl android.hardware.tv.input 1.0 true ITvInput/default 
+compatibility_matrix.2.xml hidl android.hardware.usb 1.0-1 true IUsb/default 
+compatibility_matrix.2.xml hidl android.hardware.vibrator 1.0-1 true IVibrator/default 
+compatibility_matrix.2.xml hidl android.hardware.vr 1.0 true IVr/default 
+compatibility_matrix.2.xml hidl android.hardware.weaver 1.0 true IWeaver/default 
+compatibility_matrix.2.xml hidl android.hardware.wifi 1.0-1 true IWifi/default 
+compatibility_matrix.2.xml hidl android.hardware.wifi.offload 1.0 true IOffload/default 
+compatibility_matrix.2.xml hidl android.hardware.wifi.supplicant 1.0 true ISupplicant/default 
+compatibility_matrix.3.xml hidl android.hardware.audio 4.0 false IDevicesFactory/default 
+compatibility_matrix.3.xml hidl android.hardware.audio.effect 4.0 false IEffectsFactory/default 
+compatibility_matrix.3.xml hidl android.hardware.authsecret 1.0 true IAuthSecret/default 
+compatibility_matrix.3.xml hidl android.hardware.automotive.audiocontrol 1.0 true IAudioControl/default 
+compatibility_matrix.3.xml hidl android.hardware.automotive.evs 1.0 true IEvsEnumerator/default 
+compatibility_matrix.3.xml hidl android.hardware.automotive.vehicle 2.0 true IVehicle/default 
+compatibility_matrix.3.xml hidl android.hardware.biometrics.fingerprint 2.1 true IBiometricsFingerprint/default 
+compatibility_matrix.3.xml hidl android.hardware.bluetooth 1.0 true IBluetoothHci/default 
+compatibility_matrix.3.xml hidl android.hardware.bluetooth.a2dp 1.0 true IBluetoothAudioOffload/default 
+compatibility_matrix.3.xml hidl android.hardware.boot 1.0 true IBootControl/default 
+compatibility_matrix.3.xml hidl android.hardware.broadcastradio 1.0-1 true IBroadcastRadioFactory/default 
+compatibility_matrix.3.xml hidl android.hardware.broadcastradio 2.0 true IBroadcastRadio/.* 
+compatibility_matrix.3.xml hidl android.hardware.camera.provider 2.4 true ICameraProvider/[^/]+/[0-9]+ 
+compatibility_matrix.3.xml hidl android.hardware.cas 1.0 true IMediaCasService/default 
+compatibility_matrix.3.xml hidl android.hardware.configstore 1.0-1 false ISurfaceFlingerConfigs/default 
+compatibility_matrix.3.xml hidl android.hardware.confirmationui 1.0 true IConfirmationUI/default 
+compatibility_matrix.3.xml hidl android.hardware.contexthub 1.0 true IContexthub/default 
+compatibility_matrix.3.xml hidl android.hardware.drm 1.0 true ICryptoFactory/.*,IDrmFactory/.* 
+compatibility_matrix.3.xml hidl android.hardware.drm 1.1 false ICryptoFactory/.*,IDrmFactory/.* 
+compatibility_matrix.3.xml hidl android.hardware.dumpstate 1.0 true IDumpstateDevice/default 
+compatibility_matrix.3.xml hidl android.hardware.gatekeeper 1.0 false IGatekeeper/default 
+compatibility_matrix.3.xml hidl android.hardware.gnss 1.0-1 true IGnss/default 
+compatibility_matrix.3.xml hidl android.hardware.graphics.allocator 2.0 false IAllocator/default 
+compatibility_matrix.3.xml hidl android.hardware.graphics.composer 2.1-2 false IComposer/default 
+compatibility_matrix.3.xml hidl android.hardware.graphics.mapper 2.0-1 false IMapper/default 
+compatibility_matrix.3.xml hidl android.hardware.health 2.0 false IHealth/default 
+compatibility_matrix.3.xml hidl android.hardware.ir 1.0 true  
+compatibility_matrix.3.xml hidl android.hardware.keymaster 3.0,4.0 false IKeymasterDevice/default 
+compatibility_matrix.3.xml hidl android.hardware.keymaster 4.0 true IKeymasterDevice/strongbox 
+compatibility_matrix.3.xml hidl android.hardware.light 2.0 true ILight/default 
+compatibility_matrix.3.xml hidl android.hardware.media.omx 1.0 false IOmx/default,IOmxStore/default 
+compatibility_matrix.3.xml hidl android.hardware.memtrack 1.0 true IMemtrack/default 
+compatibility_matrix.3.xml hidl android.hardware.neuralnetworks 1.0-1 true IDevice/.* 
+compatibility_matrix.3.xml hidl android.hardware.nfc 1.1 true INfc/default 
+compatibility_matrix.3.xml hidl android.hardware.oemlock 1.0 true IOemLock/default 
+compatibility_matrix.3.xml hidl android.hardware.power 1.0-3 true IPower/default 
+compatibility_matrix.3.xml hidl android.hardware.radio 1.0-2 true IRadio/slot1,IRadio/slot2,IRadio/slot3,ISap/slot1 
+compatibility_matrix.3.xml hidl android.hardware.radio.config 1.0 true IRadioConfig/default 
+compatibility_matrix.3.xml hidl android.hardware.renderscript 1.0 true IDevice/default 
+compatibility_matrix.3.xml hidl android.hardware.secure_element 1.0 true ISecureElement/SIM[1-9][0-9]*,ISecureElement/eSE[1-9][0-9]* 
+compatibility_matrix.3.xml hidl android.hardware.sensors 1.0 true ISensors/default 
+compatibility_matrix.3.xml hidl android.hardware.soundtrigger 2.0-1 true ISoundTriggerHw/default 
+compatibility_matrix.3.xml hidl android.hardware.tetheroffload.config 1.0 true IOffloadConfig/default 
+compatibility_matrix.3.xml hidl android.hardware.tetheroffload.control 1.0 true IOffloadControl/default 
+compatibility_matrix.3.xml hidl android.hardware.thermal 1.0-1 true IThermal/default 
+compatibility_matrix.3.xml hidl android.hardware.tv.cec 1.0 true IHdmiCec/default 
+compatibility_matrix.3.xml hidl android.hardware.tv.input 1.0 true ITvInput/default 
+compatibility_matrix.3.xml hidl android.hardware.usb 1.0-1 true IUsb/default 
+compatibility_matrix.3.xml hidl android.hardware.usb.gadget 1.0 true IUsbGadget/default 
+compatibility_matrix.3.xml hidl android.hardware.vibrator 1.0-2 true IVibrator/default 
+compatibility_matrix.3.xml hidl android.hardware.vr 1.0 true IVr/default 
+compatibility_matrix.3.xml hidl android.hardware.weaver 1.0 true IWeaver/default 
+compatibility_matrix.3.xml hidl android.hardware.wifi 1.0-2 true IWifi/default 
+compatibility_matrix.3.xml hidl android.hardware.wifi.hostapd 1.0 true IHostapd/default 
+compatibility_matrix.3.xml hidl android.hardware.wifi.offload 1.0 true IOffload/default 
+compatibility_matrix.3.xml hidl android.hardware.wifi.supplicant 1.0-1 true ISupplicant/default 
+compatibility_matrix.legacy.xml hidl android.hardware.audio 2.0 false IDevicesFactory/default 
+compatibility_matrix.legacy.xml hidl android.hardware.audio.effect 2.0 false IEffectsFactory/default 
+compatibility_matrix.legacy.xml hidl android.hardware.automotive.evs 1.0 true IEvsEnumerator/default 
+compatibility_matrix.legacy.xml hidl android.hardware.automotive.vehicle 2.0 true IVehicle/default 
+compatibility_matrix.legacy.xml hidl android.hardware.biometrics.fingerprint 2.1 true IBiometricsFingerprint/default 
+compatibility_matrix.legacy.xml hidl android.hardware.bluetooth 1.0 true IBluetoothHci/default 
+compatibility_matrix.legacy.xml hidl android.hardware.boot 1.0 true IBootControl/default 
+compatibility_matrix.legacy.xml hidl android.hardware.broadcastradio 1.0 true IBroadcastRadioFactory/default 
+compatibility_matrix.legacy.xml hidl android.hardware.camera.provider 2.4 true ICameraProvider/legacy/0 
+compatibility_matrix.legacy.xml hidl android.hardware.configstore 1.0 false ISurfaceFlingerConfigs/default 
+compatibility_matrix.legacy.xml hidl android.hardware.contexthub 1.0 true IContexthub/default 
+compatibility_matrix.legacy.xml hidl android.hardware.drm 1.0 false ICryptoFactory/default,IDrmFactory/default 
+compatibility_matrix.legacy.xml hidl android.hardware.dumpstate 1.0 true IDumpstateDevice/default 
+compatibility_matrix.legacy.xml hidl android.hardware.gatekeeper 1.0 true IGatekeeper/default 
+compatibility_matrix.legacy.xml hidl android.hardware.gnss 1.0 true IGnss/default 
+compatibility_matrix.legacy.xml hidl android.hardware.graphics.allocator 2.0 false IAllocator/default 
+compatibility_matrix.legacy.xml hidl android.hardware.graphics.composer 2.1 false IComposer/default 
+compatibility_matrix.legacy.xml hidl android.hardware.graphics.mapper 2.0 false IMapper/default 
+compatibility_matrix.legacy.xml hidl android.hardware.health 1.0 true IHealth/default 
+compatibility_matrix.legacy.xml hidl android.hardware.ir 1.0 true  
+compatibility_matrix.legacy.xml hidl android.hardware.keymaster 3.0 false IKeymasterDevice/default 
+compatibility_matrix.legacy.xml hidl android.hardware.light 2.0 true ILight/default 
+compatibility_matrix.legacy.xml hidl android.hardware.media.omx 1.0 false IOmx/default,IOmxStore/default 
+compatibility_matrix.legacy.xml hidl android.hardware.memtrack 1.0 true IMemtrack/default 
+compatibility_matrix.legacy.xml hidl android.hardware.nfc 1.0 true INfc/default 
+compatibility_matrix.legacy.xml hidl android.hardware.power 1.0 true IPower/default 
+compatibility_matrix.legacy.xml hidl android.hardware.radio 1.0 true IRadio/slot1,ISap/slot1 
+compatibility_matrix.legacy.xml hidl android.hardware.radio.deprecated 1.0 true IOemHook/slot1 
+compatibility_matrix.legacy.xml hidl android.hardware.renderscript 1.0 true IDevice/default 
+compatibility_matrix.legacy.xml hidl android.hardware.sensors 1.0 true ISensors/default 
+compatibility_matrix.legacy.xml hidl android.hardware.soundtrigger 2.0 true ISoundTriggerHw/default 
+compatibility_matrix.legacy.xml hidl android.hardware.thermal 1.0 true IThermal/default 
+compatibility_matrix.legacy.xml hidl android.hardware.tv.cec 1.0 true IHdmiCec/default 
+compatibility_matrix.legacy.xml hidl android.hardware.tv.input 1.0 true ITvInput/default 
+compatibility_matrix.legacy.xml hidl android.hardware.usb 1.0 true IUsb/default 
+compatibility_matrix.legacy.xml hidl android.hardware.vibrator 1.0 true IVibrator/default 
+compatibility_matrix.legacy.xml hidl android.hardware.vr 1.0 true IVr/default 
+compatibility_matrix.legacy.xml hidl android.hardware.wifi 1.0 true IWifi/default 
+compatibility_matrix.legacy.xml hidl android.hardware.wifi.supplicant 1.0 true ISupplicant/default 
+manifest.xml hidl android.frameworks.displayservice 1.0 - IDisplayService/default @1.0::IDisplayService/default
+manifest.xml hidl android.frameworks.schedulerservice 1.0 - ISchedulingPolicyService/default @1.0::ISchedulingPolicyService/default
+manifest.xml hidl android.frameworks.sensorservice 1.0 - ISensorManager/default @1.0::ISensorManager/default
+manifest.xml hidl android.hardware.graphics.composer 2.1 - IComposer/vr @2.1::IComposer/vr
+manifest.xml hidl android.hardware.health 2.0 - IHealth/backup @2.0::IHealth/backup
+manifest.xml hidl android.hardware.wifi.hostapd 1.0 - IHostapd/default @1.0::IHostapd/default
+manifest.xml hidl android.hidl.allocator 1.0 - IAllocator/ashmem @1.0::IAllocator/ashmem
+manifest.xml hidl android.hidl.manager 1.1 - IServiceManager/default @1.1::IServiceManager/default
+manifest.xml hidl android.hidl.memory 1.0 - IMapper/ashmem @1.0::IMapper/ashmem
+manifest.xml hidl android.hidl.token 1.0 - ITokenManager/default @1.0::ITokenManager/default
+manifest.xml hidl android.system.net.netd 1.1 - INetd/default @1.1::INetd/default
+manifest.xml hidl android.system.wifi.keystore 1.0 - IKeystore/default @1.0::IKeystore/default
+manifest.xml native netutils-wrapper 1.0 -  
+pie_matrix.xml hidl android.hardware.audio 4.0 false IDevicesFactory/default 
+pie_matrix.xml hidl android.hardware.audio.effect 4.0 false IEffectsFactory/default 
+pie_matrix.xml hidl android.hardware.authsecret 1.0 true IAuthSecret/default 
+pie_matrix.xml hidl android.hardware.automotive.audiocontrol 1.0 true IAudioControl/default 
+pie_matrix.xml hidl android.hardware.automotive.evs 1.0 true IEvsEnumerator/default 
+pie_matrix.xml hidl android.hardware.automotive.vehicle 2.0 true IVehicle/default 
+pie_matrix.xml hidl android.hardware.biometrics.fingerprint 2.1 true IBiometricsFingerprint/default 
+pie_matrix.xml hidl android.hardware.bluetooth 1.0 true IBluetoothHci/default 
+pie_matrix.xml hidl android.hardware.bluetooth.a2dp 1.0 true IBluetoothAudioOffload/default 
+pie_matrix.xml hidl android.hardware.boot 1.0 true IBootControl/default 
+pie_matrix.xml hidl android.hardware.broadcastradio 1.0-1 true IBroadcastRadioFactory/default 
+pie_matrix.xml hidl android.hardware.broadcastradio 2.0 true IBroadcastRadio/.* 
+pie_matrix.xml hidl android.hardware.camera.provider 2.4 true ICameraProvider/[^/]+/[0-9]+ 
+pie_matrix.xml hidl android.hardware.cas 1.0 true IMediaCasService/default 
+pie_matrix.xml hidl android.hardware.configstore 1.0-1 false ISurfaceFlingerConfigs/default 
+pie_matrix.xml hidl android.hardware.confirmationui 1.0 true IConfirmationUI/default 
+pie_matrix.xml hidl android.hardware.contexthub 1.0 true IContexthub/default 
+pie_matrix.xml hidl android.hardware.drm 1.0 true ICryptoFactory/.*,IDrmFactory/.* 
+pie_matrix.xml hidl android.hardware.drm 1.1 false ICryptoFactory/.*,IDrmFactory/.* 
+pie_matrix.xml hidl android.hardware.dumpstate 1.0 true IDumpstateDevice/default 
+pie_matrix.xml hidl android.hardware.gatekeeper 1.0 false IGatekeeper/default 
+pie_matrix.xml hidl android.hardware.gnss 1.0-1 true IGnss/default 
+pie_matrix.xml hidl android.hardware.graphics.allocator 2.0 false IAllocator/default 
+pie_matrix.xml hidl android.hardware.graphics.composer 2.1-2 false IComposer/default 
+pie_matrix.xml hidl android.hardware.graphics.mapper 2.0-1 false IMapper/default 
+pie_matrix.xml hidl android.hardware.health 2.0 false IHealth/default 
+pie_matrix.xml hidl android.hardware.ir 1.0 true  
+pie_matrix.xml hidl android.hardware.keymaster 3.0,4.0 false IKeymasterDevice/default 
+pie_matrix.xml hidl android.hardware.keymaster 4.0 true IKeymasterDevice/strongbox 
+pie_matrix.xml hidl android.hardware.light 2.0 true ILight/default 
+pie_matrix.xml hidl android.hardware.media.omx 1.0 false IOmx/default,IOmxStore/default 
+pie_matrix.xml hidl android.hardware.memtrack 1.0 true IMemtrack/default 
+pie_matrix.xml hidl android.hardware.neuralnetworks 1.0-1 true IDevice/.* 
+pie_matrix.xml hidl android.hardware.nfc 1.1 true INfc/default 
+pie_matrix.xml hidl android.hardware.oemlock 1.0 true IOemLock/default 
+pie_matrix.xml hidl android.hardware.power 1.0-2 true IPower/default 
+pie_matrix.xml hidl android.hardware.radio 1.0-2 true IRadio/slot1,IRadio/slot2,IRadio/slot3,ISap/slot1 
+pie_matrix.xml hidl android.hardware.radio.config 1.0 true IRadioConfig/default 
+pie_matrix.xml hidl android.hardware.renderscript 1.0 true IDevice/default 
+pie_matrix.xml hidl android.hardware.secure_element 1.0 true ISecureElement/eSE[1-9][0-9]*,ISecureElement/SIM[1-9][0-9]* 
+pie_matrix.xml hidl android.hardware.sensors 1.0 true ISensors/default 
+pie_matrix.xml hidl android.hardware.soundtrigger 2.0-1 true ISoundTriggerHw/default 
+pie_matrix.xml hidl android.hardware.tetheroffload.config 1.0 true IOffloadConfig/default 
+pie_matrix.xml hidl android.hardware.tetheroffload.control 1.0 true IOffloadControl/default 
+pie_matrix.xml hidl android.hardware.thermal 1.0-1 true IThermal/default 
+pie_matrix.xml hidl android.hardware.tv.cec 1.0 true IHdmiCec/default 
+pie_matrix.xml hidl android.hardware.tv.input 1.0 true ITvInput/default 
+pie_matrix.xml hidl android.hardware.usb 1.0-1 true IUsb/default 
+pie_matrix.xml hidl android.hardware.usb.gadget 1.0 true IUsbGadget/default 
+pie_matrix.xml hidl android.hardware.vibrator 1.0-2 true IVibrator/default 
+pie_matrix.xml hidl android.hardware.vr 1.0 true IVr/default 
+pie_matrix.xml hidl android.hardware.weaver 1.0 true IWeaver/default 
+pie_matrix.xml hidl android.hardware.wifi 1.0-2 true IWifi/default 
+pie_matrix.xml hidl android.hardware.wifi.hostapd 1.0 true IHostapd/default 
+pie_matrix.xml hidl android.hardware.wifi.offload 1.0 true IOffload/default 
+pie_matrix.xml hidl android.hardware.wifi.supplicant 1.0-1 true ISupplicant/default 
+t_matrix.xml hidl android.hardware.atrace 1.0 true IAtraceDevice/default 
+t_matrix.xml hidl android.hardware.audio 6.0,7.0-1 false IDevicesFactory/default 
+t_matrix.xml hidl android.hardware.audio.effect 6.0,7.0 false IEffectsFactory/default 
+t_matrix.xml aidl android.hardware.authsecret 1 true IAuthSecret/default 
+t_matrix.xml hidl android.hardware.authsecret 1.0 true IAuthSecret/default 
+t_matrix.xml aidl android.hardware.automotive.audiocontrol  true IAudioControl/default 
+t_matrix.xml hidl android.hardware.automotive.can 1.0 true ICanBus/.*,ICanController/.* 
+t_matrix.xml aidl android.hardware.automotive.evs  true IEvsEnumerator/default,IEvsEnumerator/[a-z]+/[0-9]+ 
+t_matrix.xml hidl android.hardware.automotive.evs 1.0-1 true IEvsEnumerator/default,IEvsEnumerator/[a-z]+/[0-9]+ 
+t_matrix.xml aidl android.hardware.automotive.occupant_awareness 1 true IOccupantAwareness/default 
+t_matrix.xml aidl android.hardware.automotive.vehicle  true IVehicle/.* 
+t_matrix.xml hidl android.hardware.automotive.vehicle 2.0 true IVehicle/.* 
+t_matrix.xml hidl android.hardware.biometrics.face 1.0 true IBiometricsFace/default 
+t_matrix.xml aidl android.hardware.biometrics.face 2 true IFace/default 
+t_matrix.xml hidl android.hardware.biometrics.fingerprint 2.1-3 true IBiometricsFingerprint/default 
+t_matrix.xml aidl android.hardware.biometrics.fingerprint 2 true IFingerprint/default 
+t_matrix.xml hidl android.hardware.bluetooth 1.0-1 true IBluetoothHci/default 
+t_matrix.xml aidl android.hardware.bluetooth.audio 2 true IBluetoothAudioProviderFactory/default 
+t_matrix.xml hidl android.hardware.boot 1.2 true IBootControl/default 
+t_matrix.xml hidl android.hardware.broadcastradio 1.0-1 true IBroadcastRadioFactory/default 
+t_matrix.xml hidl android.hardware.broadcastradio 2.0 true IBroadcastRadio/.* 
+t_matrix.xml hidl android.hardware.camera.provider 2.4-7 true ICameraProvider/[^/]+/[0-9]+ 
+t_matrix.xml aidl android.hardware.camera.provider 1 true ICameraProvider/[^/]+/[0-9]+ 
+t_matrix.xml hidl android.hardware.cas 1.1-2 true IMediaCasService/default 
+t_matrix.xml hidl android.hardware.confirmationui 1.0 true IConfirmationUI/default 
+t_matrix.xml aidl android.hardware.contexthub  true IContextHub/default 
+t_matrix.xml aidl android.hardware.drm 1 true IDrmFactory/.* 
+t_matrix.xml hidl android.hardware.drm 1.3-4 true ICryptoFactory/.*,IDrmFactory/.* 
+t_matrix.xml aidl android.hardware.dumpstate  true IDumpstateDevice/default 
+t_matrix.xml hidl android.hardware.gatekeeper 1.0 false IGatekeeper/default 
+t_matrix.xml hidl android.hardware.gnss 2.0-1 true IGnss/default 
+t_matrix.xml aidl android.hardware.gnss 2 true IGnss/default 
+t_matrix.xml aidl android.hardware.gnss.visibility_control 1 true IGnssVisibilityControl/default 
+t_matrix.xml aidl android.hardware.gnss.measurement_corrections 1 true IMeasurementCorrectionsInterface/default 
+t_matrix.xml hidl android.hardware.graphics.allocator 2.0,3.0,4.0 true IAllocator/default 
+t_matrix.xml aidl android.hardware.graphics.allocator 1 true IAllocator/default 
+t_matrix.xml hidl android.hardware.graphics.composer 2.1-4 true IComposer/default 
+t_matrix.xml aidl android.hardware.graphics.composer3 1 true IComposer/default 
+t_matrix.xml hidl android.hardware.graphics.mapper 2.1,3.0,4.0 false IMapper/default 
+t_matrix.xml aidl android.hardware.health 1 false IHealth/default 
+t_matrix.xml aidl android.hardware.health.storage 1 true IStorage/default 
+t_matrix.xml aidl android.hardware.identity 1-4 true IIdentityCredentialStore/default 
+t_matrix.xml aidl android.hardware.net.nlinterceptor  true IInterceptor/default 
+t_matrix.xml aidl android.hardware.oemlock 1 true IOemLock/default 
+t_matrix.xml aidl android.hardware.ir 1 true IConsumerIr/default 
+t_matrix.xml aidl android.hardware.input.processor 1 true IInputProcessor/default 
+t_matrix.xml hidl android.hardware.keymaster 3.0,4.0-1 true IKeymasterDevice/default 
+t_matrix.xml hidl android.hardware.keymaster 4.0-1 true IKeymasterDevice/strongbox 
+t_matrix.xml aidl android.hardware.security.dice 1 true IDiceDevice/default 
+t_matrix.xml aidl android.hardware.security.keymint 1-2 true IKeyMintDevice/default,IKeyMintDevice/strongbox 
+t_matrix.xml aidl android.hardware.security.keymint 1-2 true IRemotelyProvisionedComponent/default,IRemotelyProvisionedComponent/strongbox 
+t_matrix.xml aidl android.hardware.light 2 true ILights/default 
+t_matrix.xml hidl android.hardware.media.c2 1.0-2 true IComponentStore/default[0-9]*,IComponentStore/vendor[0-9]*_software 
+t_matrix.xml hidl android.hardware.media.omx 1.0 true IOmx/default,IOmxStore/default 
+t_matrix.xml aidl android.hardware.memtrack 1 true IMemtrack/default 
+t_matrix.xml hidl android.hardware.neuralnetworks 1.0-3 true IDevice/.* 
+t_matrix.xml aidl android.hardware.neuralnetworks 1-4 true IDevice/.* 
+t_matrix.xml hidl android.hardware.nfc 1.2 true INfc/default 
+t_matrix.xml aidl android.hardware.nfc  true INfc/default 
+t_matrix.xml hidl android.hardware.oemlock 1.0 true IOemLock/default 
+t_matrix.xml aidl android.hardware.power 2-3 false IPower/default 
+t_matrix.xml aidl android.hardware.power.stats  true IPowerStats/default 
+t_matrix.xml aidl android.hardware.radio.config 1 true IRadioConfig/default 
+t_matrix.xml aidl android.hardware.radio.data 1 true IRadioData/slot1,IRadioData/slot2,IRadioData/slot3 
+t_matrix.xml aidl android.hardware.radio.messaging 1 true IRadioMessaging/slot1,IRadioMessaging/slot2,IRadioMessaging/slot3 
+t_matrix.xml aidl android.hardware.radio.modem 1 true IRadioModem/slot1,IRadioModem/slot2,IRadioModem/slot3 
+t_matrix.xml aidl android.hardware.radio.network 1 true IRadioNetwork/slot1,IRadioNetwork/slot2,IRadioNetwork/slot3 
+t_matrix.xml aidl android.hardware.radio.sim 1 true IRadioSim/slot1,IRadioSim/slot2,IRadioSim/slot3 
+t_matrix.xml aidl android.hardware.radio.voice 1 true IRadioVoice/slot1,IRadioVoice/slot2,IRadioVoice/slot3 
+t_matrix.xml hidl android.hardware.radio 1.2 true ISap/slot1 
+t_matrix.xml hidl android.hardware.renderscript 1.0 true IDevice/default 
+t_matrix.xml aidl android.hardware.rebootescrow 1 true IRebootEscrow/default 
+t_matrix.xml hidl android.hardware.secure_element 1.0-2 true ISecureElement/eSE[1-9][0-9]*,ISecureElement/SIM[1-9][0-9]* 
+t_matrix.xml aidl android.hardware.security.secureclock 1 true ISecureClock/default 
+t_matrix.xml aidl android.hardware.security.sharedsecret 1 true ISharedSecret/default,ISharedSecret/strongbox 
+t_matrix.xml aidl android.hardware.sensors  true ISensors/default 
+t_matrix.xml hidl android.hardware.sensors 1.0,2.0-1 true ISensors/default 
+t_matrix.xml hidl android.hardware.soundtrigger 2.3 true ISoundTriggerHw/default 
+t_matrix.xml aidl android.hardware.soundtrigger3 1 true ISoundTriggerHw/default 
+t_matrix.xml hidl android.hardware.tetheroffload.config 1.0 true IOffloadConfig/default 
+t_matrix.xml hidl android.hardware.tetheroffload.control 1.1 true IOffloadControl/default 
+t_matrix.xml hidl android.hardware.thermal 2.0 false IThermal/default 
+t_matrix.xml hidl android.hardware.tv.cec 1.0-1 true IHdmiCec/default 
+t_matrix.xml hidl android.hardware.tv.input 1.0 true ITvInput/default 
+t_matrix.xml hidl android.hardware.tv.tuner 1.0-1 true ITuner/default 
+t_matrix.xml aidl android.hardware.tv.tuner 1 true ITuner/default 
+t_matrix.xml hidl android.hardware.usb 1.0-3 true IUsb/default 
+t_matrix.xml aidl android.hardware.usb  true IUsb/default 
+t_matrix.xml hidl android.hardware.usb.gadget 1.0-2 true IUsbGadget/default 
+t_matrix.xml aidl android.hardware.vibrator 1-2 true IVibrator/default 
+t_matrix.xml aidl android.hardware.vibrator 1-2 true IVibratorManager/default 
+t_matrix.xml hidl android.hardware.weaver 1.0 true IWeaver/default 
+t_matrix.xml aidl android.hardware.weaver 1 true IWeaver/default 
+t_matrix.xml hidl android.hardware.wifi 1.3-6 true IWifi/default 
+t_matrix.xml aidl android.hardware.uwb 1 true IUwb/default 
+t_matrix.xml aidl android.hardware.wifi.hostapd 1 true IHostapd/default 
+t_matrix.xml aidl android.hardware.wifi.supplicant  true ISupplicant/default 
+ro.build.version.sdk=28
+ro.build.version.release=9
+ro.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.product.cpu.abilist64=arm64-v8a
+ro.build.fingerprint=Android/treble_arm64_bvN/phhgsi_arm64_ab:9/PQ3B.190801.002/191210:userdebug/test-keys
+lib ['vndk-26', 'vndk-27', 'vndk-28', 'vndk-sp-26', 'vndk-sp-27', 'vndk-sp-28']
+lib64 ['vndk-26', 'vndk-27', 'vndk-28', 'vndk-sp-26', 'vndk-sp-27', 'vndk-sp-28']
+etc/selinux/mapping ['26.0.cil', '27.0.cil', '28.0.cil']
+rc adbd.rc service adbd_system /system/bin/adbd --root_seclabel=u:r:su:s0
+rc android.hidl.allocator@1.0-service.rc service hidl_memory /system/bin/hw/android.hidl.allocator@1.0-service
+rc atrace.rc service boottrace /system/bin/atrace --async_start -f /data/misc/boottrace/categories
+rc audioserver.rc service audioserver /system/bin/audioserver
+rc blank_screen.rc service blank_screen /system/bin/blank_screen
+rc bootanim.rc service bootanim /system/bin/bootanimation
+rc cameraserver.rc service cameraserver /system/bin/cameraserver
+rc drmserver.rc service drm /system/bin/drmserver
+rc dumpstate.rc service dumpstate /system/bin/dumpstate -s
+rc dumpstate.rc service dumpstatez /system/bin/dumpstate -S -d -z \
+rc gatekeeperd.rc service gatekeeperd /system/bin/gatekeeperd /data/misc/gatekeeper
+rc healthd.rc service healthd /system/bin/healthd
+rc hwservicemanager.rc service hwservicemanager /system/bin/hwservicemanager
+rc incidentd.rc service incidentd /system/bin/incidentd
+rc installd.rc service installd /system/bin/installd
+rc keystore.rc service keystore /system/bin/keystore /data/misc/keystore
+rc lmkd.rc service lmkd /system/bin/lmkd
+rc logcatd.rc service logcatd /system/bin/logcatd -L -b ${logd.logpersistd.buffer:-all} -v threadtime -v usec -v printable -D -f /data/misc/logd/logcat -r 1024 -n ${logd.logpersistd.size:-256} --id=${ro.build.id}
+rc logd.rc service logd /system/bin/logd
+rc logd.rc service logd-reinit /system/bin/logd --reinit
+rc mdnsd.rc service mdnsd /system/bin/mdnsd
+rc mediadrmserver.rc service mediadrm /system/bin/mediadrmserver
+rc mediaextractor.rc service mediaextractor /system/bin/mediaextractor
+rc mediametrics.rc service mediametrics /system/bin/mediametrics
+rc mediaserver.rc service media /system/bin/mediaserver
+rc mtpd.rc service mtpd /system/bin/mtpd
+rc netd.rc service netd /system/bin/netd
+rc perfetto.rc service traced /system/bin/traced
+rc perfetto.rc service traced_probes /system/bin/traced_probes
+rc perfprofd.rc service perfprofd /system/bin/perfprofd --binder
+rc racoon.rc service racoon /system/bin/racoon
+rc servicemanager.rc service servicemanager /system/bin/servicemanager
+rc statsd.rc service statsd /system/bin/statsd
+rc storaged.rc service storaged /system/bin/storaged
+rc surfaceflinger.rc service surfaceflinger /system/bin/surfaceflinger
+rc thermalservice.rc service thermalservice /system/bin/thermalserviced
+rc tombstoned.rc service tombstoned /system/bin/tombstoned
+rc uncrypt.rc service uncrypt /system/bin/uncrypt
+rc uncrypt.rc service setup-bcb /system/bin/uncrypt --setup-bcb
+rc uncrypt.rc service clear-bcb /system/bin/uncrypt --clear-bcb
+rc usbd.rc service usbd /system/bin/usbd
+rc vndk.rc service phh_on_boot /system/bin/phh-on-boot.sh
+rc vold.rc service vold /system/bin/vold \
+rc vr_hwc.rc service vr_hwc /system/bin/vr_hwc
+rc wait_for_keymaster.rc service wait_for_keymaster /system/bin/wait_for_keymaster
+rc wificond.rc service wificond /system/bin/wificond
+elf adbd lib64
+elf app_process32 lib libandroid_runtime.so libbinder.so libcutils.so libhwbinder.so liblog.so libnativeloader.so libutils.so libwilhelm.so libc++.so libc.so libm.so libdl.so
+elf app_process64 lib64 libandroid_runtime.so libbinder.so libcutils.so libhwbinder.so liblog.so libnativeloader.so libutils.so libwilhelm.so libc++.so libc.so libm.so libdl.so
+elf applypatch lib64 libbase.so libbrotli.so libbz.so libcrypto.so liblog.so libz.so libziparchive.so libc++.so libc.so libm.so libdl.so
+elf arping lib64 libc++.so libc.so libm.so libdl.so
+elf atrace lib64 libbinder.so libhwbinder.so libhidlbase.so libhidltransport.so liblog.so libutils.so libcutils.so libz.so libbase.so libpdx_default_transport.so libc++.so libc.so libm.so libdl.so
+elf audioserver lib libaaudioservice.so libaudioflinger.so libaudiopolicyservice.so libbinder.so libcutils.so liblog.so libhidltransport.so libhwbinder.so libmedia.so libmedialogservice.so libnbaio.so libsoundtriggerservice.so libutils.so libc++.so libc.so libm.so libdl.so
+elf awk lib64 libc++.so libc.so libm.so libdl.so
+elf bcc lib64 libbcc.so libbcinfo.so libLLVM_android.so liblog.so libvndksupport.so libc++.so libc.so libm.so libdl.so
+elf blank_screen lib64 android.hardware.light@2.0.so libbase.so libhidlbase.so libhidltransport.so libutils.so libc++.so libc.so libm.so libdl.so
+elf blkid lib64 libext2fs.so libext2_blkid.so libext2_com_err.so libext2_e2p.so libc++.so libc.so libdl.so
+elf bootanimation lib64 libOpenSLES.so libandroidfw.so libbase.so libbinder.so libbootanimation.so libcutils.so liblog.so libutils.so libc++.so libc.so libm.so libdl.so
+elf bootctl lib64 libhidlbase.so libhidltransport.so libhwbinder.so libutils.so android.hardware.boot@1.0.so libc++.so libc.so libm.so libdl.so
+elf bootstat lib64 libbase.so libcutils.so liblog.so libmetricslogger.so liblogcat.so libstatslog.so libc++.so libc.so libm.so libdl.so
+elf bpfloader lib64 libcutils.so libbpf.so libbase.so liblog.so libnetdutils.so libc++.so libc.so libm.so libdl.so
+elf bugreport lib64 libcutils.so libc++.so libc.so libm.so libdl.so
+elf bugreportz lib64 libbase.so libcutils.so libc++.so libc.so libm.so libdl.so
+elf busybox_phh lib
+elf bzip2 lib64 libbz.so libc.so libm.so libdl.so
+elf cameraserver lib libcameraservice.so liblog.so libutils.so libui.so libgui.so libbinder.so libhidltransport.so android.hardware.camera.common@1.0.so android.hardware.camera.provider@2.4.so android.hardware.camera.device@1.0.so android.hardware.camera.device@3.2.so libc++.so libc.so libm.so libdl.so
+elf clatd lib64 libcutils.so liblog.so libnetutils.so libc++.so libc.so libm.so libdl.so
+elf cmd lib64 libutils.so liblog.so libselinux.so libbinder.so libc++.so libc.so libm.so libdl.so
+elf crash_dump32 lib libbacktrace.so libbase.so liblog.so libprocinfo.so libunwindstack.so libc++.so libc.so libm.so libdl.so
+elf crash_dump64 lib64 libbacktrace.so libbase.so liblog.so libprocinfo.so libunwindstack.so libc++.so libc.so libm.so libdl.so
+elf dalvikvm32 lib libnativehelper.so liblog.so libc++.so libc.so libm.so libdl.so
+elf dalvikvm64 lib64 libnativehelper.so liblog.so libc++.so libc.so libm.so libdl.so
+elf debuggerd lib64 libbase.so libdebuggerd_client.so liblog.so libprocinfo.so libc++.so libc.so libm.so libdl.so
+elf dex2oat lib libart-compiler.so libart-dexlayout.so libart.so libdexfile.so libbase.so liblz4.so libsigchain.so libc++.so libc.so libm.so libdl.so
+elf dex2oatd lib libartd-compiler.so libartd-dexlayout.so libartd.so libdexfiled.so libbase.so liblz4.so libsigchain.so libc++.so libc.so libm.so libdl.so
+elf dexdiag lib64 libart.so libart-dexlayout.so libbase.so libpagemap.so libc++.so libc.so libm.so libdl.so
+elf dexdump lib64 libz.so liblog.so libutils.so libc++.so libc.so libm.so libdl.so
+elf dexlist lib64 libdexfile.so libbase.so libc++.so libc.so libm.so libdl.so
+elf dexoptanalyzer lib libbase.so libart.so libc++.so libc.so libm.so libdl.so
+elf dexoptanalyzerd lib libbase.so libartd.so libc++.so libc.so libm.so libdl.so
+elf dnsmasq lib64 libcutils.so liblog.so libc++.so libc.so libdl.so
+elf drmserver lib libmedia.so libutils.so liblog.so libbinder.so libselinux.so libc++.so libc.so libm.so libdl.so
+elf dumpstate lib64 android.hardware.dumpstate@1.0.so libziparchive.so libbase.so libbinder.so libcrypto.so libcutils.so libdebuggerd_client.so libdumpstateaidl.so libdumpstateutil.so libdumputils.so libhidlbase.so libhidltransport.so liblog.so libutils.so libc++.so libc.so libm.so libdl.so
+elf dumpsys lib64 libbase.so libutils.so liblog.so libbinder.so libc++.so libc.so libm.so libdl.so
+elf e2fsck lib64 libext2fs.so libext2_blkid.so libext2_uuid.so libext2_quota.so libext2_com_err.so libext2_e2p.so libc++.so libc.so libdl.so
+elf e2fsdroid lib64 libext2fs.so libext2_com_err.so libext2_misc.so libcutils.so libbase.so libselinux.so libcrypto.so libc.so libm.so libdl.so
+elf fsck.exfat lib64 liblog.so libc++.so libc.so libm.so libdl.so
+elf fsck.f2fs lib64 libext2_uuid.so libsparse.so libbase.so libc++.so libc.so libm.so libdl.so
+elf fsck_msdos lib64 libc++.so libc.so libdl.so
+elf gatekeeperd lib64 libbinder.so libgatekeeper.so liblog.so libhardware.so libbase.so libutils.so libcrypto.so libkeystore_aidl.so libkeystore_binder.so libhidlbase.so libhidltransport.so libhwbinder.so android.hardware.gatekeeper@1.0.so libc++.so libc.so libm.so libdl.so
+elf gdbserver lib
+elf gdbserver64 lib64
+elf getSPL lib
+elf grep lib64 libc++.so libc.so libm.so libdl.so
+elf healthd lib64 libbase.so libcutils.so libhidlbase.so libhidltransport.so libhwbinder.so liblog.so libutils.so android.hardware.health@1.0.so android.hardware.health@2.0.so libc++.so libc.so libm.so libdl.so
+elf hwservicemanager lib64 android.hidl.token@1.0.so libbase.so libcrypto.so libcutils.so libhidlbase.so libhidltransport.so libhidl-gen-utils.so libhwbinder.so liblog.so libselinux.so libutils.so libvintf.so libc++.so libc.so libm.so libdl.so
+elf idmap lib64 liblog.so libutils.so libandroidfw.so libcutils.so libc++.so libc.so libm.so libdl.so
+elf incident lib64 libbase.so libbinder.so libcutils.so liblog.so libutils.so libincident.so libc++.so libc.so libm.so libdl.so
+elf incident_helper lib64 libbase.so liblog.so libprotoutil.so libutils.so libc++.so libc.so libm.so libdl.so
+elf incidentd lib64 libbase.so libbinder.so libdebuggerd_client.so libdumputils.so libincident.so liblog.so libprotoutil.so libservices.so libutils.so libc++.so libc.so libm.so libdl.so
+elf installd lib64 libbase.so libbinder.so libcrypto.so libcutils.so liblog.so liblogwrap.so libselinux.so libutils.so libc++.so libc.so libm.so libdl.so
+elf iotop lib64 libnl.so libbase.so libc++.so libc.so libm.so libdl.so
+elf ip lib64 libiprouteutil.so libnetlink.so libc++.so libc.so libm.so libdl.so
+elf ip6tables lib64 libc++.so libc.so libm.so libdl.so
+elf iptables lib64 libc++.so libc.so libm.so libdl.so
+elf iw lib64 libc++.so libc.so libm.so libdl.so
+elf keystore lib64 libclang_rt.ubsan_standalone-aarch64-android.so android.hardware.confirmationui@1.0.so android.hardware.keymaster@3.0.so android.hardware.keymaster@4.0.so android.system.wifi.keystore@1.0.so libbase.so libbinder.so libcrypto.so libhardware.so libhidlbase.so libhidltransport.so libhwbinder.so libkeymaster4support.so libkeymaster_messages.so libkeymaster_portable.so libkeystore_aidl.so libkeystore_binder.so libkeystore_parcelables.so liblog.so libprotobuf-cpp-lite.so libselinux.so libservices.so libsoftkeymasterdevice.so libutils.so libwifikeystorehal.so libc++.so libc.so libm.so libdl.so
+elf keystore_cli_v2 lib64 libclang_rt.ubsan_standalone-aarch64-android.so android.hardware.confirmationui@1.0.so libbinder.so android.hardware.keymaster@4.0.so libchrome.so libutils.so libhidlbase.so libhwbinder.so libkeymaster4support.so libkeystore_aidl.so libkeystore_binder.so libkeystore_parcelables.so libc++.so libc.so libm.so libdl.so
+elf ld.mc lib64 libLLVM_android.so libz.so libc++.so libc.so libm.so libdl.so
+elf lightsctl lib64 android.hardware.light@2.0.so libutils.so libhidlbase.so libc++.so libc.so libm.so libdl.so
+elf linker lib
+elf linker64 lib64
+elf lmkd lib64 liblog.so libcutils.so libc++.so libc.so libm.so libdl.so
+elf logcat lib64 libbase.so libcutils.so liblog.so libpcrecpp.so liblogcat.so libc++.so libc.so libm.so libdl.so
+elf logcatd lib64 libbase.so libcutils.so liblog.so libpcrecpp.so liblogcat.so libc++.so libc.so libm.so libdl.so
+elf logd lib64 libsysutils.so liblog.so libcutils.so libbase.so libpackagelistparser.so libcap.so libc++.so libc.so libm.so libdl.so
+elf logwrapper lib64 libcutils.so liblog.so libc++.so libc.so libm.so libdl.so
+elf lshal lib64 libbase.so libhidlbase.so libhidl-gen-utils.so libhidltransport.so liblshal.so libutils.so libc++.so libc.so libm.so libdl.so
+elf make_f2fs lib64 libext2_uuid.so libsparse.so libbase.so libc++.so libc.so libm.so libdl.so
+elf mdnsd lib64
+elf mediadrmserver lib libbinder.so liblog.so libmediadrm.so libutils.so libhidlbase.so libhidlmemory.so libhidltransport.so android.hardware.drm@1.0.so android.hardware.drm@1.1.so libc++.so libc.so libm.so libdl.so
+elf mediaextractor lib64 libmedia.so libmediaextractorservice.so libbinder.so libutils.so liblog.so libbase.so libicuuc.so libavservices_minijail.so libc++.so libclang_rt.ubsan_standalone-aarch64-android.so libc.so libm.so libdl.so
+elf mediametrics lib64 libcutils.so liblog.so libmedia.so libutils.so libbinder.so libgui.so libmediautils.so libmediametrics.so libstagefright_foundation.so libc++.so libclang_rt.ubsan_standalone-aarch64-android.so libc.so libm.so libdl.so
+elf mediaserver lib libresourcemanagerservice.so liblog.so libmediaplayerservice.so libutils.so libbinder.so libicuuc.so android.hardware.media.omx@1.0.so libc++.so libc.so libm.so libdl.so
+elf memory_replay32 lib libbase.so libc++.so libc.so libm.so libdl.so
+elf memory_replay64 lib64 libbase.so libc++.so libc.so libm.so libdl.so
+elf memtest lib libc++.so libc.so libm.so libdl.so
+elf mke2fs lib64 libext2fs.so libext2_blkid.so libext2_misc.so libext2_uuid.so libext2_quota.so libext2_com_err.so libext2_e2p.so libc.so libm.so libdl.so
+elf mkfs.exfat lib64 liblog.so libc++.so libc.so libm.so libdl.so
+elf mtk-sms-fwk-ready lib64 vendor.mediatek.hardware.radio@2.6.so libutils.so libhidlbase.so libc++.so libc.so libm.so libdl.so
+elf mtpd lib64 libcrypto.so libcutils.so liblog.so libnetd_client.so libc++.so libc.so libm.so libdl.so
+elf ndc lib64 libcutils.so libc++.so libc.so libm.so libdl.so
+elf netd lib64 android.system.net.netd@1.0.so android.system.net.netd@1.1.so libbinder.so libbpf.so libcrypto.so libcutils.so libhidlbase.so libhidltransport.so liblog.so liblogwrap.so libmdnssd.so libnetdaidl.so libnetutils.so libnetdutils.so libselinux.so libssl.so libsysutils.so libbase.so libutils.so libpcap.so libqtaguid.so libc++.so libc.so libm.so libdl.so
+elf netutils-wrapper-1.0 lib64 libbase.so liblog.so libc++.so libc.so libm.so libdl.so
+elf oatdump lib64 libart.so libart-compiler.so libart-disassembler.so libdexfile.so libbase.so libcutils.so libc++.so libc.so libm.so libdl.so
+elf patchoat lib libbase.so libcrypto.so libart.so libc++.so libc.so libm.so libdl.so
+elf patchoatd lib libbase.so libcrypto.so libartd.so libc++.so libc.so libm.so libdl.so
+elf perfetto lib64 libandroid.so libbinder.so liblog.so libprotobuf-cpp-lite.so libservices.so libutils.so libc++.so libc.so libm.so libdl.so
+elf perfprofd lib64 liblog.so libprotobuf-cpp-lite.so libbase.so libbinder.so libservices.so libutils.so libc++.so libc.so libm.so libdl.so
+elf ping lib64 libc++.so libc.so libm.so libdl.so
+elf ping6 lib64 libcrypto.so libc++.so libc.so libm.so libdl.so
+elf pppd lib64 libcutils.so liblog.so libcrypto.so libc++.so libc.so libm.so libdl.so
+elf profman lib libbase.so libart.so libdexfile.so libc++.so libc.so libm.so libdl.so
+elf profmand lib libbase.so libartd.so libdexfiled.so libc++.so libc.so libm.so libdl.so
+elf racoon lib64 libcutils.so liblog.so libcrypto.so libkeystore-engine.so libnetd_client.so libc++.so libc.so libm.so libdl.so
+elf reboot lib64 libcutils.so libc++.so libc.so libm.so libdl.so
+elf resetprop lib64 libc++.so libc.so libm.so libdl.so
+elf resize2fs lib64 libext2fs.so libext2_com_err.so libext2_e2p.so libext2_uuid.so libext2_blkid.so libc++.so libc.so libdl.so
+elf run-as lib64 libselinux.so libpackagelistparser.so libminijail.so libc++.so libc.so libm.so libdl.so
+elf schedtest lib64 libc++.so libc.so libm.so libdl.so
+elf screencap lib64 libcutils.so libutils.so libbinder.so libhwui.so libui.so libgui.so libc++.so libc.so libm.so libdl.so
+elf screenrecord lib64 libstagefright.so libmedia.so libmedia_omx.so libutils.so libbinder.so libstagefright_foundation.so libjpeg.so libui.so libgui.so libcutils.so liblog.so libEGL.so libGLESv2.so libc++.so libc.so libm.so libdl.so
+elf sdcard lib64 libbase.so libcutils.so libminijail.so libc++.so libc.so libm.so libdl.so
+elf secdiscard lib64 libbase.so libc++.so libc.so libm.so libdl.so
+elf secilc lib64 libc.so libm.so libdl.so
+elf sensorservice lib64 libsensorservice.so libbinder.so libutils.so libc++.so libc.so libm.so libdl.so
+elf service lib64 libutils.so libbinder.so libc++.so libc.so libm.so libdl.so
+elf servicemanager lib64 liblog.so libcutils.so libselinux.so libc++.so libc.so libm.so libdl.so
+elf sgdisk lib64 libext2_uuid.so libc++.so libc.so libm.so libdl.so
+elf sh lib64 libc++.so libc.so libm.so libdl.so
+elf simg2img_simple lib64 libc++.so libc.so libm.so libdl.so
+elf sload_f2fs lib64 libext2_uuid.so libsparse.so libbase.so libcrypto.so libselinux.so libcutils.so liblog.so libc.so libm.so libdl.so
+elf sqlite3 lib64 libsqlite.so libicuuc.so libicui18n.so liblog.so libutils.so libc++.so libc.so libm.so libdl.so
+elf ss lib64 libiprouteutil.so libnetlink.so libc++.so libc.so libm.so libdl.so
+elf statsd lib64 libbase.so libbinder.so libincident.so liblog.so libutils.so libservices.so libprotoutil.so libstatslog.so libhardware.so libhardware_legacy.so libhidlbase.so libhidltransport.so libhwbinder.so android.hardware.health@2.0.so android.hardware.power@1.0.so android.hardware.power@1.1.so android.hardware.thermal@1.0.so libpackagelistparser.so libsysutils.so libcutils.so libgtest_prod.so libc++.so libprotobuf-cpp-lite.so libc.so libm.so libdl.so
+elf storaged lib64 android.hardware.health@1.0.so android.hardware.health@2.0.so libbase.so libbinder.so libcutils.so libhidlbase.so libhidltransport.so libhwbinder.so liblog.so libprotobuf-cpp-lite.so libsysutils.so libutils.so libz.so libc++.so libc.so libm.so libdl.so
+elf strace lib64 libc++.so libc.so libm.so libdl.so
+elf surfaceflinger lib64 android.frameworks.displayservice@1.0.so android.hardware.configstore-utils.so android.hardware.configstore@1.0.so android.hardware.graphics.allocator@2.0.so libbinder.so libcutils.so libdisplayservicehidl.so libhidlbase.so libhidltransport.so liblayers_proto.so liblog.so libsurfaceflinger.so libtimestats_proto.so libutils.so libc++.so libc.so libm.so libdl.so
+elf tc lib64 libiprouteutil.so libnetlink.so libc++.so libc.so libdl.so libm.so
+elf thermalserviced lib64 libthermalservice.so libbinder.so libutils.so libthermalcallback.so android.hardware.thermal@1.1.so libhidlbase.so libhidltransport.so liblog.so libc++.so libc.so libm.so libdl.so
+elf tombstoned lib64 libc++.so libc.so libm.so libdl.so
+elf toolbox lib64 libbase.so libcutils.so libc++.so libc.so libm.so libdl.so
+elf toybox lib64 liblog.so libselinux.so libcutils.so libcrypto.so libz.so libc.so libm.so libdl.so
+elf traced lib64 liblog.so libtraced_shared.so libc++.so libc.so libm.so libdl.so
+elf traced_probes lib64 liblog.so libtraced_shared.so libc++.so libc.so libm.so libdl.so
+elf tracepath lib64 libc++.so libc.so libm.so libdl.so
+elf tracepath6 lib64 libc++.so libc.so libm.so libdl.so
+elf traceroute6 lib64 libc++.so libc.so libm.so libdl.so
+elf tune2fs lib64 libext2_com_err.so libext2_blkid.so libext2_quota.so libext2_uuid.so libext2_e2p.so libext2fs.so libc++.so libc.so libdl.so
+elf tzdatacheck lib64 libbase.so libcutils.so liblog.so libc++.so libc.so libm.so libdl.so
+elf uevent lib64 libc++.so libc.so libm.so libdl.so
+elf uncrypt lib64 libc++.so libc.so libm.so libdl.so
+elf usbd lib64 libbase.so libhidlbase.so libhidltransport.so liblog.so libutils.so libhardware.so android.hardware.usb.gadget@1.0.so libcutils.so libc++.so libc.so libm.so libdl.so
+elf vdc lib64 libbase.so libbinder.so libcutils.so libutils.so libc++.so libc.so libm.so libdl.so
+elf vintf lib64 libbase.so libhidl-gen-utils.so libvintf.so libc++.so libc.so libm.so libdl.so
+elf vold lib64 android.hardware.keymaster@3.0.so android.hardware.keymaster@4.0.so libbase.so libbinder.so libcrypto.so libcrypto_utils.so libcutils.so libdiskconfig.so libext4_utils.so libf2fs_sparseblock.so libhardware.so libhardware_legacy.so libhidlbase.so libhwbinder.so libkeymaster4support.so libkeyutils.so liblog.so liblogwrap.so libselinux.so libsysutils.so libutils.so libc++.so libc.so libm.so libdl.so
+elf vold_prepare_subdirs lib64 libbase.so libcutils.so liblogwrap.so libselinux.so libutils.so libc++.so libc.so libm.so libdl.so
+elf vr_hwc lib64 android.frameworks.vr.composer@1.0.so android.hardware.graphics.composer@2.1.so libbase.so libbinder.so liblog.so libhardware.so libhwbinder.so libui.so libutils.so libvr_hwc-hal.so libc++.so libc.so libm.so libdl.so
+elf wait_for_keymaster lib64 libbase.so libbinder.so android.hardware.keymaster@3.0.so android.hardware.keymaster@4.0.so libhardware.so libhardware_legacy.so libhidlbase.so libhwbinder.so libkeymaster4support.so libc++.so libc.so libm.so libdl.so
+elf wificond lib64 android.hardware.wifi.offload@1.0.so libbinder.so libbase.so libcutils.so libhidlbase.so libhidltransport.so libminijail.so libutils.so libwifi-system.so libwifi-system-iface.so libc++.so libc.so libm.so libdl.so
+elf xiaomi-motor lib64 vendor.xiaomi.hardware.motor@1.0.so libutils.so libhidlbase.so libc++.so libc.so libm.so libdl.so

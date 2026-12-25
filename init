@@ -1,0 +1,41 @@
+#!/bin/busybox sh
+/bin/busybox --install -s /bin
+export PATH=/bin
+mount -t devtmpfs devtmpfs /dev
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+uname -a
+for i in virtio_blk crc16 crc32c_generic mbcache jbd2 ext4; do insmod /$i.ko; done
+mount -t ext4 -o ro,noload /dev/vda /rom || poweroff -f
+for i in proc dev sys; do mount --bind /$i /rom/$i; done
+for i in /system/bin/toybox /system/bin/linker /system/bin/linker64; do chroot /rom $i uname -m; echo "$i exit=$?"; done
+for stage in before after; do
+ echo "=== $stage ==="
+ if [ "$stage" = after ]; then insmod /binder_linux.ko devices=binder,hwbinder,vndbinder; fi
+ ls -l /dev/*binder
+ timeout 3 chroot /rom /system/bin/servicemanager
+ echo "servicemanager exit=$?"
+done
+chroot /rom /system/bin/servicemanager &
+manager=$!
+sleep 1
+timeout 5 chroot /rom /system/bin/service list
+echo "service list exit=$?"
+kill $manager
+wait $manager
+timeout 3 chroot /rom /system/bin/hwservicemanager
+echo "hwservicemanager exit=$?"
+for i in proc dev sys; do umount /rom/$i; done
+if grep -q lab /proc/cmdline; then
+ mount -t tmpfs tmpfs /rom/vendor || poweroff -f
+ mkdir -p /rom/vendor/etc/selinux
+ version=33.0
+ grep -q lab28 /proc/cmdline && version=28.0
+ echo "$version" > /rom/vendor/etc/selinux/plat_sepolicy_vers.txt
+ mount -t selinuxfs selinuxfs /sys/fs/selinux
+ echo "kernel policyvers=$(cat /sys/fs/selinux/policyvers)"
+ umount /sys/fs/selinux
+ echo "Synthetic vendor metadata only: $version"
+fi
+echo '=== Android PID 1 ==='
+exec switch_root /rom /init

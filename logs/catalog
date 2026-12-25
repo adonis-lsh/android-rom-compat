@@ -1,0 +1,52 @@
+https://api.github.com/search/repositories?q=%22X10A%22%20%22%E5%9B%BA%E4%BB%B6%22%20in%3Areadme 6
+https://github.com/85162262/ZEENO 
+https://github.com/zyfzsi/NinebotDash 
+https://github.com/sh17611310186-lang/migpt-core 
+https://github.com/Jack-Lawson/XiaoAiAudioHub 
+https://github.com/akwlcm/TupoozDash 
+https://github.com/wuyoubiao2010-source/NinebotDash-1024x600-autocast 
+https://api.github.com/search/issues?q=%22X10A%22%20%22%E5%9B%BA%E4%BB%B6%22%20is%3Aissue 6
+https://github.com/songloft-org/songloft-plugin-miot/issues/28 记录已支持的 ttsCommand 设备型号
+https://github.com/songloft-org/songloft-plugin-miot/issues/6 [miot] L15A/L16A/L17A 机型缺失于型号白名单，导致 player_play_url 静音
+https://github.com/idootop/mi-gpt/issues/92 🔊 支持的小爱音箱型号
+https://github.com/Be90nia/udf-frame/issues/337 [Design] Wake Protocol 三方案设计裁决：zero-lock 原语调查 vs Wake Gate 契约修订 v
+https://github.com/hanxi/xiaomusic/issues/30 型号统计，说下各自的设备型号和能否播放。
+https://github.com/idootop/mi-gpt/issues/134 feat: do not need use command
+https://api.github.com/search/repositories?q=%22X10A%22%20%22ota%22%20in%3Areadme 10
+https://github.com/raomin/ESPAltherma 
+https://github.com/jjohnsen/esphome-altherma 
+https://github.com/Arnold-n/P1P2MQTT 
+https://github.com/wrfz/daikin-heat-pump-control 
+https://github.com/SEspe/AlthermaInterface 
+https://github.com/budulinek/arduino-altherma-controller 
+https://github.com/metinakyel21-max/tesisat-isipompasi-esp32s3 
+https://github.com/85162262/ZEENO 
+https://github.com/chuckomania/rotex-s 
+https://github.com/getquoteonline/Parts-Quote-Hub-NSN-Aviation-Electronic-Parts-USA-Best-Distributor-Supplier 
+https://api.github.com/search/issues?q=%22X10A%22%20%22ota%22%20is%3Aissue 47
+https://github.com/raomin/ESPAltherma/issues/732 beta.37/beta.38: X10A replies corrupted
+https://github.com/0Bu/daikin-altherma-esp32/issues/419 Audit at f41f3c8 — X10A profile selection, Ethernet setup, MQTT, 
+https://github.com/0Bu/daikin-altherma-esp32/issues/135 AREA-X10A: X10A transport, detection and decoding (X10A-01 to X10
+https://github.com/0Bu/daikin-altherma-esp32/issues/232 Diagnostics: Source-Scoped Energy Accounting and Temperature-Lift
+https://github.com/0Bu/daikin-altherma-esp32/issues/229 Epic: Evidence-Bounded Heat Pump Observations, Energy Accounting 
+https://github.com/0Bu/daikin-altherma-esp32/issues/233 Diagnostics: Qualified Hydronic Flow and Water-Temperature Spread
+https://github.com/0Bu/daikin-altherma-esp32/issues/234 Diagnostics: Water-Temperature Agreement During Qualified Circula
+https://github.com/0Bu/daikin-altherma-esp32/issues/231 Diagnostics: Reported Electric Heater Runtime and Operational Con
+https://github.com/0Bu/daikin-altherma-esp32/issues/145 AREA-OTA: OTA and image acceptance (OTA-01 to OTA-05)
+https://github.com/0Bu/daikin-altherma-esp32/issues/237 Diagnostics: Model-Qualified Refrigerant Temperature-Difference O
+https://api.github.com/search/repositories?q=%22X10A%22%20%22mico%22%20in%3Areadme 0
+https://api.github.com/search/issues?q=%22X10A%22%20%22mico%22%20is%3Aissue 3
+https://github.com/hanxi/xiaomusic/issues/876 最新的0.5.5版本，只有语音口令关机后会掉登录
+https://github.com/hanxi/xiaomusic/issues/16 登陆失败Login failed
+https://github.com/idootop/mi-gpt/issues/134 feat: do not need use command
+https://api.github.com/search/repositories?q=%22%E5%AE%B6%E5%BA%AD%E5%B1%8F%22%20%22rom%22%20in%3Areadme 1
+https://github.com/ranqingwen/miair-new 
+https://api.github.com/search/issues?q=%22%E5%AE%B6%E5%BA%AD%E5%B1%8F%22%20%22rom%22%20is%3Aissue 8
+https://github.com/JasirVoriya/cozyting/issues/100 [反馈/compatibility] 一加 15 · 找不到play增强版
+https://github.com/JasirVoriya/cozyting/issues/108 [反馈/bug] Mi 10S · 小爱音响Play增强版，在同一局域网2.4GHz下，无法自动搜索添加音响设备，只能手动添加ip
+https://github.com/JasirVoriya/cozyting/issues/84 [反馈/compatibility] REDMI Turbo 4 Pro · 小爱play估计不支持，搜不到
+https://github.com/KiriChen-Wind/MiAir/issues/25 提示“当前歌单没有歌曲，换一个试试吧”并且无法播放
+https://github.com/KiriChen-Wind/MiAir/issues/10 能发现设备但是播放失败
+https://github.com/idootop/mi-gpt/issues/92 🔊 支持的小爱音箱型号
+https://github.com/hanxi/xiaomusic/issues/30 型号统计，说下各自的设备型号和能否播放。
+https://github.com/idootop/mi-gpt/issues/57 AI输出的内容在`streamResponse: true,`的配置下总是被打断

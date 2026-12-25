@@ -1,0 +1,44 @@
+phh https://raw.githubusercontent.com/phhusson/device_phh_treble/android-9.0/base.mk b'200' 7afb0f039807c43c4263fb507b2bb767c2c0b8b0f8d94ff6f40c1de35121a81c
+td https://raw.githubusercontent.com/TrebleDroid/device_phh_treble/android-13.0/base.mk b'200' ef21d894f6d7fb41dd3de3ecf755b50c11b6b25b27654d8087226f08629b3b91
+unixnu https://raw.githubusercontent.com/UniXNU/UniXNU/main/README.md b'200' 626bb03eb9fcff1abf2d8f352d7d5eb83bbfffeb82e3c8633490afbeb89309c3
+vndk https://source.android.com/docs/core/architecture/vndk b'200' b14aa16f47343a642757f7d63963fe81aca9ade570a303be2aaa93d8ee7e6763
+vintf https://source.android.com/docs/core/architecture/vintf/match-rules b'200' 089603c02b6396751a3a445ba2c86e8d28a125edb969c02f4646ae72e2e7291e
+t_matrix https://android.googlesource.com/platform/hardware/interfaces/+/android-13.0.0_r1/compatibility_matrices/compatibility_matrix.7.xml?format=TEXT b'200' 1fc6d3d5cf300f62282593290cfc7c00999cd22bf77a9db25d22bd84d52cf785
+pie_matrix https://android.googlesource.com/platform/hardware/interfaces/+/android-9.0.0_r1/compatibility_matrices/compatibility_matrix.3.xml?format=TEXT b'200' eb95b6d66ea532321f2770fb2c1bb0b9a9cc51653bd7694d043df478226ed3a9
+0 https://api.github.com/search/issues?q=%22X10A%22%20%E5%B0%8F%E7%B1%B3%20is%3Aissue b'200' 084b1d967aaab5e5051214d2a3daf61f001a535aa455694825f2f5910c030518
+0 https://github.com/idootop/migpt-next/issues/4 ❌ 登录验证失败的请看这里
+0 https://github.com/hanxi/xiaomusic/issues/365 已知 ttsCommand
+0 https://github.com/yihong0618/xiaogpt/issues/548 无法mute小爱回答
+0 https://github.com/songloft-org/songloft-plugin-miot/issues/28 记录已支持的 ttsCommand 设备型号
+0 https://github.com/hanxi/xiaomusic/issues/876 最新的0.5.5版本，只有语音口令关机后会掉登录
+0 https://github.com/hanxi/xiaomusic/issues/16 登陆失败Login failed
+0 https://github.com/songloft-org/songloft-plugin-miot/issues/6 [miot] L15A/L16A/L17A 机型缺失于型号白名单，导致 player_play_url 静音
+0 https://github.com/idootop/mi-gpt/issues/92 🔊 支持的小爱音箱型号
+1 https://api.github.com/search/issues?q=%22%E5%B0%8F%E7%B1%B3%E6%99%BA%E8%83%BD%E5%AE%B6%E5%BA%AD%E5%B1%8F%22%20is%3Aissue b'200' ce820540a63a951d95c0ae29206ac54196ed645533c298fd413990d46cd9a20d
+1 https://github.com/tarynwyj/xiaoai-ha-bridge-haos/issues/15 非小米智能家庭屏的支持
+1 https://github.com/onysakura/news-daily/issues/5190 2024-12-16 ITHome Daily
+1 https://github.com/onysakura/news-daily/issues/5055 2024-11-05 ITHome Daily
+1 https://github.com/onysakura/news-daily/issues/4745 2024-08-07 ITHome Daily
+1 https://github.com/songloft-org/songloft-plugin-miot/issues/28 记录已支持的 ttsCommand 设备型号
+1 https://github.com/songloft-org/songloft-plugin-miot/issues/44 请求添加小米家庭智能屏11，型号为OH11
+1 https://github.com/onysakura/news-daily/issues/6161 2025-08-21 ITHome Daily
+1 https://github.com/idootop/mi-gpt/issues/92 🔊 支持的小爱音箱型号
+2 https://api.github.com/search/issues?q=%22%E5%B0%8F%E7%88%B1%22%20%22OTA%22%20%E9%9F%B3%E7%AE%B1%20is%3Aissue b'200' a1a4c2fe4e69a8590daabb2bcaa6447e9f68ab0efdc16f629c2afd6f9abad2ec
+2 https://github.com/open-speaker-llm/xiaomi_ai_llm/issues/35 关于老物件 MDZ-25-DA 固件 1.74.18 是否可行 / 如何确认启动槽
+2 https://github.com/rolazd/xiaoai-doubao/issues/17 OH2P 改装 1.62.2 后被小米自动 OTA 升级到 1.62.41，请问有安全恢复或适配方案吗？
+2 https://github.com/rolazd/xiaoai-doubao/issues/9 是否支持 / 有计划支持 OH2P 固件 1.76.54？
+2 https://github.com/open-speaker-llm/xiaomi_ai_llm/issues/23 国外可能用不了小米asr
+2 https://github.com/CocoJiao/open-xiaoai/issues/1 [OH2P] 需要设备侧自定义唤醒词：麦克风被小爱独占，PDM busy / TDM-C 静音
+2 https://github.com/coderzc/open-xiaoai-bridge/issues/26 OH2P刷入1.58.6 patch后唤醒出现网络服务遇到问题，请检查网络状况
+2 https://github.com/stevenjoezhang/xiaoai-agent/issues/14 修复固件打包脚本：Linux/Docker 下也能跑，且不再依赖小米账号
+2 https://github.com/HeLingQi/xiaoai/issues/9 请求添加小爱音箱PRO的固件
+3 https://api.github.com/search/issues?q=%22X10A%22%20xiaomi%20is%3Aissue b'200' ba6603b88b56ade44caab36cb56c388a4cdf79b26188fada9c441e8b9fe5b48a
+3 https://github.com/songloft-org/songloft-plugin-miot/issues/165 Xiaomi Smart Speaker 2 Pro (QH2P): audio plays, but player state stays "paused" and positi
+3 https://github.com/songloft-org/songloft-plugin-miot/issues/28 记录已支持的 ttsCommand 设备型号
+3 https://github.com/hanxi/xiaomusic/issues/365 已知 ttsCommand
+3 https://github.com/idootop/migpt-next/issues/4 ❌ 登录验证失败的请看这里
+3 https://github.com/hanxi/xiaomusic/issues/876 最新的0.5.5版本，只有语音口令关机后会掉登录
+3 https://github.com/hanxi/xiaomusic/issues/16 登陆失败Login failed
+3 https://github.com/leeyuentuen/localtuya/issues/64 Bluetooth water timer:
+3 https://github.com/songloft-org/songloft-plugin-miot/issues/6 [miot] L15A/L16A/L17A 机型缺失于型号白名单，导致 player_play_url 静音
+mi https://www.mi.com/service/mirom/ b'200' a0cd749f2e53c202165a9d4080dbf5048fafade597810a4000246d4f2585a078

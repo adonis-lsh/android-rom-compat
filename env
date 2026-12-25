@@ -1,0 +1,2 @@
+export PATH=$PWD/cache/amd64/usr/bin:$PATH LD_LIBRARY_PATH=$PWD/cache/amd64/usr/lib/x86_64-linux-gnu
+export PATH=$PWD/cache/amd64/usr/sbin:$PATH LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:$PWD/cache/amd64/usr/lib/x86_64-linux-gnu/android

@@ -1,0 +1,21 @@
+#!/bin/busybox sh
+/bin/busybox --install -s /bin
+export PATH=/bin
+mount -t devtmpfs devtmpfs /dev
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+uname -a
+for i in virtio_blk crc16 crc32c_generic mbcache jbd2 ext4; do insmod /$i.ko; done
+mount -t ext4 -o ro,noload /dev/vda /rom || poweroff -f
+for i in proc dev sys; do mount --bind /$i /rom/$i; done
+for i in /system/bin/toybox /system/bin/linker /system/bin/linker64; do chroot /rom $i uname -m; echo "$i exit=$?"; done
+for stage in before after; do
+ echo "=== $stage ==="
+ if [ "$stage" = after ]; then insmod /binder_linux.ko devices=binder,hwbinder,vndbinder; fi
+ ls -l /dev/*binder
+ timeout 3 chroot /rom /system/bin/servicemanager
+ echo "servicemanager exit=$?"
+done
+for i in proc dev sys; do umount /rom/$i; done
+echo '=== Android PID 1 ==='
+exec switch_root /rom /init
