@@ -104,3 +104,5 @@ adb shell sh < vendor-probe.sh > ms-st03.txt
 脚本只读取硬件和兼容性相关配置，已做 sh 语法检查，未做真机运行。返回空项或权限错误时保留原文。ro.vendor.build.version.sdk 表示 Vendor 构建 SDK，ro.vndk.version 表示运行环境中选定的 VNDK，manifest target-level 表示设备面向的 FCM。三个数值分开核实。优先对照 /vendor/build.prop，防止第三方系统属性覆盖影响判断。
 
 本仓库 PHH Pie 对照样本只有 legacy、1、2、3 的矩阵和 26.0、27.0、28.0 的策略映射。更高的设备 target-level 或未覆盖的策略需求均需先解决，再评估启动。低于或等于 3 也无法仅凭版本保证启动。应复核实际 HAL 实例、内核位数兼容、文件系统、分区容量和验证启动要求。未获得真机或镜像证据前不推荐直接刷入。
+
+[晓星 ST03 实际取件和设备树分析](ST03.md) 更新了前期固件获取状态。

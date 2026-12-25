@@ -1,0 +1,4 @@
+44c5b86283094ae474eba489d513824be7a4f71b2e8c6d3b11cd57e693b08973  cache/quark-full.exe
+934c80a67db0a293c18e9c46d84d756a6ce60b5e9f81a5cd292a01dd2322d47c  cache/QuarkCloudDrivePC_V7.7.5.841_pc_pf30001_(zh-cn)_releasemini_(Build3241961-1001-x64).exe
+c200353a505a270a40e9cf40e574c3ced7b11840da1f0813dde480b49343ae3e  cache/st03/dtbo_a_fixed.bin
+c78c6f5485de0e948b78274b5c2fc208a4e6d78e07f11a195dd955972aeed4f6  cache/st03/官方原版校验码_仅供参考.txt

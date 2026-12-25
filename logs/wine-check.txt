@@ -1,0 +1,9 @@
+wine-12.0-rc3
+
+Microsoft Windows 10.0.19045
+QuarkCloudDrive.exe             32 Console                    1    622,184 K
+QuarkCloudDrive.exe            232 Console                    1    610,136 K
+QuarkCloudDrive.exe            640 Console                    1    313,072 K
+QuarkCloudDrive.exe            680 Console                    1    416,560 K
+QuarkCloudDrive.exe            700 Console                    1    315,824 K
+无标题 - 夸克网盘
