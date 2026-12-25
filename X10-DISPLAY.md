@@ -46,3 +46,8 @@ bt 实验确认开机并启动设置，本次没有在摘要看到对应的 getN
 legacy 实验在上面的命令额外指定 LEGACY_HWUI=1，使用 105719 卷。该参数向实验 Vendor 写入 debug.hwui.renderer=opengl 请求更换绘制路径，未独立确认运行时是否选用。第 47 帧实际显示了原厂设置菜单。检查截图与当前帧一致后，通过 /dev/uinput 发送 (125,297) 单击，收到抬起回执。与点击前比较没有新增检查事件。此轮出现 Zygote 信号 9，人工停止。不能以输入回执证明应用处理成功。
 
 ![原厂设置中的软件更新](logs/screens/settings.png)
+
+onetap 与 legacy 使用相同卷和参数。并发运行 python3 display/select-update.py 加本次 Panel 目录，限定离线实验环境。脚本只在刚收到的屏幕与已人工检查的设置页逐像素一致时点一次，忽略左上角时钟。第 107 帧和[触摸请求](logs/noir-avd-onetap-tap.txt)处于宿主同一秒，[设备确认释放](logs/noir-avd-onetap-input.txt)。第 108 帧在 32 秒后收到。两图的 ImageChops.difference(...).getbbox() 为 (73,10,84,27)，只有时钟变化，帐号仍为选中状态。随后串口有 Zygote 信号 9，主动停止。[相对于 bt 卷的新增日志](logs/noir-avd-onetap-delta.txt)有启动设置的标记和后台定时任务，没有立即检查。错误摘要中两条 android.ui 阻塞有一条由 bt 卷继承。
+
+* [操作前](logs/screens/before-touch.png) 与 [操作后](logs/screens/after-touch.png)
+* 可以确认显式 Intent 进入检查页和检查服务实际执行。仍未验证菜单点按成功切换页面。下一轮需要确认 InputDispatcher 是否及时投递，以及 RenderThread 的调度等待。检查服务联网还有独立的 TLS 信任问题。
