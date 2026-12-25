@@ -1,0 +1,3 @@
+st03_64位_交付包_v39/02_镜像/dtbo_a_fixed.bin
+st03_64位_交付包_v39/02_镜像/super_v39_st03.img
+st03_64位_交付包_v39/02_镜像/vendor_boot_a_EXT4补丁.img

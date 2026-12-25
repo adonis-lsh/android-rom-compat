@@ -1,0 +1,7 @@
+/workspace/rom/cache/st03/netdiskgo/晓星ST03纯净刷机包1223版0.rar: OK
+super.img: OK
+super.img: OK
+odm_a.img: OK
+system_dlkm_a.img: OK
+vendor_a.img: OK
+vendor_dlkm_a.img: OK

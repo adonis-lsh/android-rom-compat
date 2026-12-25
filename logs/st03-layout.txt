@@ -1,0 +1,16 @@
+LP 10 2 metadata slots 3 logical block 4096
+device b'super' 4194304000
+system_a 2848456704 bytes, extents (offset,length) [(1048576, 2244476928), (3391094784, 603979776)]
+system_b 0 bytes, extents (offset,length) []
+system_ext_a 238104576 bytes, extents (offset,length) [(2246049792, 238104576)]
+system_ext_b 0 bytes, extents (offset,length) []
+vendor_a 737079296 bytes, extents (offset,length) [(2485125120, 737079296)]
+vendor_b 0 bytes, extents (offset,length) []
+product_a 143880192 bytes, extents (offset,length) [(3222274048, 143880192)]
+product_b 0 bytes, extents (offset,length) []
+odm_a 13123584 bytes, extents (offset,length) [(3366977536, 13123584)]
+odm_b 0 bytes, extents (offset,length) []
+vendor_dlkm_a 9150464 bytes, extents (offset,length) [(3380609024, 9150464)]
+vendor_dlkm_b 0 bytes, extents (offset,length) []
+system_dlkm_a 348160 bytes, extents (offset,length) [(3390046208, 348160)]
+system_dlkm_b 0 bytes, extents (offset,length) []

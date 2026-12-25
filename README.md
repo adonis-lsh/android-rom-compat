@@ -2,13 +2,15 @@
 
 ## 研究结论
 
+[晓星 V39 镜像实测](ST03.md) 已确认 Android 13 Vendor、VNDK 33、目标 FCM 7、平台策略 33.0。与所测 Android 9 GSI 存在多项不匹配，不建议直接刷入。以下早期记录中的取件状态以此更新为准。
+
 目前只验证了 Android 9 对照镜像的部分进程、Binder 查询和第一阶段 init。**没有证据证明 X10A 能在 MS-ST03 上启动。** 优先验证策略、服务管理和显示通路。暂不建议刷机。此仓库是实验工具与研究记录，尚无可部署的兼容层。
 
 ### 目标材料缺口
 
 访问了[小米下载页](https://www.mi.com/service/mirom/)，返回的 HTML 未命中 X10A 或家庭屏。百度和 DuckDuckGo 返回验证页，Google 返回跳转提示，Bing 本次无结果。GitHub README、问题检索找到[型号记录](https://github.com/idootop/mi-gpt/issues/92)，以及其他音箱的 OTA 工具，未找到可核实型号、来源和完整性的官方包。没有使用需账号、设备令牌的接口。详见 logs/search、catalog、refs 和 refs2，首次 GitHub issues 查询 422 后加 is:issue 重试。搜索范围有限，不能推断官方包不存在。
 
-没有 X10A 原件，不能给出其散列、解包结果、Android 版本、ABI、VNDK、分区、私有接口或启动结论。Android 9 是用户提供的目标信息。云端未接入 USB 设备或晓星固件，T606、2 GB、Android 13 和 GSI 支持等均按用户描述。未读取实机、刷写、修改 APK、关闭安全机制或测试账号。
+没有 X10A 原件，不能给出其散列、解包结果、Android 版本、ABI、VNDK、分区、私有接口或启动结论。Android 9 是用户提供的目标信息。早期实验未接入 USB 设备或晓星固件，T606、2 GB、Android 13 和 GSI 支持等均按用户描述。未读取实机、刷写、修改 APK、关闭安全机制或测试账号。
 
 下一轮需要 X10A 官方完整 OTA 或原厂 system 及配套 boot、vendor、product（如有），以及 MS-ST03 原厂固件或授权 ADB 采集。先核对官方来源、签名和 OTA 元数据，区分完整包与增量包，保存原件散列。对双方提取的分区做 VINTF 双向核对并用对应版本 checkvintf 验证，包含 ODM、product、system_ext 片段和内核配置。不得仅凭系统版本推定 vendor target-level、VNDK 或 ABI。collect.sh 只读采集指定属性、分区链接、服务、策略版本和 VINTF，需在已授权单设备主机执行，尚未真机测试。分享前检查输出，不需要账号、令牌或 userdata。
 

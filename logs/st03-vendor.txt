@@ -1,0 +1,146 @@
+build.prop
+ro.product.vendor.brand=CHUWI
+ro.product.vendor.manufacturer=CHUWI
+ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.vendor.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.vendor.product.cpu.abilist64=arm64-v8a
+ro.vendor.build.version.incremental=20240516
+ro.vendor.build.version.release=13
+ro.vendor.build.version.release_or_codename=13
+ro.vendor.build.version.sdk=33
+ro.vndk.version=33
+ro.product.first_api_level=33
+ro.board.first_api_level=33
+ro.board.api_level=33
+ro.board.platform=ums9230
+ro.hardware.camera=unisoc
+ro.hardware.enhance=unisoc
+ro.hardware.dpu=unisoc
+ro.hardware.gsp=unisoc
+ro.hardware.hwcomposer=unisoc
+ro.hardware.sensors=unisoc
+ro.hardware.audio.primary=ums9230
+Vendor platform sepolicy 33.0
+etc/vintf/compatibility_matrix.xml compatibility-matrix {'version': '5.0', 'type': 'device'}
+hidl android.frameworks.sensorservice 1.0 ISensorManager/default
+hidl android.hidl.allocator 1.0 IAllocator/ashmem
+hidl android.hidl.manager 1.0 IServiceManager/default
+hidl android.hidl.memory 1.0 IMapper/ashmem
+hidl android.hidl.token 1.0 ITokenManager/default
+hidl android.system.wifi.keystore 1.0 IKeystore/default
+etc/vintf/manifest/ai_engine-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl vendor.unisoc.hardware.ai_engine 2 IAIEngineControl/default
+etc/vintf/manifest/android.hardware.cas@1.2-service.xml manifest {'version': '1.0', 'type': 'device'}
+hidl android.hardware.cas 1.2 IMediaCasService/default
+etc/vintf/manifest/android.hardware.drm-service.clearkey.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.drm 1 IDrmFactory/clearkey
+etc/vintf/manifest/android.hardware.gatekeeper@1.0-service.trusty.xml manifest {'version': '1.0', 'type': 'device'}
+hidl android.hardware.gatekeeper 1.0 IGatekeeper/default
+etc/vintf/manifest/android.hardware.health-service.example.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.health 1 IHealth/default
+etc/vintf/manifest/android.hardware.security.keymint@2.0-unisoc.service.trusty.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.security.keymint 2 IKeyMintDevice/default
+aidl android.hardware.security.secureclock ISecureClock/default
+aidl android.hardware.security.sharedsecret ISharedSecret/default
+aidl android.hardware.security.keymint 2 IRemotelyProvisionedComponent/default
+etc/vintf/manifest/android.hardware.sensors-multihal.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.sensors 1 ISensors/default
+etc/vintf/manifest/android.hardware.thermal@2.0-service.xml manifest {'version': '1.0', 'type': 'device'}
+hidl android.hardware.thermal 1.0 2.0 IThermal/default
+etc/vintf/manifest/android.hardware.usb-service.unisoc.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.usb 1 IUsb/default
+etc/vintf/manifest/android.hardware.wifi.hostapd.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.wifi.hostapd IHostapd/default
+etc/vintf/manifest/android.hardware.wifi.supplicant.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.wifi.supplicant ISupplicant/default
+etc/vintf/manifest/android.hardware.wifi@1.0-service.xml manifest {'version': '1.0', 'type': 'device'}
+hidl android.hardware.wifi 1.6 IWifi/default
+etc/vintf/manifest/bluetooth_audio.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.bluetooth.audio 2 IBluetoothAudioProviderFactory/default
+etc/vintf/manifest/cplog_svc-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl vendor.sprd.hardware.cplog_svc ISysLogControl/default ILogTransportInductor/default
+etc/vintf/manifest/enhance-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl vendor.sprd.hardware.enhance IEnhance/default
+etc/vintf/manifest/face-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.biometrics.face 2 IFace/default
+etc/vintf/manifest/hdcp-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl vendor.sprd.hardware.hdcp IHDCP/default
+etc/vintf/manifest/identity-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.identity 4 IIdentityCredentialStore/default
+etc/vintf/manifest/ifaa-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl vendor.sprd.hardware.ifaa IIfaa/default
+etc/vintf/manifest/lights.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.light 2 ILights/default
+etc/vintf/manifest/manifest_android.hardware.drm-service.widevine.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.drm 1 IDrmFactory/widevine
+etc/vintf/manifest/manifest_dualsim.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.radio.config IRadioConfig/default
+aidl android.hardware.radio.data IRadioData/slot1 IRadioData/slot2
+aidl android.hardware.radio.messaging IRadioMessaging/slot1 IRadioMessaging/slot2
+aidl android.hardware.radio.modem IRadioModem/slot1 IRadioModem/slot2
+aidl android.hardware.radio.network IRadioNetwork/slot1 IRadioNetwork/slot2
+aidl android.hardware.radio.sim IRadioSim/slot1 IRadioSim/slot2
+aidl android.hardware.radio.voice IRadioVoice/slot1 IRadioVoice/slot2
+aidl vendor.unisoc.hardware.radio.data IExtRadioData/slot1 IExtRadioData/slot2
+aidl vendor.unisoc.hardware.radio.messaging IExtRadioMessaging/slot1 IExtRadioMessaging/slot2
+aidl vendor.unisoc.hardware.radio.modem IExtRadioModem/slot1 IExtRadioModem/slot2
+aidl vendor.unisoc.hardware.radio.network IExtRadioNetwork/slot1 IExtRadioNetwork/slot2
+aidl vendor.unisoc.hardware.radio.sim IExtRadioSim/slot1 IExtRadioSim/slot2
+aidl vendor.unisoc.hardware.radio.voice IExtRadioVoice/slot1 IExtRadioVoice/slot2
+aidl vendor.unisoc.hardware.radio.ims IImsRadio/slot1 IImsRadio/slot2
+aidl vendor.unisoc.hardware.radio.lite ILiteRadio/liteservice2
+hidl android.hardware.secure_element 1.0 ISecureElement/SIM1 ISecureElement/SIM2
+etc/vintf/manifest/manifest_media_c2_V1_1_unisoc.xml manifest {'version': '1.0', 'type': 'device'}
+hidl android.hardware.media.c2 1.1 IComponentStore/default
+etc/vintf/manifest/memtrack.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.memtrack IMemtrack/default
+etc/vintf/manifest/network-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl vendor.sprd.hardware.network INetworkControl/default
+etc/vintf/manifest/power.stats-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.power.stats IPowerStats/default
+etc/vintf/manifest/rebootescrow-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.rebootescrow IRebootEscrow/default
+etc/vintf/manifest/soter_default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl vendor.sprd.hardware.soter ISoter/default
+etc/vintf/manifest/trusty-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl vendor.sprd.hardware.trusty ITrustyClientProvider/default
+etc/vintf/manifest/tui-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl vendor.sprd.hardware.tui ITui/default
+etc/vintf/manifest/unionpnp_service-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl vendor.sprd.hardware.unipnp IUnionPnP/default
+etc/vintf/manifest/vendor-oemlock-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.oemlock IOemLock/default
+etc/vintf/manifest/vendor-power-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.power 3 IPower/default
+etc/vintf/manifest/vendor-tool-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl vendor.sprd.hardware.tool IToolControl/default
+etc/vintf/manifest/vendor.sprd.gnss-default.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.gnss 2 IGnss/default
+aidl vendor.sprd.hardware.gnss IUnisocGnss/default
+etc/vintf/manifest/vendor.sprd.hardware.boot@1.2.xml manifest {'version': '1.0', 'type': 'device'}
+hidl vendor.sprd.hardware.boot @1.2::IBootControl/default
+etc/vintf/manifest/vendor.sprd.hardware.thermal@2.0-service.xml manifest {'version': '1.0', 'type': 'device'}
+hidl vendor.sprd.hardware.thermal 1.0 2.0 IExtThermal/default
+etc/vintf/manifest/vibrator.xml manifest {'version': '1.0', 'type': 'device'}
+aidl android.hardware.vibrator 2 IVibrator/default
+aidl android.hardware.vibrator 2 IVibratorManager/default
+etc/vintf/manifest.xml manifest {'version': '5.0', 'type': 'device', 'target-level': '7'}
+hidl android.hardware.audio 7.1 @7.1::IDevicesFactory/default IDevicesFactory/default
+hidl android.hardware.audio.effect 7.0 @7.0::IEffectsFactory/default IEffectsFactory/default
+hidl android.hardware.bluetooth 1.1 @1.1::IBluetoothHci/default IBluetoothHci/default
+hidl android.hardware.boot 1.2 @1.2::IBootControl/default IBootControl/default
+hidl android.hardware.broadcastradio 2.0 @2.0::IBroadcastRadio/default IBroadcastRadio/default
+hidl android.hardware.camera.provider 2.4 @2.4::ICameraProvider/legacy/0 ICameraProvider/legacy/0
+hidl android.hardware.graphics.allocator 4.0 @4.0::IAllocator/default IAllocator/default
+hidl android.hardware.graphics.composer 2.4 @2.4::IComposer/default IComposer/default
+hidl android.hardware.graphics.mapper 4.0 @4.0::IMapper/default IMapper/default
+hidl android.hardware.media.omx 1.0 @1.0::IOmx/default @1.0::IOmxStore/default IOmx/default IOmxStore/default
+aidl android.hardware.neuralnetworks 4 IDevice/armnn-gpu
+hidl android.hardware.renderscript 1.0 @1.0::IDevice/default IDevice/default
+hidl vendor.sprd.hardware.connmgr 1.0 @1.0::IConnmgr/default IConnmgr/default
+aidl vendor.sprd.hardware.enhance IEnhance/default IEnhance/default
+aidl vendor.sprd.hardware.network INetworkControl/default
+lib/hw ['android.hardware.audio.effect@7.0-impl.so', 'android.hardware.audio@7.1-impl.so', 'android.hardware.boot@1.0-impl-1.2.so', 'android.hardware.broadcastradio@1.0-impl.so', 'android.hardware.camera.provider@2.4-impl-sprd.so', 'android.hardware.graphics.allocator@4.0-impl-arm.so', 'android.hardware.graphics.mapper@4.0-impl-arm.so', 'android.hardware.renderscript@1.0-impl.so', 'audio.bluetooth.default.so', 'audio.bluetooth.ums9230.so', 'audio.primary.default.so', 'audio.primary.ums9230.so', 'audio.r_submix.default.so', 'audio.usb.default.so', 'bootctrl.default.so', 'camera.unisoc.so', 'dpu.unisoc.so', 'enhance.unisoc.so', 'face.default.so', 'gps.default.so', 'gralloc.default.so', 'gsp.unisoc.so', 'hwcomposer.unisoc.so', 'liblowi_wifihal.so', 'libwifi-hal-unisoc.so', 'local_time.default.so', 'power.default.so', 'thermal.default.so', 'unisoc.bootctrl.so', 'vendor.sprd.hardware.connmgr@1.0-impl.so', 'vendor.sprd.hardware.thermal@2.0-impl.so', 'vendor.sprd.hardware.trusty-impl.so', 'vibrator.default.so', 'vulkan.ums9230.so']
+lib64/hw ['android.hardware.audio.effect@7.0-impl.so', 'android.hardware.audio@7.1-impl.so', 'android.hardware.boot@1.0-impl-1.2.so', 'android.hardware.broadcastradio@1.0-impl.so', 'android.hardware.camera.provider@2.4-impl-sprd.so', 'android.hardware.graphics.allocator@4.0-impl-arm.so', 'android.hardware.graphics.mapper@4.0-impl-arm.so', 'android.hardware.renderscript@1.0-impl.so', 'audio.bluetooth.default.so', 'audio.bluetooth.ums9230.so', 'audio.primary.default.so', 'audio.r_submix.default.so', 'audio.usb.default.so', 'bootctrl.default.so', 'camera.unisoc.so', 'dpu.unisoc.so', 'enhance.unisoc.so', 'face.default.so', 'gps.default.so', 'gralloc.default.so', 'gsp.unisoc.so', 'hwcomposer.unisoc.so', 'liblowi_wifihal.so', 'libwifi-hal-unisoc.so', 'local_time.default.so', 'power.default.so', 'thermal.default.so', 'unisoc.bootctrl.so', 'vendor.sprd.hardware.connmgr@1.0-impl.so', 'vendor.sprd.hardware.thermal@2.0-impl.so', 'vendor.sprd.hardware.trusty-impl.so', 'vibrator.default.so', 'vulkan.ums9230.so']
+bin/hw ['android.hardware.audio.service', 'android.hardware.bluetooth@1.1-service.unisoc', 'android.hardware.camera.provider@2.4-service_64', 'android.hardware.cas@1.2-service', 'android.hardware.drm-service.clearkey', 'android.hardware.drm-service.widevine', 'android.hardware.gatekeeper@1.0-service.trusty', 'android.hardware.graphics.allocator@4.0-service', 'android.hardware.graphics.composer@2.4-service', 'android.hardware.health-service.example', 'android.hardware.identity-service.trusty', 'android.hardware.media.c2@1.1-unisoc-service', 'android.hardware.media.omx@1.0-service', 'android.hardware.neuralnetworks@aidl-service-armnn-gpu', 'android.hardware.power.stats-service.example', 'android.hardware.rebootescrow-service.default', 'android.hardware.security.keymint@2.0-unisoc.service.trusty', 'android.hardware.sensors-service.multihal', 'android.hardware.usb-service.unisoc', 'android.hardware.wifi@1.0-service', 'hostapd', 'unionpnp_service', 'urild', 'vendor.sprd.hardware.biometrics.face-service', 'vendor.sprd.hardware.boot@1.2-service', 'vendor.sprd.hardware.broadcastradio@2.0-service', 'vendor.sprd.hardware.connmgr@1.0-service', 'vendor.sprd.hardware.cplog_svc-service', 'vendor.sprd.hardware.enhance-service', 'vendor.sprd.hardware.gnss-service', 'vendor.sprd.hardware.hdcp-service-lazy', 'vendor.sprd.hardware.ifaa-service', 'vendor.sprd.hardware.lights-service', 'vendor.sprd.hardware.memtrack-service', 'vendor.sprd.hardware.network-service', 'vendor.sprd.hardware.oemlock-service', 'vendor.sprd.hardware.soter-service', 'vendor.sprd.hardware.thermal@2.0-service', 'vendor.sprd.hardware.tool-service', 'vendor.sprd.hardware.trusty-service', 'vendor.sprd.hardware.tui-service', 'vendor.sprd.hardware.vibrator-service', 'vendor.unisoc.hardware.ai_engine-service', 'vendor.unisoc.hardware.power-service', 'wpa_supplicant']
+lib/modules []

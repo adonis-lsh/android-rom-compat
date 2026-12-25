@@ -1,0 +1,11 @@
+etc/build.prop
+etc/vintf/manifest.xml manifest {'version': '5.0', 'type': 'device'}
+hidl android.hardware.biometrics.fingerprint
+aidl vendor.sprd.hardware.fingerprintmmi
+aidl vendor.sprd.hardware.ifaa
+aidl vendor.sprd.hardware.soter
+aidl vendor.sprd.hardware.tui
+lib/hw ['sensors.unisoc.so']
+lib64/hw ['sensors.unisoc.so']
+bin/hw []
+lib/modules []
