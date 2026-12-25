@@ -1,7 +1,7 @@
 """Observe init events and non-sensitive markers in an empty emulator disk only."""
 from pathlib import Path
 import subprocess, time, re, sys
-log=Path('logs/x10-resume.txt')
+log=Path(sys.argv[2] if len(sys.argv)>2 else 'logs/x10-resume.txt')
 image=Path(sys.argv[1])
 assert image.parent==Path('cache/goldfish') and image.name.startswith('data.')
 def ls(p):

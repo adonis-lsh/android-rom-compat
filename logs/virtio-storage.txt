@@ -1,0 +1,60 @@
+/bin/rpmb_svc
+libc.so
+libtz_uree.so
+liblog.so
+libcutils.so
+libc++.so
+libm.so
+libdl.so
+/dev/block/mmcblk0rpmb
+/lib/libtz_uree.so
+libc.so
+libtz_uree.so
+libdl.so
+liblog.so
+libc++.so
+libm.so
+/dev/trustzone
+/dev/tzmem
+/lib64/libtz_uree.so
+libc.so
+libtz_uree.so
+liblog.so
+libc++.so
+libm.so
+libdl.so
+/dev/trustzone
+/dev/tzmem
+/bin/hw/android.hardware.keymaster@3.0-service
+libc.so
+liblog.so
+libcutils.so
+libbase.so
+libutils.so
+libhardware.so
+libhidlbase.so
+libhidltransport.so
+libc++.so
+libm.so
+libdl.so
+/lib64/hw/android.hardware.keymaster@3.0-impl.so
+libc.so
+liblog.so
+libsoftkeymasterdevice.so
+libcrypto.so
+libkeymaster_portable.so
+libpuresoftkeymasterdevice.so
+libkeymaster3device.so
+libhidlbase.so
+libhidltransport.so
+libutils.so
+libhardware.so
+libc++.so
+libm.so
+libdl.so
+CONFIG_VIRTIO_BLK=y
+# CONFIG_MMC is not set
+# CONFIG_TEE is not set
+    write /proc/sys/kernel/sysrq 0
+    bootchart start
+    bootchart stop

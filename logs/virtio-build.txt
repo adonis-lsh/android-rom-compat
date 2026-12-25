@@ -1,0 +1,24 @@
+debugfs 1.47.2 (1-Jan-2025)
+debugfs: rm /etc/init/vpud.rc
+
+debugfs: rm /etc/init/fuelgauged_init.rc
+
+debugfs: rm /etc/init/android.hardware.ir@2.0-service.rc
+
+debugfs: rm /lib/hw/audio.primary.mt8168.so
+
+debugfs: rm /lib/hw/audio.r_submix.mt8168.so
+
+debugfs: rm /lib64/hw/audio.primary.mt8168.so
+
+debugfs: rm /lib64/hw/audio.r_submix.mt8168.so
+
+debugfs: rm /build.prop
+
+debugfs: write cache/x10a/virtio.prop /build.prop
+Allocated inode: 267
+debugfs: set_inode_field /build.prop mode 0100644
+debugfs: ea_set -f cache/x10a/prop.label /build.prop security.selinux
+/dev/stdin: ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, for Android 28, BuildID[md5/uuid]=9a95f1648c298ff5b1e43b10de6452e5, stripped
+/dev/stdin: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 28, BuildID[md5/uuid]=10648f7b702907955fae4ae083fe467b, stripped
+6338634f14e2abf9707ed0ef59a5dd11113846dffd4889583ba0b00d4b013dac  -

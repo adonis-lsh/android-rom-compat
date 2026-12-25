@@ -1,0 +1,1 @@
+observer elapsed seconds 0 system entries, dropbox, user entries, markers, updater entries, zygote events, netd events, boot events, check events: (17, 0, 5, ['batterystats.bin', 'display-manager-state.xml', 'package_cache', 'packages.xml', 'procstats', 'usagestats', 'users'], 2, 0, 0, 0, 0)

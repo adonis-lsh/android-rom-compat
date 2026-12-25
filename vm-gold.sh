@@ -3,6 +3,7 @@ set -euo pipefail
 source ./env
 ver=${1:-4.4}
 vendor=cache/x10a/updatecheck.img
+if [[ ${2:-} = virtio ]]; then vendor=cache/x10a/virtio.img;fi
 if [[ ${2:-} = lab ]]; then vendor=cache/x10a/lab-performance.img;fi
 case "$ver" in
  4.4) branch=android10-release; digest=a33bf992fc303b97e9033e1da75d89a0da15a11fa9e17a07ff4f6d21ae7d92e8;;
@@ -50,19 +51,28 @@ chmod +x "$d/init"
 (cd "$d" && find .|cpio -o -H newc) > "$d.cpio"
 data=$(mktemp cache/goldfish/data.XXXXXX)
 run_name=${2:-base}
+if [[ ${TASK_REPORT:-0} = 1 ]]; then run_name+=-tasks; fi
 finish_lab() {
  bash x10-tombstones.sh "$data" >"logs/x10-$ver-$run_name-${RESUME_LAB:-0}-stacks.txt" || true
  unlink "$data"
 }
 trap finish_lab EXIT
 if [ "${RESUME_LAB:-0}" = 1 ]; then
- test "${2:-}" = lab
+ [[ ${2:-} = lab || ${2:-} = virtio ]]
  cp --sparse=always cache/goldfish/boot-cache.ext4 "$data"
  e2fsck -p "$data" || [ "$?" = 1 ]
 else
  truncate -s 1500M "$data"
  MKE2FS_CONFIG=cache/amd64/etc/mke2fs.conf mkfs.ext4 -O ^orphan_file,^metadata_csum_seed -q -F -m 0 "$data"
 fi
+if [[ ${BOOTCHART:-0} = 1 ]]; then
+ [[ ${RESUME_LAB:-0} = 1 ]]
+ run_name+=-chart
+ debugfs -w -R 'write /dev/null /bootchart/enabled' "$data"
+ debugfs -R 'stat /bootchart/enabled' "$data" 2>/dev/null | grep 'Type: regular'
+fi
 if [ "${KEEP_LAB:-0}" = 1 ]; then ln "$data" cache/goldfish/boot-cache.ext4; fi
 if [ "${RESUME_LAB:-0}" = 1 ]; then ln "$data" cache/goldfish/resume-$$.ext4; fi
-timeout "${LIMIT:-225}" qemu-system-aarch64 -M virt,gic-version=2 -accel tcg,thread=multi -cpu cortex-a57 -m 2048 -smp 2 -display none -monitor none -nodefaults -serial stdio -no-reboot -kernel "$d.kernel" -initrd "$d.cpio" -append 'console=ttyAMA0 loglevel=7 panic=1 androidboot.hardware=virtlab security=selinux' -drive file="$data",format=raw,if=none,id=usr -device virtio-blk-device,drive=usr -drive file=cache/x10a/system.img,format=raw,if=none,id=sys,readonly=on -device virtio-blk-device,drive=sys -drive file="$vendor",format=raw,if=none,id=ven,readonly=on -device virtio-blk-device,drive=ven -netdev user,id=lan -device virtio-net-device,netdev=lan
+serial=stdio
+if [[ ${TASK_REPORT:-0} = 1 ]]; then serial=mon:stdio; fi
+timeout "${LIMIT:-225}" qemu-system-aarch64 -M virt,gic-version=2 -accel tcg,thread=multi -cpu cortex-a57 -m 2048 -smp 2 -display none -monitor none -nodefaults -serial "$serial" -no-reboot -kernel "$d.kernel" -initrd "$d.cpio" -append 'console=ttyAMA0 loglevel=7 panic=1 androidboot.hardware=virtlab security=selinux' -drive file="$data",format=raw,if=none,id=usr -device virtio-blk-device,drive=usr -drive file=cache/x10a/system.img,format=raw,if=none,id=sys,readonly=on -device virtio-blk-device,drive=sys -drive file="$vendor",format=raw,if=none,id=ven,readonly=on -device virtio-blk-device,drive=ven -netdev user,id=lan -device virtio-net-device,netdev=lan
