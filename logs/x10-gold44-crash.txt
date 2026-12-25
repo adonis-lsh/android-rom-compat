@@ -1,0 +1,604 @@
+pid: 1433, tid: 1433, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:f3646000>
+    #00  ff83e860  ffffffff
+    #01  ff83e868  ffffffff
+    #02  ff83e9a0  f3574090  [anon:linker_alloc_small_objects]
+    #03  ff83e9b8  00000000
+    #04  ff83e9d0  00000002
+pid: 1485, tid: 1485, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:f428d000>
+    #00  ffe2b1e0  ffffffff
+    #01  ffe2b1e8  ffffffff
+    #02  ffe2b320  f41bb090  [anon:linker_alloc_small_objects]
+    #03  ffe2b338  00000000
+    #04  ffe2b350  00000002
+pid: 1510, tid: 1510, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:eef73000>
+    #00  fff0cd80  ffffffff
+    #01  fff0cd88  ffffffff
+    #02  fff0cec0  eeea1090  [anon:linker_alloc_small_objects]
+    #03  fff0ced8  00000000
+    #04  fff0cef0  00000002
+pid: 1434, tid: 1434, name: system_server  >>> system_server <<<
+signal 5 (SIGTRAP), code 1 (TRAP_BRKPT), fault addr 0x73a9872270
+    #00 pc 0000000000001270  /system/lib64/libnativecheck-jni.so (handler(int))
+    #01 pc 000000000000068c  [vdso:000000744b1df000]
+    #02 pc 000000000001ddac  /system/lib64/libc.so (memset+252)
+    #03 pc 00000000000dfa94  /system/lib64/libpdfium.so (std::__1::vector<unsigned char, std::__1::allocator<unsigned char>>::__append(unsigned long)+172)
+    #04 pc 0000000000036b28  /system/lib64/libunwindstack.so (unwindstack::ElfInterface::CreateGnuDebugdataMemory()+344)
+    #05 pc 0000000000032c58  /system/lib64/libunwindstack.so (unwindstack::Elf::InitGnuDebugdata()+56)
+    #06 pc 0000000000032910  /system/lib64/libunwindstack.so (unwindstack::Elf::Init(bool)+144)
+    #07 pc 0000000000038a84  /system/lib64/libunwindstack.so (unwindstack::MapInfo::GetElf(std::__1::shared_ptr<unwindstack::Memory> const&, bool)+436)
+    #08 pc 000000000003eca0  /system/lib64/libunwindstack.so (unwindstack::Unwinder::Unwind(std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std
+    #00  0000007ff5de35d0  0000007ff5de3800  [stack]
+    #01  0000007ff5de35d0  0000007ff5de3800  [stack]
+    #02  0000007ff5de4830  000000000006946a
+    #03  0000007ff5de4830  000000000006946a
+    #04  0000007ff5de4880  00000073c4a13000  [anon:libc_malloc]
+    #05  0000007ff5de5030  000b000c00400009
+    #06  0000007ff5de5070  0000000000000001
+    #07  0000007ff5de50a0  00000073bcae9a00  [anon:libc_malloc]
+    #08  0000007ff5de5110  0000007ff5de5151  [stack]
+    #09  0000007ff5de51d0  0000007ff5de5220  [stack]
+pid: 1434, tid: 1440, name: Signal Catcher  >>> system_server <<<
+    #00 pc 000000000006f7a0  /system/lib64/libc.so (__rt_sigtimedwait+8)
+    #01 pc 000000000002db10  /system/lib64/libc.so (sigwait+120)
+    #02 pc 0000000000484228  /system/lib64/libart.so (art::SignalCatcher::WaitForSignal(art::Thread*, art::SignalSet&)+416)
+    #03 pc 0000000000482bc8  /system/lib64/libart.so (art::SignalCatcher::Run(void*)+272)
+    #04 pc 00000000000830f4  /system/lib64/libc.so (__pthread_start(void*)+36)
+    #05 pc 000000000002337c  /system/lib64/libc.so (__start_thread+68)
+    #00  00000073be78d350  0000000000000204
+    #01  00000073be78d350  0000000000000204
+    #02  00000073be78d390  00000073c4a782a0  [anon:libc_malloc]
+    #03  00000073be78d420  0000000000000000
+    #04  00000073be78d4a0  00000074454870d0  /system/lib64/libc.so (_ZL15__pthread_startPv)
+    #05  00000073be78d4c0  000000744b1f0548  <anonymous:000000744b1f0000>
+pid: 1434, tid: 1443, name: ReferenceQueueD  >>> system_server <<<
+    #00 pc 000000000001ecec  /system/lib64/libc.so (syscall+28)
+    #01 pc 00000000000d7424  /system/lib64/libart.so (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+148)
+    #02 pc 00000000003c2fe8  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, long, int, bool, art::ThreadState)+640)
+    #03 pc 00000000003c4aac  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, art::mirror::Object*, long, int, bool, art::ThreadState)+428)
+    #04 pc 000000000010d30c  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Object.notify [DEDUPED]+124)
+    #05 pc 0000000000182d30  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$ReferenceQueueDaemon.runInternal+112)
+    #06 pc 000000000010eb0c  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$Daemon.run+76)
+    #07 pc 00000000002582f8  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Thread.run+72)
+    #08 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #09 pc 00000000000cf740  /system/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+200)
+    #00  00000073be68ee00  0000000000000000
+    #01  00000073be68ee00  0000000000000000
+    #02  00000073be68ee70  0000000000000000
+    #03  00000073be68ef10  00000073be68f588  <anonymous:00000073be58c000>
+    #04  00000073be68efa0  000000007055b290  /data/dalvik-cache/arm64/system@framework@boot.art
+    #05  00000073be68f060  00000000706d81e0  /data/dalvik-cache/arm64/system@framework@boot-core-libart.art
+    #06  00000073be68f090  00000000706fba18  /data/dalvik-cache/arm64/system@framework@boot-core-libart.art
+    #07  00000073be68f0b0  0000000070560068  /data/dalvik-cache/arm64/system@framework@boot.art
+    #08  00000073be68f0e0  0000000000000000
+    #09  00000073be68f170  0000000000000000
+pid: 1434, tid: 1444, name: FinalizerDaemon  >>> system_server <<<
+    #00 pc 000000000001ecec  /system/lib64/libc.so (syscall+28)
+    #01 pc 00000000000d7424  /system/lib64/libart.so (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+148)
+    #02 pc 00000000003c2fe8  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, long, int, bool, art::ThreadState)+640)
+    #03 pc 00000000003c4aac  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, art::mirror::Object*, long, int, bool, art::ThreadState)+428)
+    #04 pc 000000000010d41c  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Object.wait [DEDUPED]+140)
+    #05 pc 00000000001872c8  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.ref.ReferenceQueue.remove+376)
+    #06 pc 000000000018711c  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.ref.ReferenceQueue.remove+44)
+    #07 pc 0000000000182080  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$FinalizerDaemon.runInternal+352)
+    #08 pc 000000000010eb0c  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$Daemon.run+76)
+    #09 pc 00000000002582f8  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Thread.run+72)
+    #00  00000073ae4cbd40  00000073ae4cc588  <anonymous:00000073ae3c9000>
+    #01  00000073ae4cbd40  00000073ae4cc588  <anonymous:00000073ae3c9000>
+    #02  00000073ae4cbdb0  0000000000000015
+    #03  00000073ae4cbe50  00000073ae4cc588  <anonymous:00000073ae3c9000>
+    #04  00000073ae4cbee0  000000007055b2e0  /data/dalvik-cache/arm64/system@framework@boot.art
+    #05  00000073ae4cbfa0  00000000704f0778  /data/dalvik-cache/arm64/system@framework@boot.art
+    #06  00000073ae4cc000  00000000704f0750  /data/dalvik-cache/arm64/system@framework@boot.art
+    #07  00000073ae4cc030  00000000706e9ae8  /data/dalvik-cache/arm64/system@framework@boot-core-libart.art
+    #08  00000073ae4cc090  00000000706fba18  /data/dalvik-cache/arm64/system@framework@boot-core-libart.art
+    #09  00000073ae4cc0b0  0000000070560068  /data/dalvik-cache/arm64/system@framework@boot.art
+pid: 1434, tid: 1445, name: FinalizerWatchd  >>> system_server <<<
+    #00 pc 000000000001ecec  /system/lib64/libc.so (syscall+28)
+    #01 pc 00000000000d7424  /system/lib64/libart.so (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+148)
+    #02 pc 00000000003c2fe8  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, long, int, bool, art::ThreadState)+640)
+    #03 pc 00000000003c4aac  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, art::mirror::Object*, long, int, bool, art::ThreadState)+428)
+    #04 pc 000000000010d30c  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Object.notify [DEDUPED]+124)
+    #05 pc 00000000001824d4  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$FinalizerWatchdogDaemon.sleepUntilNeeded+68)
+    #06 pc 00000000001828e0  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$FinalizerWatchdogDaemon.runInternal+80)
+    #07 pc 000000000010eb0c  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$Daemon.run+76)
+    #08 pc 00000000002582f8  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Thread.run+72)
+    #09 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #00  00000073ae3c5dd0  0000000000000000
+    #01  00000073ae3c5dd0  0000000000000000
+    #02  00000073ae3c5e40  0000000000000000
+    #03  00000073ae3c5ee0  00000073ae3c6588  <anonymous:00000073ae2c3000>
+    #04  00000073ae3c5f70  000000007055b290  /data/dalvik-cache/arm64/system@framework@boot.art
+    #05  00000073ae3c6030  00000000706e9d28  /data/dalvik-cache/arm64/system@framework@boot-core-libart.art
+    #06  00000073ae3c6050  00000000706e9da0  /data/dalvik-cache/arm64/system@framework@boot-core-libart.art
+    #07  00000073ae3c6090  00000000706fba18  /data/dalvik-cache/arm64/system@framework@boot-core-libart.art
+    #08  00000073ae3c60b0  0000000070560068  /data/dalvik-cache/arm64/system@framework@boot.art
+    #09  00000073ae3c60e0  0000000000000000
+pid: 1434, tid: 1446, name: HeapTaskDaemon  >>> system_server <<<
+    #00 pc 000000000001ecec  /system/lib64/libc.so (syscall+28)
+    #01 pc 00000000000d7424  /system/lib64/libart.so (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+148)
+    #02 pc 000000000022f7d0  /system/lib64/libart.so (art::gc::TaskProcessor::GetTask(art::Thread*)+504)
+    #03 pc 0000000000230048  /system/lib64/libart.so (art::gc::TaskProcessor::RunAllTasks(art::Thread*)+96)
+    #04 pc 000000000007756c  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (dalvik.system.VMRuntime.clampGrowthLimit [DEDUPED]+124)
+    #05 pc 0000000000182c44  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$HeapTaskDaemon.runInternal+196)
+    #06 pc 000000000010eb0c  /system/framework/arm64/boot-core-libart.oat (offset 0x75000) (java.lang.Daemons$Daemon.run+76)
+    #07 pc 00000000002582f8  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Thread.run+72)
+    #08 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #09 pc 00000000000cf740  /system/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+200)
+    #00  00000073ae2bfe50  005b0000c4bb3ca0
+    #01  00000073ae2bfe50  005b0000c4bb3ca0
+    #02  00000073ae2bfec0  00000073c4b8cf88  [anon:libc_malloc]
+    #03  00000073ae2bff50  00000073ae2c0588  <anonymous:00000073ae1bd000>
+    #04  00000073ae2bffa0  000000007070a208  /data/dalvik-cache/arm64/system@framework@boot-core-libart.art
+    #05  00000073ae2c0060  00000000706e1b40  /data/dalvik-cache/arm64/system@framework@boot-core-libart.art
+    #06  00000073ae2c0090  00000000706fba18  /data/dalvik-cache/arm64/system@framework@boot-core-libart.art
+    #07  00000073ae2c00b0  0000000070560068  /data/dalvik-cache/arm64/system@framework@boot.art
+    #08  00000073ae2c00e0  0000000000000000
+    #09  00000073ae2c0170  0000000000000000
+pid: 1434, tid: 1473, name: Binder:1434_1  >>> system_server <<<
+    #00 pc 000000000006f6ac  /system/lib64/libc.so (__ioctl+4)
+    #01 pc 0000000000029128  /system/lib64/libc.so (ioctl+136)
+    #02 pc 000000000005a844  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+260)
+    #03 pc 000000000005aa20  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+24)
+    #04 pc 000000000005b174  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+60)
+    #05 pc 000000000007bc4c  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+28)
+    #06 pc 000000000000fc08  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+280)
+    #07 pc 00000000000b67f4  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::javaThreadShell(void*)+140)
+    #08 pc 00000000000830f4  /system/lib64/libc.so (__pthread_start(void*)+36)
+    #09 pc 000000000002337c  /system/lib64/libc.so (__start_thread+68)
+    #00  00000073ab6451b0  0000000000000000
+    #01  00000073ab6451b0  0000000000000000
+    #02  00000073ab6452b0  0000000000000000
+    #03  00000073ab645340  0000000000000001
+    #04  00000073ab645370  00000073c4a52098  [anon:libc_malloc]
+    #05  00000073ab6453a0  00000073c4a52080  [anon:libc_malloc]
+    #06  00000073ab6453c0  00000073ab645440  <anonymous:00000073ab54a000>
+    #07  00000073ab645430  0000000000000000
+    #08  00000073ab6454a0  00000074454870d0  /system/lib64/libc.so (_ZL15__pthread_startPv)
+    #09  00000073ab6454c0  000000744b1f0548  <anonymous:000000744b1f0000>
+pid: 1434, tid: 1474, name: Binder:1434_2  >>> system_server <<<
+    #00 pc 000000000006f6ac  /system/lib64/libc.so (__ioctl+4)
+    #01 pc 0000000000029128  /system/lib64/libc.so (ioctl+136)
+    #02 pc 000000000005a844  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+260)
+    #03 pc 000000000005aa20  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+24)
+    #04 pc 000000000005b174  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+60)
+    #05 pc 000000000007bc4c  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+28)
+    #06 pc 000000000000fc08  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+280)
+    #07 pc 00000000000b67f4  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::javaThreadShell(void*)+140)
+    #08 pc 00000000000830f4  /system/lib64/libc.so (__pthread_start(void*)+36)
+    #09 pc 000000000002337c  /system/lib64/libc.so (__start_thread+68)
+    #00  00000073ab5471b0  0000000000000325
+    #01  00000073ab5471b0  0000000000000325
+    #02  00000073ab5472b0  0000000000000000
+    #03  00000073ab547340  0000000000000000
+    #04  00000073ab547370  00000073c4a52138  [anon:libc_malloc]
+    #05  00000073ab5473a0  00000073c4a52120  [anon:libc_malloc]
+    #06  00000073ab5473c0  00000073ab547440  <anonymous:00000073ab44c000>
+    #07  00000073ab547430  0000000000000000
+    #08  00000073ab5474a0  00000074454870d0  /system/lib64/libc.so (_ZL15__pthread_startPv)
+    #09  00000073ab5474c0  00000073ab6454f0  <anonymous:00000073ab54a000>
+pid: 1434, tid: 1487, name: system-server-i  >>> system_server <<<
+    #00 pc 000000000001ecec  /system/lib64/libc.so (syscall+28)
+    #01 pc 00000000000d7424  /system/lib64/libart.so (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+148)
+    #02 pc 00000000003c2fe8  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, long, int, bool, art::ThreadState)+640)
+    #03 pc 00000000003c4aac  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, art::mirror::Object*, long, int, bool, art::ThreadState)+428)
+    #04 pc 000000000010d41c  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Object.wait [DEDUPED]+140)
+    #05 pc 00000000002581b8  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Thread.parkFor$+408)
+    #06 pc 00000000002cda28  /system/framework/arm64/boot.oat (offset 0x10d000) (java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await+632)
+    #07 pc 000000000041fb1c  /system/framework/arm64/boot.oat (offset 0x10d000) (java.util.concurrent.LinkedBlockingQueue.take+140)
+    #08 pc 00000000003d73b0  /system/framework/arm64/boot.oat (offset 0x10d000) (java.util.concurrent.ThreadPoolExecutor.getTask+464)
+    #09 pc 00000000003d9018  /system/framework/arm64/boot.oat (offset 0x10d000) (java.util.concurrent.ThreadPoolExecutor.runWorker+232)
+    #00  00000073aa91ab50  0000000000000000
+    #01  00000073aa91ab50  0000000000000000
+    #02  00000073aa91abc0  00000073c4a81ab0  [anon:libc_malloc]
+    #03  00000073aa91ac60  0000000000000000
+    #04  00000073aa91acf0  000000007055b2e0  /data/dalvik-cache/arm64/system@framework@boot.art
+    #05  00000073aa91adb0  000000007055fff0  /data/dalvik-cache/arm64/system@framework@boot.art
+    #06  00000073aa91ae20  00000000704d7f78  /data/dalvik-cache/arm64/system@framework@boot.art
+    #07  00000073aa91aed0  000000007049d0e0  /data/dalvik-cache/arm64/system@framework@boot.art
+    #08  00000073aa91af30  00000000704c9630  /data/dalvik-cache/arm64/system@framework@boot.art
+    #09  00000073aa91afc0  00000000704c9c48  /data/dalvik-cache/arm64/system@framework@boot.art
+pid: 1434, tid: 1490, name: HwBinder:1434_1  >>> system_server <<<
+    #00 pc 000000000006f6ac  /system/lib64/libc.so (__ioctl+4)
+    #01 pc 0000000000029128  /system/lib64/libc.so (ioctl+136)
+    #02 pc 000000000001e4d4  /system/lib64/libhwbinder.so (android::hardware::IPCThreadState::talkWithDriver(bool)+244)
+    #03 pc 0000000000014874  /system/lib64/libhwbinder.so (android::hardware::IPCThreadState::getAndExecuteCommand()+20)
+    #04 pc 0000000000015584  /system/lib64/libhwbinder.so (android::hardware::IPCThreadState::joinThreadPool(bool)+268)
+    #05 pc 000000000001d638  /system/lib64/libhwbinder.so (android::hardware::PoolThread::threadLoop()+24)
+    #06 pc 000000000000fc08  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+280)
+    #07 pc 00000000000b67f4  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::javaThreadShell(void*)+140)
+    #08 pc 00000000000830f4  /system/lib64/libc.so (__pthread_start(void*)+36)
+    #09 pc 000000000002337c  /system/lib64/libc.so (__start_thread+68)
+    #00  00000073aa6d51c0  0000000000000334
+    #01  00000073aa6d51c0  0000000000000334
+    #02  00000073aa6d52c0  000000744b1f05e0  <anonymous:000000744b1f0000>
+    #03  00000073aa6d5340  00000073c4b54d38  [anon:libc_malloc]
+    #04  00000073aa6d5360  00000073aa6d5570  <anonymous:00000073aa5da000>
+    #05  00000073aa6d53a0  00000073c4a53660  [anon:libc_malloc]
+    #06  00000073aa6d53c0  00000073aa6d5440  <anonymous:00000073aa5da000>
+    #07  00000073aa6d5430  0000000000000000
+    #08  00000073aa6d54a0  00000074454870d0  /system/lib64/libc.so (_ZL15__pthread_startPv)
+    #09  00000073aa6d54c0  000000744b1f0548  <anonymous:000000744b1f0000>
+pid: 1434, tid: 1493, name: android.bg  >>> system_server <<<
+    #00 pc 000000000006f5c0  /system/lib64/libc.so (__epoll_pwait+8)
+    #01 pc 0000000000014248  /system/lib64/libutils.so (android::Looper::pollInner(int)+144)
+    #02 pc 0000000000014114  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+60)
+    #03 pc 0000000000123724  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+44)
+    #04 pc 00000000003bafec  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.media.MediaExtractor.seekTo [DEDUPED]+140)
+    #05 pc 0000000000a99b8c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.MessageQueue.next+236)
+    #06 pc 0000000000a97368  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.Looper.loop+712)
+    #07 pc 0000000000a96450  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.HandlerThread.run+544)
+    #08 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #09 pc 00000000000cf740  /system/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+200)
+    #00  00000073aa583bb0  0000000070cd0440  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #01  00000073aa583bb0  0000000070cd0440  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #02  00000073aa583d70  0000000000000004
+    #03  00000073aa583db0  0000007445afa6f8  /system/lib64/libandroid_runtime.so (_ZN7androidL38android_os_MessageQueue_nativePollOnceEP7_JNIEnvP8_jobjectli)
+    #04  00000073aa583dd0  00000000712028e8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #05  00000073aa583e90  0000000071202b90  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #06  00000073aa583f40  00000000710cb8a8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #07  00000073aa584080  0000000071198fc0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #08  00000073aa5840e0  0000000000000000
+    #09  00000073aa584170  0000000000000000
+pid: 1434, tid: 1494, name: ActivityManager  >>> system_server <<<
+    #00 pc 000000000006f5c0  /system/lib64/libc.so (__epoll_pwait+8)
+    #01 pc 0000000000014248  /system/lib64/libutils.so (android::Looper::pollInner(int)+144)
+    #02 pc 0000000000014114  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+60)
+    #03 pc 0000000000123724  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+44)
+    #04 pc 00000000003bafec  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.media.MediaExtractor.seekTo [DEDUPED]+140)
+    #05 pc 0000000000a99b8c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.MessageQueue.next+236)
+    #06 pc 0000000000a97368  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.Looper.loop+712)
+    #07 pc 0000000000a96450  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.HandlerThread.run+544)
+    #08 pc 00000000016426e4  /system/framework/oat/arm64/services.odex (offset 0x5e0000) (com.android.server.ServiceThread.run+100)
+    #09 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #00  00000073aa47db90  0000000000000000
+    #01  00000073aa47db90  0000000000000000
+    #02  00000073aa47dd50  0000000000000004
+    #03  00000073aa47dd90  0000007445afa6f8  /system/lib64/libandroid_runtime.so (_ZN7androidL38android_os_MessageQueue_nativePollOnceEP7_JNIEnvP8_jobjectli)
+    #04  00000073aa47ddb0  00000000712028e8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #05  00000073aa47de70  0000000071202b90  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #06  00000073aa47df20  00000000710cb8a8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #07  00000073aa47e060  0000000071198fc0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #08  00000073aa47e0c0  0000000042c9cf30  /dev/ashmem/dalvik-/system/framework/oat/arm64/services.art (deleted)
+    #09  00000073aa47e0e0  0000000000000000
+pid: 1434, tid: 1495, name: android.ui  >>> system_server <<<
+    #00 pc 000000000006f5c0  /system/lib64/libc.so (__epoll_pwait+8)
+    #01 pc 0000000000014248  /system/lib64/libutils.so (android::Looper::pollInner(int)+144)
+    #02 pc 0000000000014114  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+60)
+    #03 pc 0000000000123724  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+44)
+    #04 pc 00000000003bafec  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.media.MediaExtractor.seekTo [DEDUPED]+140)
+    #05 pc 0000000000a99b8c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.MessageQueue.next+236)
+    #06 pc 0000000000a97368  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.Looper.loop+712)
+    #07 pc 0000000000a96450  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.HandlerThread.run+544)
+    #08 pc 000000000166f4fc  /system/framework/oat/arm64/services.odex (offset 0x5e0000) (com.android.server.UiThread.run+140)
+    #09 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #00  00000073aa377b90  0000000000000000
+    #01  00000073aa377b90  0000000000000000
+    #02  00000073aa377d50  0000000000000004
+    #03  00000073aa377d90  0000007445afa6f8  /system/lib64/libandroid_runtime.so (_ZN7androidL38android_os_MessageQueue_nativePollOnceEP7_JNIEnvP8_jobjectli)
+    #04  00000073aa377db0  00000000712028e8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #05  00000073aa377e70  0000000071202b90  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #06  00000073aa377f20  00000000710cb8a8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #07  00000073aa378060  0000000071198fc0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #08  00000073aa3780c0  0000000042cf4820  /dev/ashmem/dalvik-/system/framework/oat/arm64/services.art (deleted)
+    #09  00000073aa3780e0  0000000000000000
+pid: 1434, tid: 1496, name: ActivityManager  >>> system_server <<<
+    #00 pc 000000000006f5c0  /system/lib64/libc.so (__epoll_pwait+8)
+    #01 pc 0000000000014248  /system/lib64/libutils.so (android::Looper::pollInner(int)+144)
+    #02 pc 0000000000014114  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+60)
+    #03 pc 0000000000123724  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+44)
+    #04 pc 00000000003bafec  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.media.MediaExtractor.seekTo [DEDUPED]+140)
+    #05 pc 0000000000a99b8c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.MessageQueue.next+236)
+    #06 pc 0000000000a97368  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.Looper.loop+712)
+    #07 pc 0000000000a96450  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.HandlerThread.run+544)
+    #08 pc 00000000016426e4  /system/framework/oat/arm64/services.odex (offset 0x5e0000) (com.android.server.ServiceThread.run+100)
+    #09 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #00  00000073aa271b90  0000000000000000
+    #01  00000073aa271b90  0000000000000000
+    #02  00000073aa271d50  0000000000000004
+    #03  00000073aa271d90  0000007445afa6f8  /system/lib64/libandroid_runtime.so (_ZN7androidL38android_os_MessageQueue_nativePollOnceEP7_JNIEnvP8_jobjectli)
+    #04  00000073aa271db0  00000000712028e8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #05  00000073aa271e70  0000000071202b90  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #06  00000073aa271f20  00000000710cb8a8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #07  00000073aa272060  0000000071198fc0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #08  00000073aa2720c0  0000000042c9cf30  /dev/ashmem/dalvik-/system/framework/oat/arm64/services.art (deleted)
+    #09  00000073aa2720e0  0000000000000000
+pid: 1434, tid: 1497, name: ActivityManager  >>> system_server <<<
+    #00 pc 000000000006f5c0  /system/lib64/libc.so (__epoll_pwait+8)
+    #01 pc 0000000000014248  /system/lib64/libutils.so (android::Looper::pollInner(int)+144)
+    #02 pc 0000000000014114  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+60)
+    #03 pc 0000000000123724  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+44)
+    #04 pc 00000000003bafec  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.media.MediaExtractor.seekTo [DEDUPED]+140)
+    #05 pc 0000000000a99b8c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.MessageQueue.next+236)
+    #06 pc 0000000000a97368  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.Looper.loop+712)
+    #07 pc 0000000000a96450  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.HandlerThread.run+544)
+    #08 pc 00000000016426e4  /system/framework/oat/arm64/services.odex (offset 0x5e0000) (com.android.server.ServiceThread.run+100)
+    #09 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #00  00000073aa16bb90  000000007095caf0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #01  00000073aa16bb90  000000007095caf0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #02  00000073aa16bd50  0000000000000004
+    #03  00000073aa16bd90  0000007445afa6f8  /system/lib64/libandroid_runtime.so (_ZN7androidL38android_os_MessageQueue_nativePollOnceEP7_JNIEnvP8_jobjectli)
+    #04  00000073aa16bdb0  00000000712028e8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #05  00000073aa16be70  0000000071202b90  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #06  00000073aa16bf20  00000000710cb8a8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #07  00000073aa16c060  0000000071198fc0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #08  00000073aa16c0c0  0000000042c9cf30  /dev/ashmem/dalvik-/system/framework/oat/arm64/services.art (deleted)
+    #09  00000073aa16c0e0  0000000000000000
+pid: 1434, tid: 1498, name: batterystats-wo  >>> system_server <<<
+    #00 pc 000000000001ecec  /system/lib64/libc.so (syscall+28)
+    #01 pc 00000000000d7424  /system/lib64/libart.so (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+148)
+    #02 pc 00000000003c2fe8  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, long, int, bool, art::ThreadState)+640)
+    #03 pc 00000000003c4aac  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, art::mirror::Object*, long, int, bool, art::ThreadState)+428)
+    #04 pc 000000000010d41c  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Object.wait [DEDUPED]+140)
+    #05 pc 00000000002581b8  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Thread.parkFor$+408)
+    #06 pc 00000000002cda28  /system/framework/arm64/boot.oat (offset 0x10d000) (java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await+632)
+    #07 pc 0000000000423fe8  /system/framework/arm64/boot.oat (offset 0x10d000) (java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take+168)
+    #08 pc 00000000003eabf8  /system/framework/arm64/boot.oat (offset 0x10d000) (sun.nio.fs.UnixPath.getParent [DEDUPED]+40)
+    #09 pc 00000000003d73b0  /system/framework/arm64/boot.oat (offset 0x10d000) (java.util.concurrent.ThreadPoolExecutor.getTask+464)
+    #00  00000073aa065b20  0000000000000000
+    #01  00000073aa065b20  0000000000000000
+    #02  00000073aa065b90  00000073c4bfb000  [anon:libc_malloc]
+    #03  00000073aa065c30  0000000000000000
+    #04  00000073aa065cc0  000000007055b2e0  /data/dalvik-cache/arm64/system@framework@boot.art
+    #05  00000073aa065d80  000000007055fff0  /data/dalvik-cache/arm64/system@framework@boot.art
+    #06  00000073aa065df0  00000000704d7f78  /data/dalvik-cache/arm64/system@framework@boot.art
+    #07  00000073aa065ea0  0000000070537800  /data/dalvik-cache/arm64/system@framework@boot.art
+    #08  00000073aa065f10  00000000705377d8  /data/dalvik-cache/arm64/system@framework@boot.art
+    #09  00000073aa065f30  00000000704c9630  /data/dalvik-cache/arm64/system@framework@boot.art
+pid: 1434, tid: 1504, name: FileObserver  >>> system_server <<<
+    #00 pc 00000000000700e4  /system/lib64/libc.so (read+4)
+    #01 pc 0000000000188414  /system/lib64/libandroid_runtime.so (android::android_os_fileobserver_observe(_JNIEnv*, _jobject*, int)+260)
+    #02 pc 00000000003ac164  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.drm.DrmManagerClient._release [DEDUPED]+132)
+    #03 pc 0000000000a9090c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.FileObserver$ObserverThread.run+44)
+    #04 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #05 pc 00000000000cf740  /system/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+200)
+    #06 pc 0000000000463b50  /system/lib64/libart.so (art::(anonymous namespace)::InvokeWithArgArray(art::ScopedObjectAccessAlreadyRunnable const&, art::ArtMethod*, art::
+    #07 pc 0000000000464c18  /system/lib64/libart.so (art::InvokeVirtualOrInterfaceWithJValues(art::ScopedObjectAccessAlreadyRunnable const&, _jobject*, _jmethodID*, jval
+    #08 pc 000000000048ff88  /system/lib64/libart.so (art::Thread::CreateCallback(void*)+1120)
+    #09 pc 00000000000830f4  /system/lib64/libc.so (__pthread_start(void*)+36)
+    #00  00000073a9f5fd90  0000000000000000
+    #01  00000073a9f5fd90  0000000000000000
+    #02  00000073a9f60000  0000000071204400  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #03  00000073a9f600c0  00000000712044a0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #04  00000073a9f600e0  0000000000000000
+    #05  00000073a9f60170  0000000000000000
+    #06  00000073a9f60200  00000073a9f603c0  <anonymous:00000073a9e5d000>
+    #07  00000073a9f60310  0000000000000000
+    #08  00000073a9f603d0  0000000000000000
+    #09  00000073a9f604a0  00000074454870d0  /system/lib64/libc.so (_ZL15__pthread_startPv)
+pid: 1434, tid: 1505, name: android.fg  >>> system_server <<<
+    #00 pc 000000000006f5c0  /system/lib64/libc.so (__epoll_pwait+8)
+    #01 pc 0000000000014248  /system/lib64/libutils.so (android::Looper::pollInner(int)+144)
+    #02 pc 0000000000014114  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+60)
+    #03 pc 0000000000123724  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+44)
+    #04 pc 00000000003bafec  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.media.MediaExtractor.seekTo [DEDUPED]+140)
+    #05 pc 0000000000a99b8c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.MessageQueue.next+236)
+    #06 pc 0000000000a97368  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.Looper.loop+712)
+    #07 pc 0000000000a96450  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.HandlerThread.run+544)
+    #08 pc 00000000016426e4  /system/framework/oat/arm64/services.odex (offset 0x5e0000) (com.android.server.ServiceThread.run+100)
+    #09 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #00  00000073a9e59b90  0000000000000000
+    #01  00000073a9e59b90  0000000000000000
+    #02  00000073a9e59d50  0000000000000004
+    #03  00000073a9e59d90  0000007445afa6f8  /system/lib64/libandroid_runtime.so (_ZN7androidL38android_os_MessageQueue_nativePollOnceEP7_JNIEnvP8_jobjectli)
+    #04  00000073a9e59db0  00000000712028e8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #05  00000073a9e59e70  0000000071202b90  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #06  00000073a9e59f20  00000000710cb8a8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #07  00000073a9e5a060  0000000071198fc0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #08  00000073a9e5a0c0  0000000042c9cf30  /dev/ashmem/dalvik-/system/framework/oat/arm64/services.art (deleted)
+    #09  00000073a9e5a0e0  0000000000000000
+pid: 1434, tid: 1506, name: android.io  >>> system_server <<<
+    #00 pc 000000000006f5c0  /system/lib64/libc.so (__epoll_pwait+8)
+    #01 pc 0000000000014248  /system/lib64/libutils.so (android::Looper::pollInner(int)+144)
+    #02 pc 0000000000014114  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+60)
+    #03 pc 0000000000123724  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+44)
+    #04 pc 00000000003bafec  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.media.MediaExtractor.seekTo [DEDUPED]+140)
+    #05 pc 0000000000a99b8c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.MessageQueue.next+236)
+    #06 pc 0000000000a97368  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.Looper.loop+712)
+    #07 pc 0000000000a96450  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.HandlerThread.run+544)
+    #08 pc 00000000016426e4  /system/framework/oat/arm64/services.odex (offset 0x5e0000) (com.android.server.ServiceThread.run+100)
+    #09 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #00  00000073a9d53b90  0000000000000000
+    #01  00000073a9d53b90  0000000000000000
+    #02  00000073a9d53d50  0000000000000004
+    #03  00000073a9d53d90  0000007445afa6f8  /system/lib64/libandroid_runtime.so (_ZN7androidL38android_os_MessageQueue_nativePollOnceEP7_JNIEnvP8_jobjectli)
+    #04  00000073a9d53db0  00000000712028e8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #05  00000073a9d53e70  0000000071202b90  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #06  00000073a9d53f20  00000000710cb8a8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #07  00000073a9d54060  0000000071198fc0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #08  00000073a9d540c0  0000000042c9cf30  /dev/ashmem/dalvik-/system/framework/oat/arm64/services.art (deleted)
+    #09  00000073a9d540e0  0000000000000000
+pid: 1434, tid: 1507, name: android.display  >>> system_server <<<
+    #00 pc 000000000006f5c0  /system/lib64/libc.so (__epoll_pwait+8)
+    #01 pc 0000000000014248  /system/lib64/libutils.so (android::Looper::pollInner(int)+144)
+    #02 pc 0000000000014114  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+60)
+    #03 pc 0000000000123724  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+44)
+    #04 pc 00000000003bafec  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.media.MediaExtractor.seekTo [DEDUPED]+140)
+    #05 pc 0000000000a99b8c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.MessageQueue.next+236)
+    #06 pc 0000000000a97368  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.Looper.loop+712)
+    #07 pc 0000000000a96450  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.HandlerThread.run+544)
+    #08 pc 00000000016426e4  /system/framework/oat/arm64/services.odex (offset 0x5e0000) (com.android.server.ServiceThread.run+100)
+    #09 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #00  00000073a9c4db90  0000000000000000
+    #01  00000073a9c4db90  0000000000000000
+    #02  00000073a9c4dd50  0000000000000004
+    #03  00000073a9c4dd90  0000007445afa6f8  /system/lib64/libandroid_runtime.so (_ZN7androidL38android_os_MessageQueue_nativePollOnceEP7_JNIEnvP8_jobjectli)
+    #04  00000073a9c4ddb0  00000000712028e8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #05  00000073a9c4de70  0000000071202b90  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #06  00000073a9c4df20  00000000710cb8a8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #07  00000073a9c4e060  0000000071198fc0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #08  00000073a9c4e0c0  0000000042c9cf30  /dev/ashmem/dalvik-/system/framework/oat/arm64/services.art (deleted)
+    #09  00000073a9c4e0e0  0000000000000000
+pid: 1434, tid: 1508, name: CpuTracker  >>> system_server <<<
+    #00 pc 000000000001ecec  /system/lib64/libc.so (syscall+28)
+    #01 pc 00000000000d7850  /system/lib64/libart.so (art::ConditionVariable::TimedWait(art::Thread*, long, int)+168)
+    #02 pc 00000000003c2ffc  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, long, int, bool, art::ThreadState)+660)
+    #03 pc 00000000003c4aac  /system/lib64/libart.so (art::Monitor::Wait(art::Thread*, art::mirror::Object*, long, int, bool, art::ThreadState)+428)
+    #04 pc 000000000010d41c  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Object.wait [DEDUPED]+140)
+    #05 pc 0000000000173e6c  /system/framework/arm64/boot.oat (offset 0x10d000) (java.lang.Object.wait+44)
+    #06 pc 0000000001648794  /system/framework/oat/arm64/services.odex (offset 0x5e0000) (com.android.server.am.ActivityManagerService$5.run+404)
+    #07 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #08 pc 00000000000cf740  /system/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+200)
+    #09 pc 0000000000463b50  /system/lib64/libart.so (art::(anonymous namespace)::InvokeWithArgArray(art::ScopedObjectAccessAlreadyRunnable const&, art::ArtMethod*, art::
+    #00  00000073a9b06df0  00000073a9b07588  <anonymous:00000073a9a04000>
+    #01  00000073a9b06df0  00000073a9b07588  <anonymous:00000073a9a04000>
+    #02  00000073a9b06e70  000000000002e9a5
+    #03  00000073a9b06f10  00000073a9b07588  <anonymous:00000073a9a04000>
+    #04  00000073a9b06fa0  000000007055b2e0  /data/dalvik-cache/arm64/system@framework@boot.art
+    #05  00000073a9b07060  000000007055b2b8  /data/dalvik-cache/arm64/system@framework@boot.art
+    #06  00000073a9b07090  0000000042cebbc0  /dev/ashmem/dalvik-/system/framework/oat/arm64/services.art (deleted)
+    #07  00000073a9b070e0  0000000000000000
+    #08  00000073a9b07170  0000000000000000
+    #09  00000073a9b07200  00000073a9b073c0  <anonymous:00000073a9a04000>
+pid: 1434, tid: 1509, name: AnrMonitorThrea  >>> system_server <<<
+    #00 pc 000000000006f5c0  /system/lib64/libc.so (__epoll_pwait+8)
+    #01 pc 0000000000014248  /system/lib64/libutils.so (android::Looper::pollInner(int)+144)
+    #02 pc 0000000000014114  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+60)
+    #03 pc 0000000000123724  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+44)
+    #04 pc 00000000003bafec  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.media.MediaExtractor.seekTo [DEDUPED]+140)
+    #05 pc 0000000000a99b8c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.MessageQueue.next+236)
+    #06 pc 0000000000a97368  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.Looper.loop+712)
+    #07 pc 0000000000a96450  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.HandlerThread.run+544)
+    #08 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #09 pc 00000000000cf740  /system/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+200)
+    #00  00000073a9a00bb0  0000000000000000
+    #01  00000073a9a00bb0  0000000000000000
+    #02  00000073a9a00d70  0000000000000004
+    #03  00000073a9a00db0  0000007445afa6f8  /system/lib64/libandroid_runtime.so (_ZN7androidL38android_os_MessageQueue_nativePollOnceEP7_JNIEnvP8_jobjectli)
+    #04  00000073a9a00dd0  00000000712028e8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #05  00000073a9a00e90  0000000071202b90  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #06  00000073a9a00f40  00000000710cb8a8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #07  00000073a9a01080  0000000071198fc0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #08  00000073a9a010e0  0000000000000000
+    #09  00000073a9a01170  0000000000000000
+pid: 1434, tid: 1512, name: DSEventThread  >>> system_server <<<
+    #00 pc 000000000006f5c0  /system/lib64/libc.so (__epoll_pwait+8)
+    #01 pc 0000000000014248  /system/lib64/libutils.so (android::Looper::pollInner(int)+144)
+    #02 pc 0000000000014114  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+60)
+    #03 pc 0000000000123724  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+44)
+    #04 pc 00000000003bafec  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.media.MediaExtractor.seekTo [DEDUPED]+140)
+    #05 pc 0000000000a99b8c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.MessageQueue.next+236)
+    #06 pc 0000000000a97368  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.Looper.loop+712)
+    #07 pc 0000000000a96450  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.HandlerThread.run+544)
+    #08 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #09 pc 00000000000cf740  /system/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+200)
+    #00  00000073a986fbb0  000000007095caf0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #01  00000073a986fbb0  000000007095caf0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #02  00000073a986fd70  0000000000000004
+    #03  00000073a986fdb0  0000007445afa6f8  /system/lib64/libandroid_runtime.so (_ZN7androidL38android_os_MessageQueue_nativePollOnceEP7_JNIEnvP8_jobjectli)
+    #04  00000073a986fdd0  00000000712028e8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #05  00000073a986fe90  0000000071202b90  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #06  00000073a986ff40  00000000710cb8a8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #07  00000073a9870080  0000000071198fc0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #08  00000073a98700e0  0000000000000000
+    #09  00000073a9870170  0000000000000000
+pid: 1434, tid: 1513, name: DSGetMem  >>> system_server <<<
+    #00 pc 000000000006f5c0  /system/lib64/libc.so (__epoll_pwait+8)
+    #01 pc 0000000000014248  /system/lib64/libutils.so (android::Looper::pollInner(int)+144)
+    #02 pc 0000000000014114  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+60)
+    #03 pc 0000000000123724  /system/lib64/libandroid_runtime.so (android::android_os_MessageQueue_nativePollOnce(_JNIEnv*, _jobject*, long, int)+44)
+    #04 pc 00000000003bafec  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.media.MediaExtractor.seekTo [DEDUPED]+140)
+    #05 pc 0000000000a99b8c  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.MessageQueue.next+236)
+    #06 pc 0000000000a97368  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.Looper.loop+712)
+    #07 pc 0000000000a96450  /system/framework/arm64/boot-framework.oat (offset 0x3a6000) (android.os.HandlerThread.run+544)
+    #08 pc 000000000055d588  /system/lib64/libart.so (art_quick_invoke_stub+584)
+    #09 pc 00000000000cf740  /system/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+200)
+    #00  00000073a9769bb0  000000007095caf0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #01  00000073a9769bb0  000000007095caf0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #02  00000073a9769d70  0000000000000004
+    #03  00000073a9769db0  0000007445afa6f8  /system/lib64/libandroid_runtime.so (_ZN7androidL38android_os_MessageQueue_nativePollOnceEP7_JNIEnvP8_jobjectli)
+    #04  00000073a9769dd0  00000000712028e8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #05  00000073a9769e90  0000000071202b90  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #06  00000073a9769f40  00000000710cb8a8  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #07  00000073a976a080  0000000071198fc0  /data/dalvik-cache/arm64/system@framework@boot-framework.art
+    #08  00000073a976a0e0  0000000000000000
+    #09  00000073a976a170  0000000000000000
+pid: 1529, tid: 1529, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:ee3c8000>
+    #00  ff96b2d0  ffffffff
+    #01  ff96b2d8  ffffffff
+    #02  ff96b410  ee2f6090  [anon:linker_alloc_small_objects]
+    #03  ff96b428  00000000
+    #04  ff96b440  00000002
+pid: 1226, tid: 1226, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:f2829000>
+    #00  ffb78a60  ffffffff
+    #01  ffb78a68  ffffffff
+    #02  ffb78ba0  f2757090  [anon:linker_alloc_small_objects]
+    #03  ffb78bb8  00000000
+    #04  ffb78bd0  00000002
+pid: 1270, tid: 1270, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:ee2d7000>
+    #00  ffbcaff0  ffffffff
+    #01  ffbcaff8  ffffffff
+    #02  ffbcb130  ee205090  [anon:linker_alloc_small_objects]
+    #03  ffbcb148  00000000
+    #04  ffbcb160  00000002
+pid: 1319, tid: 1319, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:edf64000>
+    #00  ffaba8b0  ffffffff
+    #01  ffaba8b8  ffffffff
+    #02  ffaba9f0  ede92090  [anon:linker_alloc_small_objects]
+    #03  ffabaa08  00000000
+    #04  ffabaa20  00000002
+pid: 1354, tid: 1354, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:f164f000>
+    #00  ff82eb30  ffffffff
+    #01  ff82eb38  ffffffff
+    #02  ff82ec70  f157d090  [anon:linker_alloc_small_objects]
+    #03  ff82ec88  00000000
+    #04  ff82eca0  00000002
+pid: 1390, tid: 1390, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:eb802000>
+    #00  ff8e74f0  ffffffff
+    #01  ff8e74f8  ffffffff
+    #02  ff8e7630  eb730090  [anon:linker_alloc_small_objects]
+    #03  ff8e7648  00000000
+    #04  ff8e7660  00000002

@@ -1,0 +1,68 @@
+#!/bin/bash
+set -euo pipefail
+source ./env
+ver=${1:-4.4}
+vendor=cache/x10a/updatecheck.img
+if [[ ${2:-} = lab ]]; then vendor=cache/x10a/lab-performance.img;fi
+case "$ver" in
+ 4.4) branch=android10-release; digest=a33bf992fc303b97e9033e1da75d89a0da15a11fa9e17a07ff4f6d21ae7d92e8;;
+ 4.14) branch=android11-release; digest=bf470d9ffecf50cdd114ebb6d5dc4a82e5b21593cf328900efcb4ce8d70dfe9f;;
+ *) exit 2;;
+esac
+d=cache/goldfish/$ver
+mkdir -p "$d"/{bin,dev,sys,proc,rom}
+if ! test -s "$d.kernel"; then
+ curl -fsSL "https://android.googlesource.com/platform/prebuilts/qemu-kernel/+/refs/heads/$branch/arm64/$ver/kernel-qemu2?format=TEXT" |base64 -d >"$d.kernel"
+fi
+echo "$digest  $d.kernel"|sha256sum -c -
+cp cache/arm64/usr/bin/busybox "$d/bin/"
+cat >"$d/init" <<'INIT'
+#!/bin/busybox sh
+/bin/busybox --install -s /bin
+export PATH=/bin
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+mount -t tmpfs tmpfs /dev
+mdev -s
+date -u -s "@$(cat /epoch)" || poweroff -f
+echo "Virtual UTC: $(date -u)"
+if [ -e /clocktest ]; then poweroff -f; fi
+for d in vda vdb vdc;do echo "$d $(cat /sys/block/$d/size)";done
+ls -l /dev/vd* /dev/ashmem /dev/*binder
+test "$(cat /sys/block/vdc/size)" = 3072000 || poweroff -f
+sysdev=vda; vendev=vdb
+if [ "$(cat /sys/block/vdb/size)" = 6291456 ]; then sysdev=vdb; vendev=vda; fi
+mount -t ext4 -o ro,noload /dev/$sysdev /rom || poweroff -f
+mount -t ext4 -o ro,noload /dev/$vendev /rom/vendor || poweroff -f
+grep ro.product.model /rom/system/build.prop
+ip link set eth0 up
+ip addr add 10.0.2.15/24 dev eth0
+ip route add default via 10.0.2.2
+ip link show
+umount /dev
+umount /sys
+umount /proc
+exec switch_root /rom /init
+INIT
+date -u +%s > "$d/epoch"
+if [ "${2:-}" = clock ]; then touch "$d/clocktest"; elif [ -e "$d/clocktest" ]; then unlink "$d/clocktest"; fi
+chmod +x "$d/init"
+(cd "$d" && find .|cpio -o -H newc) > "$d.cpio"
+data=$(mktemp cache/goldfish/data.XXXXXX)
+run_name=${2:-base}
+finish_lab() {
+ bash x10-tombstones.sh "$data" >"logs/x10-$ver-$run_name-${RESUME_LAB:-0}-stacks.txt" || true
+ unlink "$data"
+}
+trap finish_lab EXIT
+if [ "${RESUME_LAB:-0}" = 1 ]; then
+ test "${2:-}" = lab
+ cp --sparse=always cache/goldfish/boot-cache.ext4 "$data"
+ e2fsck -p "$data" || [ "$?" = 1 ]
+else
+ truncate -s 1500M "$data"
+ MKE2FS_CONFIG=cache/amd64/etc/mke2fs.conf mkfs.ext4 -O ^orphan_file,^metadata_csum_seed -q -F -m 0 "$data"
+fi
+if [ "${KEEP_LAB:-0}" = 1 ]; then ln "$data" cache/goldfish/boot-cache.ext4; fi
+if [ "${RESUME_LAB:-0}" = 1 ]; then ln "$data" cache/goldfish/resume-$$.ext4; fi
+timeout "${LIMIT:-225}" qemu-system-aarch64 -M virt,gic-version=2 -accel tcg,thread=multi -cpu cortex-a57 -m 2048 -smp 2 -display none -monitor none -nodefaults -serial stdio -no-reboot -kernel "$d.kernel" -initrd "$d.cpio" -append 'console=ttyAMA0 loglevel=7 panic=1 androidboot.hardware=virtlab security=selinux' -drive file="$data",format=raw,if=none,id=usr -device virtio-blk-device,drive=usr -drive file=cache/x10a/system.img,format=raw,if=none,id=sys,readonly=on -device virtio-blk-device,drive=sys -drive file="$vendor",format=raw,if=none,id=ven,readonly=on -device virtio-blk-device,drive=ven -netdev user,id=lan -device virtio-net-device,netdev=lan

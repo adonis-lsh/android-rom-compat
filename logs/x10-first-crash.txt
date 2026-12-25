@@ -1,0 +1,36 @@
+pid: 1049, tid: 1049, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:edf11000>
+pid: 1128, tid: 1128, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:ebe66000>
+pid: 1163, tid: 1163, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:eb0dc000>
+pid: 1109, tid: 1180, name: BootAnimation  >>> /system/bin/bootanimation <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x140
+    #00 pc 00000000003d9888  /vendor/lib64/libGLESv1_CM_ss.so (offset 0x3c9000) (es1::getContext()+16)
+    #01 pc 00000000003d2e58  /vendor/lib64/libGLESv1_CM_ss.so (offset 0x3c9000) (es1::BlendFuncSeparateOES(unsigned int, unsigned int, unsigned int, unsigned int)+76)
+    #02 pc 00000000000080d0  /system/lib64/libbootanimation.so (android::BootAnimation::movie()+240)
+    #03 pc 0000000000007b98  /system/lib64/libbootanimation.so (android::BootAnimation::threadLoop()+32)
+    #04 pc 000000000000fc08  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+280)
+    #05 pc 00000000000830f4  /system/lib64/libc.so (__pthread_start(void*)+36)
+pid: 1209, tid: 1209, name: vpud  >>> /vendor/bin/vpud <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffff
+    #00 pc 00019d6c  /system/lib/libc.so (memcpy+40)
+    #01 pc 00001d83  /vendor/bin/vpud (main+302)
+    #02 pc 00087e21  /system/lib/libc.so (__libc_init+48)
+    #03 pc 00001337  /vendor/bin/vpud (_start_main+38)
+    #04 pc 00000306  <anonymous:f286c000>

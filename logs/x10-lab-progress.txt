@@ -1,0 +1,104 @@
+2026-12-25T17:38:21Z
+seen display-manager-state.xml
+/system 7
+/user_de/0 0
+/system/dropbox 0
+/tombstones 9
+/data 0
+/resource-cache 2
+/dalvik-cache/arm64 63
+/system/package_cache 0
+2026-12-25T17:38:36Z
+seen display-manager-state.xml
+/system 7
+/user_de/0 0
+/system/dropbox 0
+/tombstones 10
+/data 0
+/resource-cache 2
+/dalvik-cache/arm64 63
+/system/package_cache 0
+2026-12-25T17:38:51Z
+seen display-manager-state.xml
+/system 8
+/user_de/0 0
+/system/dropbox 0
+/tombstones 11
+/data 0
+/resource-cache 2
+/dalvik-cache/arm64 63
+/system/package_cache 1
+2026-12-25T17:39:06Z
+seen display-manager-state.xml
+seen packages.xml
+/system 16
+/user_de/0 17
+/system/dropbox 0
+/tombstones 10
+/data 17
+/resource-cache 3
+/dalvik-cache/arm64 63
+/system/package_cache 1
+2026-12-25T17:39:21Z
+seen display-manager-state.xml
+seen packages.xml
+/system 17
+/user_de/0 18
+/system/dropbox 0
+/tombstones 10
+/data 18
+/resource-cache 6
+/dalvik-cache/arm64 63
+/system/package_cache 1
+2026-12-25T17:39:36Z
+seen display-manager-state.xml
+seen packages.xml
+/system 17
+seen com.xiaomi.mico.romupdate
+/user_de/0 70
+/system/dropbox 0
+/tombstones 10
+seen com.xiaomi.mico.romupdate
+/data 70
+/resource-cache 6
+/dalvik-cache/arm64 63
+/system/package_cache 1
+2026-12-25T17:39:51Z
+seen display-manager-state.xml
+seen packages.xml
+/system 17
+seen com.xiaomi.mico.romupdate
+/user_de/0 70
+/system/dropbox 0
+/tombstones 10
+seen com.xiaomi.mico.romupdate
+/data 70
+/resource-cache 6
+/dalvik-cache/arm64 63
+/system/package_cache 1
+2026-12-25T17:40:06Z
+seen display-manager-state.xml
+seen packages.xml
+/system 17
+seen com.xiaomi.mico.romupdate
+/user_de/0 70
+/system/dropbox 0
+/tombstones 10
+seen com.xiaomi.mico.romupdate
+/data 70
+/resource-cache 6
+/dalvik-cache/arm64 63
+/system/package_cache 1
+2026-12-25T17:40:21Z
+seen display-manager-state.xml
+seen packages.xml
+/system 17
+seen com.xiaomi.mico.romupdate
+/user_de/0 70
+/system/dropbox 0
+/tombstones 11
+seen com.xiaomi.mico.romupdate
+/data 70
+/resource-cache 6
+/dalvik-cache/arm64 63
+/system/package_cache 1

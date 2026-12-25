@@ -1,0 +1,8 @@
+cache/goldfish/data.inspect: recovering journal
+cache/goldfish/data.inspect: clean, 1014/96000 files, 25307/384000 blocks
+/system/dropbox
+/system
+packages.xml
+/data/com.xiaomi.mico.romupdate
+cache
+code_cache

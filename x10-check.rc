@@ -1,0 +1,18 @@
+# Virtual board only. Run the exported check UI after Android reports a complete boot.
+on property:sys.boot_completed=1
+    start virt_check
+
+service virt_check /system/bin/sh /system/bin/am start -W -n com.xiaomi.mico.romupdate/.CheckUpdateActivity
+    user shell
+    group shell
+    disabled
+    oneshot
+
+on boot
+    start virt_trace
+
+service virt_trace /system/bin/logcat -b main -b system -b crash -v brief -f /data/local/tmp/virt-boot.txt -r 512 -n 2 AndroidRuntime:E ActivityManager:I SystemServer:I SurfaceFlinger:I Zygote:I DEBUG:E CheckUpdateActivity:I *:S
+    user shell
+    group shell log
+    disabled
+    oneshot

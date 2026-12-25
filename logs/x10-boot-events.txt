@@ -1,0 +1,70 @@
+510-stock
+lmkd starts logged 0 exit events []
+netd starts logged 2 exit events []
+zygote starts logged 0 exit events []
+surfaceflinger starts logged 1 exit events ['received signal 11', 'received signal 11', 'received signal 11', 'received signal 11']
+bootanim starts logged 0 exit events []
+virt_check starts logged 0 exit events []
+boot completion markers 0
+check activity mentions 0
+QEMU timeout True
+510-ram
+lmkd starts logged 0 exit events []
+netd starts logged 0 exit events []
+zygote starts logged 0 exit events []
+surfaceflinger starts logged 0 exit events []
+bootanim starts logged 1 exit events ['received signal 11']
+virt_check starts logged 0 exit events []
+boot completion markers 0
+check activity mentions 0
+QEMU timeout True
+510-board
+lmkd starts logged 1 exit events []
+netd starts logged 5 exit events ['exited with status 1', 'exited with status 1', 'exited with status 1']
+zygote starts logged 0 exit events ['received signal 9']
+surfaceflinger starts logged 0 exit events []
+bootanim starts logged 1 exit events []
+virt_check starts logged 0 exit events []
+boot completion markers 0
+check activity mentions 0
+QEMU timeout True
+510-check
+lmkd starts logged 1 exit events []
+netd starts logged 5 exit events ['exited with status 1', 'exited with status 1']
+zygote starts logged 0 exit events []
+surfaceflinger starts logged 1 exit events []
+bootanim starts logged 1 exit events []
+virt_check starts logged 0 exit events []
+boot completion markers 0
+check activity mentions 0
+QEMU timeout True
+gold44
+lmkd starts logged 1 exit events []
+netd starts logged 4 exit events ['received signal 9', 'received signal 9', 'received signal 9']
+zygote starts logged 4 exit events ['received signal 9', 'received signal 9', 'received signal 9']
+surfaceflinger starts logged 1 exit events []
+bootanim starts logged 1 exit events ['received signal 11']
+virt_check starts logged 0 exit events []
+boot completion markers 0
+check activity mentions 0
+QEMU timeout True
+gold44-lab
+lmkd starts logged 1 exit events []
+netd starts logged 1 exit events []
+zygote starts logged 1 exit events []
+surfaceflinger starts logged 1 exit events []
+bootanim starts logged 1 exit events ['received signal 11']
+virt_check starts logged 0 exit events []
+boot completion markers 0
+check activity mentions 0
+QEMU timeout True
+resume
+lmkd starts logged 1 exit events []
+netd starts logged 1 exit events []
+zygote starts logged 1 exit events []
+surfaceflinger starts logged 1 exit events []
+bootanim starts logged 1 exit events ['received signal 11']
+virt_check starts logged 0 exit events []
+boot completion markers 0
+check activity mentions 0
+QEMU timeout True

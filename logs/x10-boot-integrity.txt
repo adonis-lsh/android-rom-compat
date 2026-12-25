@@ -1,0 +1,23 @@
+cache/x10a/system.img: OK
+cache/x10a/vendor.img: OK
+updatecheck
+/etc/selinux/precompiled_sepolicy
+6338634f14e2abf9707ed0ef59a5dd11113846dffd4889583ba0b00d4b013dac  -
+/etc/selinux/plat_sepolicy_vers.txt
+1251c6c76b6c0df5dc99c090ee281e2f03c3526b43314c548e789cf5ca81f577  -
+/etc/init/hw/init.virtlab.rc
+f186c478b4973c7b92b6ad36c4a508539df5baf168cae157707c6c3e4009cd0c  -
+lab-performance
+/etc/selinux/precompiled_sepolicy
+6338634f14e2abf9707ed0ef59a5dd11113846dffd4889583ba0b00d4b013dac  -
+/etc/selinux/plat_sepolicy_vers.txt
+1251c6c76b6c0df5dc99c090ee281e2f03c3526b43314c548e789cf5ca81f577  -
+/etc/init/hw/init.virtlab.rc
+f186c478b4973c7b92b6ad36c4a508539df5baf168cae157707c6c3e4009cd0c  -
+vendor original policy
+6338634f14e2abf9707ed0ef59a5dd11113846dffd4889583ba0b00d4b013dac  -
+-persist.vendor.duraspeed.support=1
+-persist.vendor.duraspeed.app.on=1
++persist.vendor.duraspeed.support=0
++persist.vendor.duraspeed.app.on=0
+HWC host API test passed

@@ -1,0 +1,1121 @@
+8526 blocks
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x414fd0b1]
+[    0.000000] Linux version 5.10.0-32-arm64 (debian-kernel@lists.debian.org) (gcc-10 (Debian 10.2.1-6) 10.2.1 20210110, GNU ld (GNU Binutils for Debian) 2.35.2) #1 SMP Debian 5.10.223-1 (2024-08-10)
+[    0.000000] random: crng init done
+[    0.000000] Machine model: linux,dummy-virt
+[    0.000000] efi: UEFI not found.
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0xbfbf3b00-0xbfbf5fff]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] cma: Reserved 64 MiB at 0x00000000b9000000
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 33 pages/cpu s95576 r8192 d31400 u135168
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000] CPU features: detected: Hardware dirty bit management
+[    0.000000] CPU features: detected: Spectre-v4
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 516096
+[    0.000000] Policy zone: DMA
+[    0.000000] Kernel command line: console=ttyAMA0 loglevel=7 panic=1 security=selinux lsm=capability,selinux
+[    0.000000] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000] mem auto-init: stack:off, heap alloc:on, heap free:off
+[    0.000000] Memory: 1015852K/2097152K available (11712K kernel code, 2440K rwdata, 7104K rodata, 5440K init, 597K bss, 73004K reserved, 65536K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000] ftrace: allocating 38777 entries in 152 pages
+[    0.000000] ftrace: allocated 152 pages with 3 groups
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=256 to nr_cpu_ids=2.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000140] sched_clock: 56 bits at 62MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.008486] Console: colour dummy device 80x25
+[    0.011903] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.012069] pid_max: default: 32768 minimum: 301
+[    0.013445] LSM: Security Framework initializing
+[    0.013588] LSM: security= is ignored because it is superseded by lsm=
+[    0.014642] SELinux:  Initializing.
+[    0.015493] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.015572] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.054672] /cpus/cpu-map: empty cluster
+[    0.064353] rcu: Hierarchical SRCU implementation.
+[    0.070097] EFI services will not be available.
+[    0.075789] smp: Bringing up secondary CPUs ...
+[    0.086322] Detected PIPT I-cache on CPU1
+[    0.088486] CPU1: Booted secondary processor 0x0000000001 [0x414fd0b1]
+[    0.102500] smp: Brought up 1 node, 2 CPUs
+[    0.102618] SMP: Total of 2 processors activated.
+[    0.102701] CPU features: detected: Privileged Access Never
+[    0.102718] CPU features: detected: LSE atomic instructions
+[    0.102729] CPU features: detected: User Access Override
+[    0.102788] CPU features: detected: 32-bit EL0 Support
+[    0.102823] CPU features: detected: Common not Private translations
+[    0.102834] CPU features: detected: Data cache clean to Point of Persistence
+[    0.102844] CPU features: detected: RAS Extension Support
+[    0.102870] CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+[    0.102893] CPU features: detected: CRC32 instructions
+[    0.102902] CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+[    0.317900] CPU: All CPU(s) started at EL1
+[    0.322581] alternatives: patching kernel code
+[    0.514901] node 0 deferred pages initialised in 92ms
+[    0.564782] devtmpfs: initialized
+[    0.596503] KASLR enabled
+[    0.602117] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.603302] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.628423] pinctrl core: initialized pinctrl subsystem
+[    0.644716] DMI not present or invalid.
+[    0.666086] NET: Registered protocol family 16
+[    0.685058] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[    0.685753] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.686512] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.686834] audit: initializing netlink subsys (disabled)
+[    0.690604] audit: type=2000 audit(0.540:1): state=initialized audit_enabled=0 res=1
+[    0.706631] thermal_sys: Registered thermal governor 'fair_share'
+[    0.706902] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.707904] thermal_sys: Registered thermal governor 'step_wise'
+[    0.707936] thermal_sys: Registered thermal governor 'user_space'
+[    0.708285] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.711097] cpuidle: using governor ladder
+[    0.711511] cpuidle: using governor menu
+[    0.715302] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.723241] ASID allocator initialised with 32768 entries
+[    0.728785] Serial: AMBA PL011 UART driver
+[    0.822885] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 47, base_baud = 0) is a PL011 rev1
+[    0.844775] printk: console [ttyAMA0] enabled
+[    0.895775] HugeTLB registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.896104] HugeTLB registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.896303] HugeTLB registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.896545] HugeTLB registered 64.0 KiB page size, pre-allocated 0 pages
+[    1.524630] ACPI: Interpreter disabled.
+[    1.527316] iommu: Default domain type: Translated
+[    1.528750] vgaarb: loaded
+[    1.531437] EDAC MC: Ver: 3.0.0
+[    1.546556] NetLabel: Initializing
+[    1.546724] NetLabel:  domain hash size = 128
+[    1.546792] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    1.547972] NetLabel:  unlabeled traffic allowed by default
+[    1.555966] clocksource: Switched to clocksource arch_sys_counter
+[    1.672030] VFS: Disk quotas dquot_6.6.0
+[    1.672435] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.675954] pnp: PnP ACPI: disabled
+[    1.730857] NET: Registered protocol family 2
+[    1.732105] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    1.740424] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    1.741051] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    1.741771] TCP bind hash table entries: 16384 (order: 6, 262144 bytes, linear)
+[    1.742379] TCP: Hash tables configured (established 16384 bind 16384)
+[    1.744787] UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.745389] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    1.748863] NET: Registered protocol family 1
+[    1.749605] NET: Registered protocol family 44
+[    1.750039] PCI: CLS 0 bytes, default 64
+[    1.757176] Trying to unpack rootfs image as initramfs...
+[    1.806150] Freeing initrd memory: 4260K
+[    1.821214] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    1.825089] kvm [1]: HYP mode not available
+[    1.838325] Initialise system trusted keyrings
+[    1.847826] Key type blacklist registered
+[    1.850693] workingset: timestamp_bits=42 max_order=19 bucket_order=0
+[    1.866377] zbud: loaded
+[    1.874311] integrity: Platform Keyring initialized
+[    1.874901] Key type asymmetric registered
+[    1.875139] Asymmetric key parser 'x509' registered
+[    1.875597] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 249)
+[    1.878548] io scheduler mq-deadline registered
+[    1.904689] pl061_gpio 9030000.pl061: PL061 GPIO chip registered
+[    1.907297] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[    1.908855] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[    1.910035] pci-host-generic 4010000000.pcie:       IO 0x003eff0000..0x003effffff -> 0x0000000000
+[    1.911264] pci-host-generic 4010000000.pcie:      MEM 0x0010000000..0x003efeffff -> 0x0010000000
+[    1.911592] pci-host-generic 4010000000.pcie:      MEM 0x8000000000..0xffffffffff -> 0x8000000000
+[    1.913576] pci-host-generic 4010000000.pcie: ECAM at [mem 0x4010000000-0x401fffffff] for [bus 00-ff]
+[    1.916079] pci-host-generic 4010000000.pcie: PCI host bridge to bus 0000:00
+[    1.916491] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    1.916823] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    1.916918] pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff]
+[    1.917013] pci_bus 0000:00: root bus resource [mem 0x8000000000-0xffffffffff]
+[    1.919508] pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000
+[    1.924651] pci 0000:00:01.0: [1af4:1000] type 00 class 0x020000
+[    1.925024] pci 0000:00:01.0: reg 0x10: [io  0x0000-0x001f]
+[    1.925441] pci 0000:00:01.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    1.925710] pci 0000:00:01.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    1.926465] pci 0000:00:02.0: [1af4:1001] type 00 class 0x010000
+[    1.927034] pci 0000:00:02.0: reg 0x10: [io  0x0000-0x007f]
+[    1.927291] pci 0000:00:02.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    1.927479] pci 0000:00:02.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    1.928217] pci 0000:00:03.0: [1af4:1001] type 00 class 0x010000
+[    1.928380] pci 0000:00:03.0: reg 0x10: [io  0x0000-0x007f]
+[    1.928466] pci 0000:00:03.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    1.928635] pci 0000:00:03.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    1.929281] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000
+[    1.929502] pci 0000:00:04.0: reg 0x10: [io  0x0000-0x007f]
+[    1.929623] pci 0000:00:04.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[    1.929722] pci 0000:00:04.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[    1.932916] pci 0000:00:01.0: BAR 4: assigned [mem 0x8000000000-0x8000003fff 64bit pref]
+[    1.933613] pci 0000:00:02.0: BAR 4: assigned [mem 0x8000004000-0x8000007fff 64bit pref]
+[    1.933800] pci 0000:00:03.0: BAR 4: assigned [mem 0x8000008000-0x800000bfff 64bit pref]
+[    1.933985] pci 0000:00:04.0: BAR 4: assigned [mem 0x800000c000-0x800000ffff 64bit pref]
+[    1.934132] pci 0000:00:01.0: BAR 1: assigned [mem 0x10000000-0x10000fff]
+[    1.934303] pci 0000:00:02.0: BAR 1: assigned [mem 0x10001000-0x10001fff]
+[    1.934404] pci 0000:00:03.0: BAR 1: assigned [mem 0x10002000-0x10002fff]
+[    1.934582] pci 0000:00:04.0: BAR 1: assigned [mem 0x10003000-0x10003fff]
+[    1.934893] pci 0000:00:02.0: BAR 0: assigned [io  0x1000-0x107f]
+[    1.935069] pci 0000:00:03.0: BAR 0: assigned [io  0x1080-0x10ff]
+[    1.935255] pci 0000:00:04.0: BAR 0: assigned [io  0x1100-0x117f]
+[    1.935350] pci 0000:00:01.0: BAR 0: assigned [io  0x1180-0x119f]
+[    1.963868] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    1.972495] Serial: AMBA driver
+[    1.973256] msm_serial: driver initialized
+[    1.976455] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    1.984387] mousedev: PS/2 mouse device common for all mice
+[    1.996312] rtc-pl031 9010000.pl031: registered as rtc0
+[    1.998243] rtc-pl031 9010000.pl031: setting system clock to 2026-12-25T17:27:37 UTC (1798219657)
+[    2.006861] ledtrig-cpu: registered to indicate activity on CPUs
+[    2.012749] NET: Registered protocol family 10
+[    2.083188] Segment Routing with IPv6
+[    2.084431] mip6: Mobile IPv6
+[    2.084699] NET: Registered protocol family 17
+[    2.086281] mpls_gso: MPLS GSO support
+[    2.091475] registered taskstats version 1
+[    2.091875] Loading compiled-in X.509 certificates
+[    2.263450] Loaded X.509 cert 'Debian Secure Boot CA: 6ccece7e4c6c0d1f6149f3dd27dfcc5cbb419ea1'
+[    2.264218] Loaded X.509 cert 'Debian Secure Boot Signer 2022 - linux: 14011249c2675ea8e5148542202005810584b25f'
+[    2.265773] zswap: loaded using pool lzo/zbud
+[    2.276749] Key type .fscrypt registered
+[    2.276986] Key type fscrypt-provisioning registered
+[    2.295027] clk: Disabling unused clocks
+[    2.302449] uart-pl011 9000000.pl011: no DMA platform data
+[    2.396754] Freeing unused kernel memory: 5440K
+[    2.500196] Checked W+X mappings: passed, no W+X pages found
+[    2.501211] Run /init as init process
+[    3.195221] virtio-pci 0000:00:01.0: enabling device (0000 -> 0003)
+[    3.211934] virtio-pci 0000:00:02.0: enabling device (0000 -> 0003)
+[    3.217135] virtio-pci 0000:00:03.0: enabling device (0000 -> 0003)
+[    3.222385] virtio-pci 0000:00:04.0: enabling device (0000 -> 0003)
+[    3.357317] virtio_blk virtio1: [vda] 6291456 512-byte logical blocks (3.22 GB/3.00 GiB)
+[    3.358065] vda: detected capacity change from 0 to 3221225472
+[    3.494628] virtio_blk virtio2: [vdb] 1048576 512-byte logical blocks (537 MB/512 MiB)
+[    3.496426] vdb: detected capacity change from 0 to 536870912
+[    3.598371] virtio_blk virtio3: [vdc] 4194304 512-byte logical blocks (2.15 GB/2.00 GiB)
+[    3.599352] vdc: detected capacity change from 0 to 2147483648
+[    4.137740] ashmem_linux: module is from the staging directory, the quality is unknown, you have been warned.
+[    4.146051] ashmem: initialized
+[    4.304673] EXT4-fs (vda): mounted filesystem without journal. Opts: noload
+[    4.350225] EXT4-fs (vdb): mounted filesystem without journal. Opts: (null)
+ro.build.version.sdk=28
+ro.product.model=X10A
+ro.product.device=mico_x10a
+ro.vendor.build.fingerprint=XiaoAiTongXue/mico_x10a/mico_x10a:9/PPR1.180610.011/114:user/release-keys
+ro.board.platform=mt8168
+vendor policy 28.0
+[    5.032368] EXT4-fs (vdc): mounted filesystem with ordered data mode. Opts: (null)
+/dev/vdc /rom/data ext4 rw,nosuid,nodev,relatime 0 0
+crw-------    1 0        0          10,  61 Dec 25 17:27 /dev/ashmem
+crw-------    1 0        0          10,  60 Dec 25 17:27 /dev/binder
+#subsys_name	hierarchy	num_cgroups	enabled
+cpuset	0	1	1
+cpu	0	1	1
+cpuacct	0	1	1
+blkio	0	1	1
+memory	0	1	1
+devices	0	1	1
+freezer	0	1	1
+net_cls	0	1	1
+perf_event	0	1	1
+net_prio	0	1	1
+hugetlb	0	1	1
+pids	0	1	1
+rdma	0	1	1
+[    5.268861] IPv6: ADDRCONF(NETDEV_CHANGE): eth0: link becomes ready
+1: lo: <LOOPBACK> mtu 65536 qdisc noop qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast qlen 1000
+    link/ether 52:54:00:12:34:56 brd ff:ff:ff:ff:ff:ff
+[    5.755399] hrtimer: interrupt took 23134096 ns
+=== Android PID 1 ===
+[    6.495067] init: init first stage started!
+[    6.500738] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    6.503114] init: First stage mount skipped (missing/incompatible fstab in device tree)
+[    6.504260] init: Skipped setting INIT_AVB_VERSION (not in recovery mode)
+[    6.506189] init: Loading SELinux policy
+[    6.652374] SELinux:  Class process2 not defined in policy.
+[    6.653093] SELinux:  Permission watch in class filesystem not defined in policy.
+[    6.653686] SELinux:  Permission watch in class file not defined in policy.
+[    6.653820] SELinux:  Permission watch_mount in class file not defined in policy.
+[    6.653949] SELinux:  Permission watch_sb in class file not defined in policy.
+[    6.654089] SELinux:  Permission watch_with_perm in class file not defined in policy.
+[    6.654220] SELinux:  Permission watch_reads in class file not defined in policy.
+[    6.654361] SELinux:  Permission watch in class dir not defined in policy.
+[    6.654854] SELinux:  Permission watch_mount in class dir not defined in policy.
+[    6.655405] SELinux:  Permission watch_sb in class dir not defined in policy.
+[    6.655557] SELinux:  Permission watch_with_perm in class dir not defined in policy.
+[    6.655853] SELinux:  Permission watch_reads in class dir not defined in policy.
+[    6.656053] SELinux:  Permission watch in class lnk_file not defined in policy.
+[    6.656227] SELinux:  Permission watch_mount in class lnk_file not defined in policy.
+[    6.656430] SELinux:  Permission watch_sb in class lnk_file not defined in policy.
+[    6.656993] SELinux:  Permission watch_with_perm in class lnk_file not defined in policy.
+[    6.657362] SELinux:  Permission watch_reads in class lnk_file not defined in policy.
+[    6.657534] SELinux:  Permission watch in class chr_file not defined in policy.
+[    6.657663] SELinux:  Permission watch_mount in class chr_file not defined in policy.
+[    6.658348] SELinux:  Permission watch_sb in class chr_file not defined in policy.
+[    6.658946] SELinux:  Permission watch_with_perm in class chr_file not defined in policy.
+[    6.659101] SELinux:  Permission watch_reads in class chr_file not defined in policy.
+[    6.659247] SELinux:  Permission watch in class blk_file not defined in policy.
+[    6.659552] SELinux:  Permission watch_mount in class blk_file not defined in policy.
+[    6.659691] SELinux:  Permission watch_sb in class blk_file not defined in policy.
+[    6.659927] SELinux:  Permission watch_with_perm in class blk_file not defined in policy.
+[    6.660345] SELinux:  Permission watch_reads in class blk_file not defined in policy.
+[    6.660875] SELinux:  Permission watch in class sock_file not defined in policy.
+[    6.661662] SELinux:  Permission watch_mount in class sock_file not defined in policy.
+[    6.661836] SELinux:  Permission watch_sb in class sock_file not defined in policy.
+[    6.661967] SELinux:  Permission watch_with_perm in class sock_file not defined in policy.
+[    6.662258] SELinux:  Permission watch_reads in class sock_file not defined in policy.
+[    6.662484] SELinux:  Permission watch in class fifo_file not defined in policy.
+[    6.663153] SELinux:  Permission watch_mount in class fifo_file not defined in policy.
+[    6.663389] SELinux:  Permission watch_sb in class fifo_file not defined in policy.
+[    6.663560] SELinux:  Permission watch_with_perm in class fifo_file not defined in policy.
+[    6.663702] SELinux:  Permission watch_reads in class fifo_file not defined in policy.
+[    6.664247] SELinux:  Permission perfmon in class capability2 not defined in policy.
+[    6.664402] SELinux:  Permission bpf in class capability2 not defined in policy.
+[    6.664553] SELinux:  Permission checkpoint_restore in class capability2 not defined in policy.
+[    6.664845] SELinux:  Permission perfmon in class cap2_userns not defined in policy.
+[    6.665089] SELinux:  Permission bpf in class cap2_userns not defined in policy.
+[    6.665220] SELinux:  Permission checkpoint_restore in class cap2_userns not defined in policy.
+[    6.665431] SELinux:  Permission name_connect in class sctp_socket not defined in policy.
+[    6.665596] SELinux:  Permission association in class sctp_socket not defined in policy.
+[    6.665898] SELinux:  Class infiniband_pkey not defined in policy.
+[    6.666006] SELinux:  Class infiniband_endport not defined in policy.
+[    6.668189] SELinux:  Class xdp_socket not defined in policy.
+[    6.668421] SELinux:  Class perf_event not defined in policy.
+[    6.668547] SELinux:  Class lockdown not defined in policy.
+[    6.668720] SELinux: the above unknown classes and permissions will be denied
+[    6.709707] SELinux:  policy capability network_peer_controls=1
+[    6.709913] SELinux:  policy capability open_perms=1
+[    6.710058] SELinux:  policy capability extended_socket_class=1
+[    6.710376] SELinux:  policy capability always_check_network=0
+[    6.711055] SELinux:  policy capability cgroup_seclabel=0
+[    6.711321] SELinux:  policy capability nnp_nosuid_transition=0
+[    6.711730] SELinux:  policy capability genfs_seclabel_symlinks=0
+[    6.711887] SELinux:  policy capability ioctl_skip_cloexec=0
+[    6.920387] audit: type=1403 audit(1798219662.420:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+[    6.929276] selinux: SELinux: Loaded policy from /vendor/etc/selinux/precompiled_sepolicy
+[    6.929276]
+[    6.942017] audit: type=1404 audit(1798219662.440:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+[    7.069446] selinux: SELinux: Loaded file_contexts
+[    7.069446]
+[    7.173903] init: init second stage started!
+[    7.783050] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    7.866721] selinux: SELinux: Loaded file_contexts
+[    7.866721]
+[    7.868829] init: Running restorecon...
+[    7.935422] selinux: SELinux:  Could not stat /dev/block: No such file or directory.
+[    7.935422]
+[    7.945947] init: waitid failed: No child processes
+[    7.951044] init: Couldn't load property file '/system/ro.prop': open() failed: No such file or directory: No such file or directory
+[    7.952286] init: Couldn't load property file '/vendor/ro.prop': open() failed: No such file or directory: No such file or directory
+[    7.963859] init: PropSet [security.perf_harden]=[1] Done
+[    7.966747] init: PropSet [dalvik.vm.image-dex2oat-Xms]=[64m] Done
+[    8.813712] audit: type=1400 audit(1798219664.312:4): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    8.816134] audit: type=1400 audit(1798219664.316:5): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    8.818344] audit: type=1400 audit(1798219664.316:6): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    8.821341] audit: type=1400 audit(1798219664.320:7): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    8.873919] ueventd: ueventd started!
+[    8.902137] selinux: SELinux: Loaded file_contexts
+[    8.902137]
+[    8.905083] ueventd: Parsing file /ueventd.rc...
+[    8.919280] ueventd: Parsing file /vendor/ueventd.rc...
+[    8.924949] ueventd: Parsing file /odm/ueventd.rc...
+[    8.925951] ueventd: Unable to read config file '/odm/ueventd.rc': open() failed: No such file or directory
+[    8.928425] ueventd: Parsing file /ueventd.unknown.rc...
+[    8.929333] ueventd: Unable to read config file '/ueventd.unknown.rc': open() failed: No such file or directory
+[    8.936236] ueventd: [libfs_mgr]fs_mgr_read_fstab_default(): failed to find device default fstab
+[    8.937641] ueventd: [libfs_mgr]fs_mgr_read_fstab_dt(): failed to read fstab from dt
+[   10.392620] cgroup: Unknown subsys name 'schedtune'
+[   10.951279] audit: type=1400 audit(1798219666.448:8): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   10.952065] audit: type=1400 audit(1798219666.452:9): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   10.952767] audit: type=1400 audit(1798219666.452:10): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   10.953337] audit: type=1400 audit(1798219666.452:11): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   11.971621] kauditd_printk_skb: 32 callbacks suppressed
+[   11.972525] audit: type=1400 audit(1798219667.468:44): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   11.993952] audit: type=1400 audit(1798219667.492:45): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.001076] audit: type=1400 audit(1798219667.492:46): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.051993] audit: type=1400 audit(1798219667.552:47): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.081265] audit: type=1400 audit(1798219667.580:48): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.083735] audit: type=1400 audit(1798219667.580:49): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.084789] audit: type=1400 audit(1798219667.584:50): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.085612] audit: type=1400 audit(1798219667.584:51): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.097944] audit: type=1400 audit(1798219667.596:52): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.099568] audit: type=1400 audit(1798219667.596:53): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.381831] init: Service 'exec 1 (/system/bin/recovery-refresh)' (pid 130) exited with status 254
+[   12.611550] logd.auditd: start
+[   12.704162] init: Command 'mkdir /data/misc/systemkeys 0700 system system' action=post-fs-data (/init.rc:438) took 58ms and succeeded
+[   12.745617] type=1400 audit(1798219668.236:64): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.769639] init: Command 'mkdir /data/misc/wifi/sockets 0770 wifi wifi' action=post-fs-data (/init.rc:440) took 51ms and succeeded
+[   13.084886] init: Command 'mkdir /data/misc/profman 0770 system shell' action=post-fs-data (/init.rc:463) took 55ms and succeeded
+[   13.456995] init: starting service 'exec 2 (/system/bin/vdc --wait cryptfs init_user0)'...
+[   13.477637] init: SVC_EXEC pid 140 (uid 0 gid 0+0 context default) started; waiting...
+[   13.555743] init: PropSet [hwservicemanager.ready]=[true] Done
+[   13.850175] init: PropSet [vold.has_adoptable]=[1] Done
+[   13.855549] init: PropSet [vold.has_quota]=[1] Done
+[   13.860635] init: PropSet [vold.has_reserved]=[0] Done
+[   13.906232] type=1400 audit(1798219668.932:72): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   13.907687] type=1400 audit(1798219669.404:83): avc: denied { dac_read_search } for pid=133 comm="Binder:133_1" capability=2 scontext=u:r:vold:s0 tcontext=u:r:vold:s0 tclass=capability permissive=0
+[   14.220630] type=1400 audit(1798219669.456:86): avc: denied { dac_read_search } for pid=133 comm="Binder:133_1" capability=2 scontext=u:r:vold:s0 tcontext=u:r:vold:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   14.222498] type=1400 audit(1798219669.716:87): avc: denied { read } for pid=131 comm="android.hardwar" name="u:object_r:default_prop:s0" dev="tmpfs" ino=66 scontext=u:r:hal_bootctl_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+[   14.922449] type=1400 audit(1798219669.716:87): avc: denied { read } for pid=131 comm="android.hardwar" name="u:object_r:default_prop:s0" dev="tmpfs" ino=66 scontext=u:r:hal_bootctl_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+[   14.924012] type=1400 audit(1798219670.420:197): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   16.215405] logd.daemon: reinit
+[   17.392337] init: Opened file '/dev/kmsg', flags 1
+[   17.436111] init: starting service 'vendor.ir-hal-2-0'...
+[   17.560782] init: starting service 'light-hal-2-0'...
+[   17.658681] init: starting service 'vendor.memtrack-hal-1-0'...
+[   17.872436] init: starting service 'neuralnetworks_hal_service_apunn'...
+[   17.924301] audit_log_lost: 18 callbacks suppressed
+[   17.971092] audit: audit_lost=216 audit_rate_limit=5 audit_backlog_limit=64
+[   17.971313] audit: rate limit exceeded
+[   18.727075] init: starting service 'neuralnetworks_hal_service_gpunn'...
+[   18.956091] audit: audit_lost=217 audit_rate_limit=5 audit_backlog_limit=64
+[   18.956402] audit: rate limit exceeded
+[   19.043959] init: starting service 'vendor.thermal-hal-1-0'...
+[   19.151975] init: starting service 'vendor.usb-hal-1-1'...
+[   19.360335] init: starting service 'vendor.wifi_hal_legacy'...
+[   19.555191] init: starting service 'keymanage-1-0'...
+[   19.963686] audit: audit_lost=231 audit_rate_limit=5 audit_backlog_limit=64
+[   19.963950] audit: rate limit exceeded
+[   21.164321] audit: audit_lost=242 audit_rate_limit=5 audit_backlog_limit=64
+[   21.164934] audit: rate limit exceeded
+[   21.824235] healthd: No battery devices found
+[   22.484310] audit: audit_lost=252 audit_rate_limit=5 audit_backlog_limit=64
+[   22.484621] audit: rate limit exceeded
+[   22.497180] init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+[   22.547703] android.hardware.health@2.0-impl: wakealarm_init: timerfd_create failed
+[   22.551294] healthd: battery none chg=
+[   22.557891] init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+[   22.787097] init: starting service 'fuelgauged'...
+[   22.902498] init: Command 'class_start core' action=boot (/init.rc:678) took 1985ms and succeeded
+[   22.980077] init: processing action (boot) from (/init.usb.rc:21)
+[   23.010933] init: PropSet [sys.usb.configfs]=[0] Done
+[   23.063627] init: Command 'setprop sys.usb.configfs 0' action=boot (/init.usb.rc:22) took 82ms and succeeded
+[   23.065450] init: processing action (persist.sys.usb.config=* && boot) from (/init.usb.rc:102)
+[   23.067104] init: PropSet [sys.usb.config]=[mtp] Done
+[   23.109596] init: processing action (boot) from (/system/etc/init/bootstat.rc:61)
+[   23.304850] type=1400 audit(1798219678.380:371): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   23.305752] type=1400 audit(1798219678.804:372): avc: denied { integrity } for pid=118 comm="init" lockdown_reason="unsigned module loading" scontext=u:r:vendor_init:s0 tcontext=u:r:vendor_init:s0 tclass=lockdown permissive=0
+[   23.534108] audit: audit_lost=256 audit_rate_limit=5 audit_backlog_limit=64
+[   23.534440] audit: rate limit exceeded
+[   23.863871] type=1400 audit(1798219678.804:372): avc: denied { integrity } for pid=118 comm="init" lockdown_reason="unsigned module loading" scontext=u:r:vendor_init:s0 tcontext=u:r:vendor_init:s0 tclass=lockdown permissive=0
+[   23.864973] type=1400 audit(1798219679.360:374): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   26.075728] audit: audit_lost=265 audit_rate_limit=5 audit_backlog_limit=64
+[   26.075966] audit: rate limit exceeded
+[   27.387104] type=1400 audit(1798219681.572:391): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   27.388045] type=1400 audit(1798219682.884:400): avc: denied { read } for pid=179 comm="boot_logo_updat" name="cmdline" dev="proc" ino=4026531982 scontext=u:r:boot_logo_updater:s0 tcontext=u:object_r:proc_cmdline:s0 tclass=file permissive=0
+[   27.555655] init: Service 'bootlogoupdater' (pid 179) exited with status 0
+[   27.915044] init: starting service 'fuelgauged'...
+[   27.943633] type=1400 audit(1798219682.904:402): avc: denied { read } for pid=179 comm="boot_logo_updat" name="cmdline" dev="proc" ino=4026531982 scontext=u:r:boot_logo_updater:s0 tcontext=u:object_r:proc_cmdline:s0 tclass=file permissive=0 duplicate messages suppressed
+[   27.973595] audit: audit_lost=273 audit_rate_limit=5 audit_backlog_limit=64
+[   27.975392] audit: rate limit exceeded
+[   27.975704] type=1400 audit(1798219683.440:403): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   28.129780] init: Service 'vendor.keymaster-3-0' (pid 193) exited with status 1
+[   28.131712] init: Sending signal 9 to service 'vendor.keymaster-3-0' (pid 193) process group...
+[   28.134071] libprocessgroup: Successfully killed process cgroup uid 1000 pid 193 in 1ms
+[   28.390879] type=1400 audit(1798219683.472:404): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   28.391634] type=1400 audit(1798219683.888:410): avc: denied { read } for pid=181 comm="surfaceflinger" name="u:object_r:persist_aee_prop:s0" dev="tmpfs" ino=258 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:persist_aee_prop:s0 tclass=file permissive=0
+[   28.726753] init: Service 'fuelgauged' (pid 194) exited with status 0
+[   28.727268] init: Sending signal 9 to service 'fuelgauged' (pid 194) process group...
+[   28.729904] type=1400 audit(1798219683.888:410): avc: denied { read } for pid=181 comm="surfaceflinger" name="u:object_r:persist_aee_prop:s0" dev="tmpfs" ino=258 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:persist_aee_prop:s0 tclass=file permissive=0
+[   28.731274] type=1400 audit(1798219684.228:411): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   28.742631] libprocessgroup: Successfully killed process cgroup uid 1000 pid 194 in 13ms
+[   28.989743] init: starting service 'vendor.ir-hal-2-0'...
+[   29.048448] audit: audit_lost=278 audit_rate_limit=5 audit_backlog_limit=64
+[   29.048776] audit: rate limit exceeded
+[   30.611750] init: Service 'vendor.ir-hal-2-0' (pid 203) exited with status 1
+[   31.185929] audit: audit_lost=281 audit_rate_limit=5 audit_backlog_limit=64
+[   31.187019] audit: rate limit exceeded
+[   32.965347] init: starting service 'fuelgauged'...
+[   32.994334] audit: audit_lost=283 audit_rate_limit=5 audit_backlog_limit=64
+[   32.994637] audit: rate limit exceeded
+[   33.832243] init: Service 'fuelgauged' (pid 219) exited with status 0
+[   33.832770] init: Sending signal 9 to service 'fuelgauged' (pid 219) process group...
+[   33.836858] libprocessgroup: Successfully killed process cgroup uid 1000 pid 219 in 3ms
+[   34.044890] init: starting service 'vendor.ir-hal-2-0'...
+[   34.067446] audit: audit_lost=285 audit_rate_limit=5 audit_backlog_limit=64
+[   34.067903] audit: rate limit exceeded
+[   34.813372] init: PropSet [service.sf.present_timestamp]=[1] Done
+[   34.837226] init: PropSet [service.bootanim.exit]=[0] Done
+[   34.865522] init: Received control message 'start' for 'bootanim' from pid: 181 (/system/bin/surfaceflinger)
+[   34.881087] init: starting service 'bootanim'...
+[   34.972246] init: Service 'vendor.ir-hal-2-0' (pid 221) exited with status 1
+[   36.851062] type=1400 audit(1798219691.712:449): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   36.852489] type=1400 audit(1798219692.348:450): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   37.048992] audit: audit_lost=289 audit_rate_limit=5 audit_backlog_limit=64
+[   37.049169] audit: rate limit exceeded
+[   37.993870] init: starting service 'fuelgauged'...
+[   38.025518] type=1400 audit(1798219693.356:454): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   38.029002] type=1400 audit(1798219693.520:455): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   38.808393] init: Service 'fuelgauged' (pid 228) exited with status 0
+[   38.809323] init: Sending signal 9 to service 'fuelgauged' (pid 228) process group...
+[   38.810059] audit: audit_lost=292 audit_rate_limit=5 audit_backlog_limit=64
+[   38.810289] audit: rate limit exceeded
+[   38.812131] libprocessgroup: Successfully killed process cgroup uid 1000 pid 228 in 2ms
+[   38.861184] type=1400 audit(1798219693.556:458): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   38.861818] type=1400 audit(1798219694.360:462): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   39.118370] init: starting service 'vendor.ir-hal-2-0'...
+[   39.215293] type=1400 audit(1798219694.360:462): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   39.220841] type=1400 audit(1798219694.712:463): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   39.653623] init: Service 'vendor.ir-hal-2-0' (pid 230) exited with status 1
+[   39.654277] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 230) process group...
+[   39.658811] libprocessgroup: Successfully killed process cgroup uid 1000 pid 230 in 2ms
+[   39.861346] audit: audit_lost=299 audit_rate_limit=5 audit_backlog_limit=64
+[   39.861554] audit: rate limit exceeded
+[   40.865488] type=1400 audit(1798219694.740:466): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   40.872734] type=1400 audit(1798219696.364:472): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   41.221434] init: starting service 'vendor.keymaster-3-0'...
+[   41.727268] init: Service 'vendor.keymaster-3-0' (pid 235) exited with status 1
+[   41.728398] audit: audit_lost=300 audit_rate_limit=5 audit_backlog_limit=64
+[   41.728621] audit: rate limit exceeded
+[   42.873871] type=1400 audit(1798219696.740:476): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   42.880370] type=1400 audit(1798219698.364:481): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   43.025132] init: starting service 'fuelgauged'...
+[   43.070038] type=1400 audit(1798219698.364:481): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   43.073515] type=1400 audit(1798219698.536:482): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   43.415115] init: Service 'fuelgauged' (pid 241) exited with status 0
+[   43.416643] init: Sending signal 9 to service 'fuelgauged' (pid 241) process group...
+[   43.417945] audit: audit_lost=304 audit_rate_limit=5 audit_backlog_limit=64
+[   43.418296] audit: rate limit exceeded
+[   43.422047] libprocessgroup: Successfully killed process cgroup uid 1000 pid 241 in 4ms
+[   43.888177] type=1400 audit(1798219698.592:485): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   43.889336] type=1400 audit(1798219699.388:489): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   43.931956] init: Untracked pid 238 exited with status 0
+[   43.941766] init: Untracked pid 240 exited with status 0
+[   43.965420] init: Service 'bootanim' (pid 224) received signal 11
+[   44.212596] init: starting service 'vendor.ir-hal-2-0'...
+[   44.218233] type=1400 audit(1798219699.388:489): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   44.219802] type=1400 audit(1798219699.716:490): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   44.426580] init: Service 'vendor.ir-hal-2-0' (pid 244) exited with status 1
+[   44.427664] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 244) process group...
+[   44.428163] audit: audit_lost=307 audit_rate_limit=5 audit_backlog_limit=64
+[   44.428300] audit: rate limit exceeded
+[   45.895322] type=1400 audit(1798219699.724:493): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   45.896352] type=1400 audit(1798219701.392:498): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   46.608506] audit: audit_lost=311 audit_rate_limit=5 audit_backlog_limit=64
+[   46.608847] audit: rate limit exceeded
+[   48.049624] init: starting service 'fuelgauged'...
+[   48.060477] type=1400 audit(1798219703.396:507): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   48.061912] type=1400 audit(1798219703.556:508): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   48.348977] init: Service 'fuelgauged' (pid 246) exited with status 0
+[   48.349516] init: Sending signal 9 to service 'fuelgauged' (pid 246) process group...
+[   48.351522] libprocessgroup: Successfully killed process cgroup uid 1000 pid 246 in 1ms
+[   48.900210] type=1400 audit(1798219703.852:514): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   48.900980] type=1400 audit(1798219704.400:515): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   49.221857] init: starting service 'vendor.ir-hal-2-0'...
+[   49.230425] type=1400 audit(1798219704.400:515): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   49.232158] type=1400 audit(1798219704.728:516): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   49.480039] init: Service 'vendor.ir-hal-2-0' (pid 248) exited with status 1
+[   49.480548] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 248) process group...
+[   49.481350] audit: audit_lost=314 audit_rate_limit=5 audit_backlog_limit=64
+[   49.481573] audit: rate limit exceeded
+[   49.483373] libprocessgroup: Successfully killed process cgroup uid 1000 pid 248 in 2ms
+[   50.906091] type=1400 audit(1798219704.980:520): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   50.906634] type=1400 audit(1798219706.404:524): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   51.249762] init: starting service 'vendor.keymaster-3-0'...
+[   51.261437] type=1400 audit(1798219706.404:524): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   51.275037] type=1400 audit(1798219706.760:525): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   51.592616] init: Service 'vendor.keymaster-3-0' (pid 249) exited with status 1
+[   51.593942] audit: audit_lost=317 audit_rate_limit=5 audit_backlog_limit=64
+[   51.594070] audit: rate limit exceeded
+[   53.072058] init: starting service 'fuelgauged'...
+[   53.080929] type=1400 audit(1798219708.408:533): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   53.083317] type=1400 audit(1798219708.580:534): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   53.463353] init: Service 'fuelgauged' (pid 250) exited with status 0
+[   53.464069] init: Sending signal 9 to service 'fuelgauged' (pid 250) process group...
+[   53.466441] libprocessgroup: Successfully killed process cgroup uid 1000 pid 250 in 1ms
+[   53.910041] type=1400 audit(1798219708.968:540): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   53.911635] type=1400 audit(1798219709.408:541): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   54.237054] init: starting service 'vendor.ir-hal-2-0'...
+[   54.244524] type=1400 audit(1798219709.408:541): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   54.245972] type=1400 audit(1798219709.744:542): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   54.564732] init: Service 'vendor.ir-hal-2-0' (pid 252) exited with status 1
+[   54.565340] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 252) process group...
+[   54.568746] audit: audit_lost=320 audit_rate_limit=5 audit_backlog_limit=64
+[   54.568985] audit: rate limit exceeded
+[   54.572094] libprocessgroup: Successfully killed process cgroup uid 1000 pid 252 in 5ms
+[   55.957904] type=1400 audit(1798219710.064:546): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   55.965121] type=1400 audit(1798219711.416:550): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   56.284823] init: starting service 'vendor.keymaster-3-0'...
+[   56.298198] type=1400 audit(1798219711.416:550): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   56.300331] type=1400 audit(1798219711.796:551): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   56.843627] init: Service 'vendor.keymaster-3-0' (pid 253) exited with status 1
+[   56.844534] audit: audit_lost=323 audit_rate_limit=5 audit_backlog_limit=64
+[   56.844704] audit: rate limit exceeded
+[   58.083100] init: starting service 'fuelgauged'...
+[   58.091284] type=1400 audit(1798219713.440:559): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   58.092376] type=1400 audit(1798219713.588:560): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   58.324710] init: Service 'fuelgauged' (pid 254) exited with status 0
+[   58.325253] init: Sending signal 9 to service 'fuelgauged' (pid 254) process group...
+[   58.327402] libprocessgroup: Successfully killed process cgroup uid 1000 pid 254 in 1ms
+[   58.939761] type=1400 audit(1798219713.828:566): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   58.940415] type=1400 audit(1798219714.440:567): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   59.249407] init: starting service 'vendor.ir-hal-2-0'...
+[   59.257744] type=1400 audit(1798219714.440:567): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   59.259377] type=1400 audit(1798219714.756:568): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   59.484328] init: Service 'vendor.ir-hal-2-0' (pid 256) exited with status 1
+[   59.484889] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 256) process group...
+[   59.485456] audit: audit_lost=326 audit_rate_limit=5 audit_backlog_limit=64
+[   59.485625] audit: rate limit exceeded
+[   59.487023] libprocessgroup: Successfully killed process cgroup uid 1000 pid 256 in 1ms
+[   60.941815] type=1400 audit(1798219714.984:572): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   60.942408] type=1400 audit(1798219716.440:576): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   61.301374] init: starting service 'vendor.keymaster-3-0'...
+[   61.311898] type=1400 audit(1798219716.440:576): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   61.313912] type=1400 audit(1798219716.812:577): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   61.606562] init: Service 'vendor.keymaster-3-0' (pid 257) exited with status 1
+[   61.607607] audit: audit_lost=329 audit_rate_limit=5 audit_backlog_limit=64
+[   61.607756] audit: rate limit exceeded
+[   63.094270] init: starting service 'fuelgauged'...
+[   63.101393] type=1400 audit(1798219718.444:585): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   63.102821] type=1400 audit(1798219718.600:586): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   63.385172] init: Service 'fuelgauged' (pid 258) exited with status 0
+[   63.387339] init: Sending signal 9 to service 'fuelgauged' (pid 258) process group...
+[   63.388025] audit: audit_lost=333 audit_rate_limit=5 audit_backlog_limit=64
+[   63.388188] audit: rate limit exceeded
+[   63.389951] libprocessgroup: Successfully killed process cgroup uid 1000 pid 258 in 2ms
+[   63.948900] type=1400 audit(1798219718.608:589): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   63.949472] type=1400 audit(1798219719.448:593): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   64.260152] init: starting service 'vendor.ir-hal-2-0'...
+[   64.266172] type=1400 audit(1798219719.448:593): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   64.267851] type=1400 audit(1798219719.764:594): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   64.533644] init: Service 'vendor.ir-hal-2-0' (pid 260) exited with status 1
+[   64.534136] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 260) process group...
+[   64.535452] audit: audit_lost=336 audit_rate_limit=5 audit_backlog_limit=64
+[   64.535724] audit: rate limit exceeded
+[   64.537394] libprocessgroup: Successfully killed process cgroup uid 1000 pid 260 in 2ms
+[   65.951194] type=1400 audit(1798219719.772:597): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   65.951929] type=1400 audit(1798219721.448:602): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   66.314659] init: starting service 'vendor.keymaster-3-0'...
+[   66.324824] type=1400 audit(1798219721.448:602): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   66.325798] type=1400 audit(1798219721.824:603): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   66.822999] init: Service 'vendor.keymaster-3-0' (pid 261) exited with status 1
+[   66.825838] audit: audit_lost=340 audit_rate_limit=5 audit_backlog_limit=64
+[   66.826175] audit: rate limit exceeded
+[   68.111242] init: starting service 'fuelgauged'...
+[   68.121492] type=1400 audit(1798219723.452:611): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   68.123173] type=1400 audit(1798219723.620:612): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   68.499226] init: Service 'fuelgauged' (pid 262) exited with status 0
+[   68.499699] init: Sending signal 9 to service 'fuelgauged' (pid 262) process group...
+[   68.502238] libprocessgroup: Successfully killed process cgroup uid 1000 pid 262 in 1ms
+[   68.961570] type=1400 audit(1798219724.004:618): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   68.962639] type=1400 audit(1798219724.456:619): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   69.269182] init: starting service 'vendor.ir-hal-2-0'...
+[   69.279519] type=1400 audit(1798219724.456:619): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   69.280444] type=1400 audit(1798219724.776:620): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   69.597712] init: Service 'vendor.ir-hal-2-0' (pid 264) exited with status 1
+[   69.599100] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 264) process group...
+[   69.600382] audit: audit_lost=343 audit_rate_limit=5 audit_backlog_limit=64
+[   69.600745] audit: rate limit exceeded
+[   69.602976] libprocessgroup: Successfully killed process cgroup uid 1000 pid 264 in 2ms
+[   70.967542] type=1400 audit(1798219725.100:624): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   70.968518] type=1400 audit(1798219726.460:628): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   71.334423] init: starting service 'vendor.keymaster-3-0'...
+[   71.350182] type=1400 audit(1798219726.460:628): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   71.355417] type=1400 audit(1798219726.848:629): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   71.883257] init: Service 'vendor.keymaster-3-0' (pid 265) exited with status 1
+[   71.893608] audit: audit_lost=346 audit_rate_limit=5 audit_backlog_limit=64
+[   71.894275] audit: rate limit exceeded
+[   73.125828] init: starting service 'fuelgauged'...
+[   73.134852] type=1400 audit(1798219728.464:637): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   73.136043] type=1400 audit(1798219728.632:638): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   73.416408] init: Service 'fuelgauged' (pid 266) exited with status 0
+[   73.417418] init: Sending signal 9 to service 'fuelgauged' (pid 266) process group...
+[   73.420587] libprocessgroup: Successfully killed process cgroup uid 1000 pid 266 in 2ms
+[   73.969096] type=1400 audit(1798219728.920:644): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   73.969997] type=1400 audit(1798219729.468:645): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   74.281943] init: starting service 'vendor.ir-hal-2-0'...
+[   74.288903] type=1400 audit(1798219729.468:645): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   74.289942] type=1400 audit(1798219729.788:646): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   74.562419] init: Service 'vendor.ir-hal-2-0' (pid 268) exited with status 1
+[   74.563599] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 268) process group...
+[   74.564628] audit: audit_lost=349 audit_rate_limit=5 audit_backlog_limit=64
+[   74.564827] audit: rate limit exceeded
+[   74.566732] libprocessgroup: Successfully killed process cgroup uid 1000 pid 268 in 2ms
+[   75.977581] type=1400 audit(1798219730.064:650): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   75.978830] type=1400 audit(1798219731.472:654): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   76.356277] init: starting service 'vendor.keymaster-3-0'...
+[   76.373951] type=1400 audit(1798219731.472:654): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   76.375966] type=1400 audit(1798219731.872:655): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   76.793497] init: Service 'vendor.keymaster-3-0' (pid 269) exited with status 1
+[   76.794974] audit: audit_lost=352 audit_rate_limit=5 audit_backlog_limit=64
+[   76.795204] audit: rate limit exceeded
+[   78.141799] init: starting service 'fuelgauged'...
+[   78.151893] type=1400 audit(1798219733.476:663): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   78.153542] type=1400 audit(1798219733.648:664): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   78.585948] init: Service 'fuelgauged' (pid 270) exited with status 0
+[   78.586964] init: Sending signal 9 to service 'fuelgauged' (pid 270) process group...
+[   78.589120] libprocessgroup: Successfully killed process cgroup uid 1000 pid 270 in 1ms
+[   78.981840] type=1400 audit(1798219734.088:670): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   78.983365] type=1400 audit(1798219734.480:671): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   79.295270] init: starting service 'vendor.ir-hal-2-0'...
+[   79.306470] type=1400 audit(1798219734.480:671): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   79.308089] type=1400 audit(1798219734.804:672): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   79.627397] init: Service 'vendor.ir-hal-2-0' (pid 272) exited with status 1
+[   79.628029] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 272) process group...
+[   79.628882] audit: audit_lost=355 audit_rate_limit=5 audit_backlog_limit=64
+[   79.629075] audit: rate limit exceeded
+[   79.630833] libprocessgroup: Successfully killed process cgroup uid 1000 pid 272 in 2ms
+[   81.004376] type=1400 audit(1798219735.128:676): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   81.011715] type=1400 audit(1798219736.492:680): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   81.391183] init: starting service 'vendor.keymaster-3-0'...
+[   81.427793] type=1400 audit(1798219736.492:680): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   81.430669] type=1400 audit(1798219736.924:681): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   82.629492] init: Service 'vendor.keymaster-3-0' (pid 273) exited with status 1
+[   83.155708] init: starting service 'fuelgauged'...
+[   83.171175] type=1400 audit(1798219738.508:689): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   83.172274] type=1400 audit(1798219738.668:690): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   83.470070] init: Service 'fuelgauged' (pid 274) exited with status 0
+[   83.471905] init: Sending signal 9 to service 'fuelgauged' (pid 274) process group...
+[   83.472727] audit: audit_lost=358 audit_rate_limit=5 audit_backlog_limit=64
+[   83.472998] audit: rate limit exceeded
+[   83.475409] libprocessgroup: Successfully killed process cgroup uid 1000 pid 274 in 3ms
+[   84.309920] init: starting service 'vendor.ir-hal-2-0'...
+[   84.698823] init: Service 'vendor.ir-hal-2-0' (pid 276) exited with status 1
+[   84.701793] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 276) process group...
+[   84.702968] audit: audit_lost=361 audit_rate_limit=5 audit_backlog_limit=64
+[   84.703336] audit: rate limit exceeded
+[   84.706042] libprocessgroup: Successfully killed process cgroup uid 1000 pid 276 in 3ms
+[   86.018212] type=1400 audit(1798219740.196:702): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   86.019169] type=1400 audit(1798219741.516:706): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   86.429082] init: starting service 'vendor.keymaster-3-0'...
+[   86.437165] type=1400 audit(1798219741.516:706): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   86.438284] type=1400 audit(1798219741.936:707): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   86.941547] init: Service 'vendor.keymaster-3-0' (pid 277) exited with status 1
+[   86.948302] audit: audit_lost=364 audit_rate_limit=5 audit_backlog_limit=64
+[   86.949636] audit: rate limit exceeded
+[   88.022942] type=1400 audit(1798219741.944:710): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   88.023870] type=1400 audit(1798219743.520:715): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   88.185058] init: starting service 'fuelgauged'...
+[   88.229405] type=1400 audit(1798219743.520:715): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   88.241865] type=1400 audit(1798219743.724:716): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   88.640199] init: Service 'fuelgauged' (pid 278) exited with status 0
+[   88.640849] init: Sending signal 9 to service 'fuelgauged' (pid 278) process group...
+[   88.641647] audit: audit_lost=368 audit_rate_limit=5 audit_backlog_limit=64
+[   88.641839] audit: rate limit exceeded
+[   88.643974] libprocessgroup: Successfully killed process cgroup uid 1000 pid 278 in 2ms
+[   89.025752] type=1400 audit(1798219743.744:719): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   89.027324] type=1400 audit(1798219744.524:723): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   89.336319] init: starting service 'vendor.ir-hal-2-0'...
+[   89.372110] type=1400 audit(1798219744.524:723): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   89.377148] type=1400 audit(1798219744.868:724): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   90.028453] type=1400 audit(1798219744.924:727): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   90.029045] type=1400 audit(1798219745.528:728): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   90.113866] init: Service 'vendor.ir-hal-2-0' (pid 280) exited with status 1
+[   90.114574] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 280) process group...
+[   90.119095] libprocessgroup: Successfully killed process cgroup uid 1000 pid 280 in 1ms
+[   90.119962] type=1400 audit(1798219745.528:728): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   90.120851] type=1400 audit(1798219745.616:729): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   91.447262] init: starting service 'vendor.keymaster-3-0'...
+[   92.484010] init: Service 'vendor.keymaster-3-0' (pid 281) exited with status 1
+[   93.245692] init: starting service 'fuelgauged'...
+[   93.256746] type=1400 audit(1798219748.552:741): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   93.258951] type=1400 audit(1798219748.756:742): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   93.261340] audit: audit_lost=371 audit_rate_limit=5 audit_backlog_limit=64
+[   93.261730] audit: rate limit exceeded
+[   93.835031] init: Service 'fuelgauged' (pid 282) exited with status 0
+[   93.835747] init: Sending signal 9 to service 'fuelgauged' (pid 282) process group...
+[   93.838526] libprocessgroup: Successfully killed process cgroup uid 1000 pid 282 in 1ms
+[   94.054392] type=1400 audit(1798219749.340:748): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   94.055169] type=1400 audit(1798219749.552:749): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   94.373922] init: starting service 'vendor.ir-hal-2-0'...
+[   94.384658] type=1400 audit(1798219749.552:749): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   94.385752] type=1400 audit(1798219749.880:750): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   94.388747] audit: audit_lost=374 audit_rate_limit=5 audit_backlog_limit=64
+[   94.388978] audit: rate limit exceeded
+[   95.057422] type=1400 audit(1798219749.880:750): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   95.059556] type=1400 audit(1798219750.556:754): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   95.144136] init: Service 'vendor.ir-hal-2-0' (pid 284) exited with status 1
+[   95.144989] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 284) process group...
+[   95.147778] type=1400 audit(1798219750.556:754): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   95.148202] libprocessgroup: Successfully killed process cgroup uid 1000 pid 284 in 2ms
+[   95.148901] type=1400 audit(1798219750.644:755): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   96.481700] init: starting service 'vendor.keymaster-3-0'...
+[   97.642414] init: Service 'vendor.keymaster-3-0' (pid 285) exited with status 1
+[   98.264334] init: starting service 'fuelgauged'...
+[   98.282264] type=1400 audit(1798219753.564:767): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   98.285141] type=1400 audit(1798219753.780:768): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   98.290558] audit: audit_lost=377 audit_rate_limit=5 audit_backlog_limit=64
+[   98.291114] audit: rate limit exceeded
+[   98.812998] init: Service 'fuelgauged' (pid 292) exited with status 0
+[   98.814048] init: Sending signal 9 to service 'fuelgauged' (pid 292) process group...
+[   98.820229] libprocessgroup: Successfully killed process cgroup uid 1000 pid 292 in 4ms
+[   99.066968] type=1400 audit(1798219754.320:774): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   99.068068] type=1400 audit(1798219754.564:775): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   99.205022] init: Untracked pid 289 exited with status 0
+[   99.218526] binder_linux: release 154:205 transaction 412 in, still active
+[   99.219711] binder_linux: send failed reply for transaction 412 to 178:178
+[   99.219775] init: Untracked pid 291 exited with status 0
+[   99.233168] init: Service 'vendor.audio-hal-4-0' (pid 154) received signal 11
+[   99.245337] binder_linux: undelivered death notification, 00000000ee8b3380
+[   99.247770] init: Service 'audioserver' (pid 178) exited with status 1
+[   99.248060] init: Sending signal 9 to service 'audioserver' (pid 178) process group...
+[   99.249269] type=1400 audit(1798219754.564:775): avc: denied { watch watch_reads } for pid=154 comm="HwBinder:154_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[   99.250266] type=1400 audit(1798219754.748:776): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   99.250481] libprocessgroup: Successfully killed process cgroup uid 1041 pid 178 in 2ms
+[   99.292888] audit: audit_lost=386 audit_rate_limit=5 audit_backlog_limit=64
+[   99.293225] audit: rate limit exceeded
+[  103.286146] init: starting service 'fuelgauged'...
+[  103.739528] init: Service 'fuelgauged' (pid 308) exited with status 0
+[  103.740267] init: Sending signal 9 to service 'fuelgauged' (pid 308) process group...
+[  103.742950] audit: audit_lost=394 audit_rate_limit=5 audit_backlog_limit=64
+[  103.743294] audit: rate limit exceeded
+[  103.745323] libprocessgroup: Successfully killed process cgroup uid 1000 pid 308 in 4ms
+[  104.400998] init: starting service 'vendor.ir-hal-2-0'...
+[  104.752634] init: Service 'vendor.ir-hal-2-0' (pid 311) exited with status 1
+[  104.754033] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 311) process group...
+[  104.755208] audit: audit_lost=397 audit_rate_limit=5 audit_backlog_limit=64
+[  104.755641] audit: rate limit exceeded
+[  104.757793] libprocessgroup: Successfully killed process cgroup uid 1000 pid 311 in 3ms
+[  106.173565] type=1400 audit(1798219760.256:813): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  106.174535] type=1400 audit(1798219761.672:817): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  106.538237] init: starting service 'vendor.keymaster-3-0'...
+[  106.547394] type=1400 audit(1798219761.672:817): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  106.550568] type=1400 audit(1798219762.044:818): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  106.958283] init: Service 'vendor.keymaster-3-0' (pid 312) exited with status 1
+[  106.960014] audit: audit_lost=400 audit_rate_limit=5 audit_backlog_limit=64
+[  106.960266] audit: rate limit exceeded
+[  107.176609] type=1400 audit(1798219762.056:821): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  107.178311] type=1400 audit(1798219762.672:825): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  108.317554] init: starting service 'fuelgauged'...
+[  108.350480] type=1400 audit(1798219763.676:826): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  108.353628] type=1400 audit(1798219763.836:827): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  109.197256] type=1400 audit(1798219763.892:830): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  109.199849] type=1400 audit(1798219764.692:831): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  109.294196] init: Service 'fuelgauged' (pid 313) exited with status 0
+[  109.296138] init: Sending signal 9 to service 'fuelgauged' (pid 313) process group...
+[  109.309971] libprocessgroup: Successfully killed process cgroup uid 1000 pid 313 in 12ms
+[  109.424750] init: starting service 'vendor.ir-hal-2-0'...
+[  110.005148] init: Service 'vendor.ir-hal-2-0' (pid 315) exited with status 1
+[  110.005763] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 315) process group...
+[  110.006841] audit: audit_lost=403 audit_rate_limit=5 audit_backlog_limit=64
+[  110.009744] audit: rate limit exceeded
+[  110.011976] libprocessgroup: Successfully killed process cgroup uid 1000 pid 315 in 5ms
+[  111.195024] type=1400 audit(1798219765.504:839): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  111.195645] type=1400 audit(1798219766.692:843): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  111.552560] init: starting service 'vendor.keymaster-3-0'...
+[  111.562397] type=1400 audit(1798219766.692:843): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  111.567376] type=1400 audit(1798219767.060:844): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  111.980234] init: Service 'vendor.keymaster-3-0' (pid 316) exited with status 1
+[  111.981492] audit: audit_lost=406 audit_rate_limit=5 audit_backlog_limit=64
+[  111.981783] audit: rate limit exceeded
+[  112.197062] type=1400 audit(1798219767.076:847): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  112.198652] type=1400 audit(1798219767.696:851): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  113.342172] init: starting service 'fuelgauged'...
+[  113.353163] type=1400 audit(1798219768.696:852): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  113.355041] type=1400 audit(1798219768.852:853): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  113.659085] init: Service 'fuelgauged' (pid 317) exited with status 0
+[  113.659829] init: Sending signal 9 to service 'fuelgauged' (pid 317) process group...
+[  113.662969] libprocessgroup: Successfully killed process cgroup uid 1000 pid 317 in 2ms
+[  114.203672] type=1400 audit(1798219769.164:859): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  114.204630] type=1400 audit(1798219769.700:860): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  114.442576] init: starting service 'vendor.ir-hal-2-0'...
+[  114.892928] init: Service 'vendor.ir-hal-2-0' (pid 319) exited with status 1
+[  114.894124] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 319) process group...
+[  114.899310] audit: audit_lost=409 audit_rate_limit=5 audit_backlog_limit=64
+[  114.899597] audit: rate limit exceeded
+[  114.902096] libprocessgroup: Successfully killed process cgroup uid 1000 pid 319 in 7ms
+[  116.208650] type=1400 audit(1798219770.396:865): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  116.209811] type=1400 audit(1798219771.704:869): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  116.568309] init: starting service 'vendor.keymaster-3-0'...
+[  116.582322] type=1400 audit(1798219771.704:869): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  116.584118] type=1400 audit(1798219772.080:870): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  117.207267] audit: audit_lost=412 audit_rate_limit=5 audit_backlog_limit=64
+[  117.207729] audit: rate limit exceeded
+[  117.245143] init: Service 'vendor.keymaster-3-0' (pid 320) exited with status 1
+[  118.214487] type=1400 audit(1798219772.752:877): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  118.216567] type=1400 audit(1798219773.712:878): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  118.359446] init: starting service 'fuelgauged'...
+[  118.372961] type=1400 audit(1798219773.712:878): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  118.376491] type=1400 audit(1798219773.872:879): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  118.832635] init: Service 'fuelgauged' (pid 321) exited with status 0
+[  118.834398] init: Sending signal 9 to service 'fuelgauged' (pid 321) process group...
+[  118.842144] libprocessgroup: Successfully killed process cgroup uid 1000 pid 321 in 2ms
+[  118.849175] audit: audit_lost=413 audit_rate_limit=5 audit_backlog_limit=64
+[  118.849582] audit: rate limit exceeded
+[  119.459209] init: starting service 'vendor.ir-hal-2-0'...
+[  120.037160] init: Service 'vendor.ir-hal-2-0' (pid 323) exited with status 1
+[  120.039191] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 323) process group...
+[  120.040240] audit: audit_lost=415 audit_rate_limit=5 audit_backlog_limit=64
+[  120.040512] audit: rate limit exceeded
+[  120.043885] libprocessgroup: Successfully killed process cgroup uid 1000 pid 323 in 3ms
+[  121.222774] type=1400 audit(1798219775.540:891): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  121.228547] type=1400 audit(1798219776.716:895): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  121.589564] init: starting service 'vendor.keymaster-3-0'...
+[  121.617656] type=1400 audit(1798219776.716:895): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  121.619170] type=1400 audit(1798219777.104:896): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  122.204828] init: Service 'vendor.keymaster-3-0' (pid 324) exited with status 1
+[  122.206963] audit: audit_lost=418 audit_rate_limit=5 audit_backlog_limit=64
+[  122.207232] audit: rate limit exceeded
+[  122.224171] type=1400 audit(1798219777.128:899): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  122.224876] type=1400 audit(1798219777.720:903): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  123.400511] init: starting service 'fuelgauged'...
+[  123.453203] type=1400 audit(1798219778.732:904): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  123.460297] type=1400 audit(1798219778.932:905): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  124.128678] init: Service 'fuelgauged' (pid 325) exited with status 0
+[  124.129250] init: Sending signal 9 to service 'fuelgauged' (pid 325) process group...
+[  124.132245] libprocessgroup: Successfully killed process cgroup uid 1000 pid 325 in 2ms
+[  124.235469] type=1400 audit(1798219779.632:911): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  124.236820] type=1400 audit(1798219779.732:912): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  124.473573] init: starting service 'vendor.ir-hal-2-0'...
+[  124.858397] init: Service 'vendor.ir-hal-2-0' (pid 327) exited with status 1
+[  124.859688] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 327) process group...
+[  124.860860] audit: audit_lost=421 audit_rate_limit=5 audit_backlog_limit=64
+[  124.861125] audit: rate limit exceeded
+[  124.863841] libprocessgroup: Successfully killed process cgroup uid 1000 pid 327 in 3ms
+[  126.244122] type=1400 audit(1798219780.360:917): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  126.246436] type=1400 audit(1798219781.740:921): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  126.621454] init: starting service 'vendor.keymaster-3-0'...
+[  126.637656] type=1400 audit(1798219781.740:921): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  126.638955] type=1400 audit(1798219782.136:922): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  127.241879] audit: audit_lost=424 audit_rate_limit=5 audit_backlog_limit=64
+[  127.243376] audit: rate limit exceeded
+[  127.410256] init: Service 'vendor.keymaster-3-0' (pid 328) exited with status 1
+[  128.250298] type=1400 audit(1798219782.916:929): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  128.254520] type=1400 audit(1798219783.748:930): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  128.429662] init: starting service 'fuelgauged'...
+[  128.440775] type=1400 audit(1798219783.748:930): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  128.442010] type=1400 audit(1798219783.940:931): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  128.761891] init: Service 'fuelgauged' (pid 329) exited with status 0
+[  128.762417] init: Sending signal 9 to service 'fuelgauged' (pid 329) process group...
+[  128.765398] libprocessgroup: Successfully killed process cgroup uid 1000 pid 329 in 1ms
+[  128.766195] audit: audit_lost=425 audit_rate_limit=5 audit_backlog_limit=64
+[  128.766342] audit: rate limit exceeded
+[  129.489048] init: starting service 'vendor.ir-hal-2-0'...
+[  130.050404] init: Service 'vendor.ir-hal-2-0' (pid 331) exited with status 1
+[  130.052054] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 331) process group...
+[  130.053482] audit: audit_lost=427 audit_rate_limit=5 audit_backlog_limit=64
+[  130.053765] audit: rate limit exceeded
+[  130.055956] libprocessgroup: Successfully killed process cgroup uid 1000 pid 331 in 3ms
+[  131.257967] type=1400 audit(1798219785.552:943): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  131.259765] type=1400 audit(1798219786.756:947): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  131.649968] init: starting service 'vendor.keymaster-3-0'...
+[  131.662400] type=1400 audit(1798219786.756:947): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  131.663825] type=1400 audit(1798219787.156:948): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  132.265635] type=1400 audit(1798219787.180:951): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  132.267399] type=1400 audit(1798219787.760:952): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  132.423187] init: Service 'vendor.keymaster-3-0' (pid 332) exited with status 1
+[  132.430913] type=1400 audit(1798219787.760:952): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  132.432147] type=1400 audit(1798219787.924:953): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  133.267347] type=1400 audit(1798219787.928:955): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  133.269358] type=1400 audit(1798219788.764:956): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  133.443909] init: starting service 'fuelgauged'...
+[  134.000627] init: Service 'fuelgauged' (pid 333) exited with status 0
+[  134.006403] init: Sending signal 9 to service 'fuelgauged' (pid 333) process group...
+[  134.012852] audit: audit_lost=430 audit_rate_limit=5 audit_backlog_limit=64
+[  134.013441] audit: rate limit exceeded
+[  134.016864] libprocessgroup: Successfully killed process cgroup uid 1000 pid 333 in 7ms
+[  134.508108] init: starting service 'vendor.ir-hal-2-0'...
+[  135.135713] init: Service 'vendor.ir-hal-2-0' (pid 335) exited with status 1
+[  135.146776] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 335) process group...
+[  135.165081] audit: audit_lost=433 audit_rate_limit=5 audit_backlog_limit=64
+[  135.167259] audit: rate limit exceeded
+[  135.172839] libprocessgroup: Successfully killed process cgroup uid 1000 pid 335 in 8ms
+[  136.287552] type=1400 audit(1798219790.664:969): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  136.288492] type=1400 audit(1798219791.780:973): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  136.677588] init: starting service 'vendor.keymaster-3-0'...
+[  136.703287] type=1400 audit(1798219791.780:973): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  136.724598] type=1400 audit(1798219792.196:974): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  137.291013] type=1400 audit(1798219792.232:977): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  137.293886] type=1400 audit(1798219792.788:978): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  137.416234] init: Service 'vendor.keymaster-3-0' (pid 336) exited with status 1
+[  137.421953] type=1400 audit(1798219792.788:978): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  137.423758] type=1400 audit(1798219792.916:979): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  138.300775] type=1400 audit(1798219792.920:981): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  138.302974] type=1400 audit(1798219793.800:982): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  138.473261] init: starting service 'fuelgauged'...
+[  139.029163] init: Service 'fuelgauged' (pid 337) exited with status 0
+[  139.030448] init: Sending signal 9 to service 'fuelgauged' (pid 337) process group...
+[  139.033510] audit: audit_lost=436 audit_rate_limit=5 audit_backlog_limit=64
+[  139.033693] audit: rate limit exceeded
+[  139.039360] libprocessgroup: Successfully killed process cgroup uid 1000 pid 337 in 6ms
+[  139.537141] init: starting service 'vendor.ir-hal-2-0'...
+[  140.236523] init: Service 'vendor.ir-hal-2-0' (pid 339) exited with status 1
+[  140.241685] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 339) process group...
+[  140.245234] audit: audit_lost=439 audit_rate_limit=5 audit_backlog_limit=64
+[  140.247897] audit: rate limit exceeded
+[  140.252359] libprocessgroup: Successfully killed process cgroup uid 1000 pid 339 in 9ms
+[  141.313180] type=1400 audit(1798219795.744:995): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  141.316635] type=1400 audit(1798219796.812:999): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  141.716118] init: starting service 'vendor.keymaster-3-0'...
+[  141.738120] type=1400 audit(1798219796.812:999): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  141.740203] type=1400 audit(1798219797.236:1000): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  142.313808] audit: audit_lost=442 audit_rate_limit=5 audit_backlog_limit=64
+[  142.320248] audit: rate limit exceeded
+[  142.597401] init: Service 'vendor.keymaster-3-0' (pid 340) exited with status 1
+[  143.334327] type=1400 audit(1798219798.116:1007): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  143.335699] type=1400 audit(1798219798.828:1008): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  143.491040] init: starting service 'fuelgauged'...
+[  143.511698] type=1400 audit(1798219798.828:1008): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  143.519215] type=1400 audit(1798219799.008:1009): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  143.524965] audit: audit_lost=443 audit_rate_limit=5 audit_backlog_limit=64
+[  143.525223] audit: rate limit exceeded
+[  143.884278] init: Service 'fuelgauged' (pid 341) exited with status 0
+[  143.885241] init: Sending signal 9 to service 'fuelgauged' (pid 341) process group...
+[  143.888415] libprocessgroup: Successfully killed process cgroup uid 1000 pid 341 in 2ms
+[  144.341632] type=1400 audit(1798219799.388:1015): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  144.343204] type=1400 audit(1798219799.840:1016): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  144.566842] init: starting service 'vendor.ir-hal-2-0'...
+[  144.584140] audit: audit_lost=446 audit_rate_limit=5 audit_backlog_limit=64
+[  144.584852] audit: rate limit exceeded
+[  145.048891] init: Service 'vendor.ir-hal-2-0' (pid 343) exited with status 1
+[  145.049779] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 343) process group...
+[  145.051810] libprocessgroup: Successfully killed process cgroup uid 1000 pid 343 in 1ms
+[  146.748250] init: starting service 'vendor.keymaster-3-0'...
+[  146.773390] type=1400 audit(1798219801.844:1025): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  146.776021] type=1400 audit(1798219802.272:1026): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  147.350131] type=1400 audit(1798219802.300:1029): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  147.350991] type=1400 audit(1798219802.848:1030): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  147.563450] init: Service 'vendor.keymaster-3-0' (pid 344) exited with status 1
+[  147.565230] audit: audit_lost=449 audit_rate_limit=5 audit_backlog_limit=64
+[  147.565885] audit: rate limit exceeded
+[  148.534179] init: starting service 'fuelgauged'...
+[  148.551378] type=1400 audit(1798219803.852:1034): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  148.553178] type=1400 audit(1798219804.048:1035): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  149.075863] init: Service 'fuelgauged' (pid 345) exited with status 0
+[  149.076524] init: Sending signal 9 to service 'fuelgauged' (pid 345) process group...
+[  149.078287] audit: audit_lost=452 audit_rate_limit=5 audit_backlog_limit=64
+[  149.078478] audit: rate limit exceeded
+[  149.080711] libprocessgroup: Successfully killed process cgroup uid 1000 pid 345 in 2ms
+[  149.583823] init: starting service 'vendor.ir-hal-2-0'...
+[  150.067982] init: Service 'vendor.ir-hal-2-0' (pid 347) exited with status 1
+[  150.068409] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 347) process group...
+[  150.073058] libprocessgroup: Successfully killed process cgroup uid 1000 pid 347 in 4ms
+[  150.356820] audit: audit_lost=458 audit_rate_limit=5 audit_backlog_limit=64
+[  150.357044] audit: rate limit exceeded
+[  151.366559] type=1400 audit(1798219805.564:1047): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  151.369762] type=1400 audit(1798219806.860:1051): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  151.790509] init: starting service 'vendor.keymaster-3-0'...
+[  151.813477] type=1400 audit(1798219806.860:1051): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  151.816301] type=1400 audit(1798219807.308:1052): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  152.367295] type=1400 audit(1798219807.320:1055): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  152.367937] type=1400 audit(1798219807.868:1056): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  152.729269] init: Service 'vendor.keymaster-3-0' (pid 348) exited with status 1
+[  152.745932] type=1400 audit(1798219807.868:1056): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  152.748745] type=1400 audit(1798219808.236:1057): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  153.371072] type=1400 audit(1798219808.236:1059): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  153.382302] type=1400 audit(1798219808.868:1060): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  153.603498] init: starting service 'fuelgauged'...
+[  153.675802] type=1400 audit(1798219808.868:1060): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  153.685428] type=1400 audit(1798219809.140:1061): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  154.335871] init: Service 'fuelgauged' (pid 349) exited with status 0
+[  154.336712] init: Sending signal 9 to service 'fuelgauged' (pid 349) process group...
+[  154.338366] audit: audit_lost=459 audit_rate_limit=5 audit_backlog_limit=64
+[  154.338786] audit: rate limit exceeded
+[  154.340680] libprocessgroup: Successfully killed process cgroup uid 1000 pid 349 in 3ms
+[  154.610473] init: starting service 'vendor.ir-hal-2-0'...
+[  155.423605] init: Service 'vendor.ir-hal-2-0' (pid 351) exited with status 1
+[  155.425132] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 351) process group...
+[  155.429330] libprocessgroup: Successfully killed process cgroup uid 1000 pid 351 in 2ms
+[  155.430429] audit: audit_lost=464 audit_rate_limit=5 audit_backlog_limit=64
+[  155.430687] audit: rate limit exceeded
+[  156.847549] init: starting service 'vendor.keymaster-3-0'...
+[  156.881997] type=1400 audit(1798219811.896:1077): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  156.887398] type=1400 audit(1798219812.372:1078): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  157.405822] type=1400 audit(1798219812.396:1081): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  157.416228] type=1400 audit(1798219812.900:1082): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  157.664901] init: Service 'vendor.keymaster-3-0' (pid 352) exited with status 1
+[  157.679558] type=1400 audit(1798219812.900:1082): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  157.681964] type=1400 audit(1798219813.172:1083): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  158.436826] type=1400 audit(1798219813.196:1085): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  158.437743] type=1400 audit(1798219813.908:1086): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  158.653403] init: starting service 'fuelgauged'...
+[  158.724057] type=1400 audit(1798219813.908:1086): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  158.736247] type=1400 audit(1798219814.220:1087): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  159.657746] init: starting service 'vendor.ir-hal-2-0'...
+[  159.663736] audit: audit_lost=465 audit_rate_limit=5 audit_backlog_limit=64
+[  159.663940] audit: rate limit exceeded
+[  159.764930] init: Service 'fuelgauged' (pid 353) exited with status 0
+[  159.765757] init: Sending signal 9 to service 'fuelgauged' (pid 353) process group...
+[  159.772250] libprocessgroup: Successfully killed process cgroup uid 1000 pid 353 in 5ms
+[  160.163048] init: Service 'vendor.ir-hal-2-0' (pid 354) exited with status 1
+[  160.163654] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 354) process group...
+[  160.165330] libprocessgroup: Successfully killed process cgroup uid 1000 pid 354 in 1ms
+[  161.900521] init: starting service 'vendor.keymaster-3-0'...
+[  161.916044] type=1400 audit(1798219817.012:1103): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  161.918758] type=1400 audit(1798219817.412:1104): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  162.397135] init: Service 'vendor.keymaster-3-0' (pid 356) exited with status 1
+[  162.399240] audit: audit_lost=471 audit_rate_limit=5 audit_backlog_limit=64
+[  162.400076] audit: rate limit exceeded
+[  162.527493] type=1400 audit(1798219817.432:1107): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  162.528397] type=1400 audit(1798219818.020:1111): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  163.715815] init: starting service 'fuelgauged'...
+[  163.724336] type=1400 audit(1798219819.024:1112): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  163.725441] type=1400 audit(1798219819.220:1113): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  164.162139] init: Service 'fuelgauged' (pid 357) exited with status 0
+[  164.163141] init: Sending signal 9 to service 'fuelgauged' (pid 357) process group...
+[  164.172412] libprocessgroup: Successfully killed process cgroup uid 1000 pid 357 in 5ms
+[  164.534288] type=1400 audit(1798219819.672:1119): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[  164.535024] type=1400 audit(1798219820.032:1120): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  164.672655] init: starting service 'vendor.ir-hal-2-0'...
+[  164.695222] audit: audit_lost=474 audit_rate_limit=5 audit_backlog_limit=64
+[  164.695464] audit: rate limit exceeded
+[  165.414073] init: Service 'vendor.ir-hal-2-0' (pid 359) exited with status 1
+[  165.415289] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 359) process group...
+[  165.418155] type=1400 audit(1798219820.032:1120): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  165.421103] type=1400 audit(1798219820.916:1125): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  165.429363] libprocessgroup: Successfully killed process cgroup uid 1000 pid 359 in 13ms
+[  166.887605] init: Untracked pid 363 exited with status 0
+[  166.894380] binder_linux: release 295:300 transaction 782 in, still active
+[  166.895779] binder_linux: send failed reply for transaction 782 to 296:296
+[  166.921122] init: starting service 'vendor.keymaster-3-0'...
+[  166.933774] type=1400 audit(1798219822.060:1129): avc: denied { watch watch_reads } for pid=295 comm="HwBinder:295_1" path="/data/vendor/audiohal/audio_param" dev="vdc" ino=90 scontext=u:r:mtk_hal_audio:s0 tcontext=u:object_r:mtk_audiohal_data_file:s0 tclass=dir permissive=0
+[  166.936393] type=1400 audit(1798219822.428:1130): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[  166.994445] binder_linux: undelivered death notification, 00000000ed4b3380
+[  167.009579] audit: audit_lost=478 audit_rate_limit=5 audit_backlog_limit=64
+[  167.009990] audit: rate limit exceeded
+[  168.727490] libprocessgroup: Successfully killed process cgroup uid 1000 pid 367 in 15ms
+[  168.766558] init: starting service 'fuelgauged'...
+[  168.780516] audit: audit_lost=488 audit_rate_limit=5 audit_backlog_limit=64
+[  168.781087] audit: rate limit exceeded
+[  169.569521] init: Service 'fuelgauged' (pid 372) exited with status 0
+[  169.571424] init: Sending signal 9 to service 'fuelgauged' (pid 372) process group...
+[  169.579991] libprocessgroup: Successfully killed process cgroup uid 1000 pid 372 in 7ms
+[  169.716083] init: starting service 'vendor.ir-hal-2-0'...
+[  170.691364] init: Service 'vendor.ir-hal-2-0' (pid 374) exited with status 1
+[  170.692414] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 374) process group...
+[  170.695505] audit: audit_lost=493 audit_rate_limit=5 audit_backlog_limit=64
+[  170.695827] audit: rate limit exceeded
+[  170.697777] libprocessgroup: Successfully killed process cgroup uid 1000 pid 374 in 4ms
+[  171.937701] init: starting service 'vendor.keymaster-3-0'...
+[  173.793697] init: starting service 'fuelgauged'...
+[  173.878303] audit: audit_lost=495 audit_rate_limit=5 audit_backlog_limit=64
+[  173.882741] audit: rate limit exceeded
+[  174.782493] init: starting service 'vendor.ir-hal-2-0'...
+[  175.554191] init: Service 'fuelgauged' (pid 383) exited with status 0
+[  175.554832] init: Sending signal 9 to service 'fuelgauged' (pid 383) process group...
+[  175.570555] audit: audit_lost=496 audit_rate_limit=5 audit_backlog_limit=64
+[  175.578447] audit: rate limit exceeded
+[  175.600080] libprocessgroup: Successfully killed process cgroup uid 1000 pid 383 in 44ms
+[  177.038569] init: starting service 'vendor.keymaster-3-0'...
+[  177.465826] init: Service 'vendor.ir-hal-2-0' (pid 384) exited with status 1
+[  177.468944] init: Sending signal 9 to service 'vendor.ir-hal-2-0' (pid 384) process group...
+[  177.472227] audit: audit_lost=498 audit_rate_limit=5 audit_backlog_limit=64
+[  177.472572] audit: rate limit exceeded
+[  177.484911] libprocessgroup: Successfully killed process cgroup uid 1000 pid 384 in 14ms
+qemu-system-aarch64: terminating on signal 15 from pid 47488 (timeout)

@@ -58,7 +58,7 @@ static int vsync(Hwc*d,L id,int mode){return id?DISPLAY:mode==2?OK:UNSUPPORTED;}
 static int output(Hwc*d,L id,const Handle*h,int fence){return DISPLAY;}
 static int state(L id,L layer){
  if(id)return DISPLAY;
- if(!layer||layer>2||!types[layer-1])return LAYER;
+ if(!layer||layer>sizeof(types)/sizeof(types[0])||!types[layer-1])return LAYER;
  return OK;
 }
 // Geometry and blending are applied by the client, never by a hardware overlay.

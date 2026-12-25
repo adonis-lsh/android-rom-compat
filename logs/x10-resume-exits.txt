@@ -1,0 +1,19 @@
+     99 vendor.keymaster-3-0 status 1
+     99 vendor.ir-hal-2-0 status 1
+     98 fuelgauged status 0
+     97 rpmb_svc status 255
+     93 vpud signal 11
+      6 vendor.audio-hal-4-0 signal 11
+      6 audioserver status 1
+      1 usbd status 0
+      1 update_verifier_nonencrypted status 0
+      1 thermal_manager status 255
+      1 nvram_daemon status 1
+      1 logd-reinit status 0
+      1 exec 5 (/system/bin/recovery-persist) status 0
+      1 exec 4 (/system/bin/otapreopt_slot) status 1
+      1 exec 3 (/system/bin/tzdatacheck /system/usr/share/zoneinfo /data/misc/zoneinfo) status 0
+      1 exec 2 (/system/bin/vdc --wait cryptfs init_user0) status 0
+      1 exec 1 (/system/bin/recovery-refresh) status 254
+      1 bootlogoupdater status 0
+      1 bootanim signal 11
