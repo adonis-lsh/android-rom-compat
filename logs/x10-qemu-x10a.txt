@@ -1,0 +1,511 @@
+8799 blocks
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x414fd0b1]
+[    0.000000] Linux version 6.12.117+deb13-arm64 (debian-kernel@lists.debian.org) (aarch64-linux-gnu-gcc-14 (Debian 14.2.0-19) 14.2.0, GNU ld (GNU Binutils for Debian) 2.44) #1 SMP Debian 6.12.117-1 (2026-11-12)
+[    0.000000] KASLR enabled
+[    0.000000] random: crng init done
+[    0.000000] Machine model: linux,dummy-virt
+[    0.000000] efi: UEFI not found.
+[    0.000000] OF: reserved mem: Reserved memory: No reserved-memory node in the DT
+[    0.000000] NUMA: Faking a node at [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] NODE_DATA(0) allocated [mem 0xbfbfcbc0-0xbfc002ff]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000]   Device   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] cma: Reserved 64 MiB at 0x00000000b9a00000 on node -1
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 34 pages/cpu s101528 r8192 d29544 u139264
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: Spectre-v4
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000] CPU features: detected: Broken broadcast TLBI completion
+[    0.000000] CPU features: detected: SSBS not fully self-synchronizing
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Kernel command line: console=ttyAMA0 loglevel=7 panic=1 security=selinux lsm=capability,selinux
+[    0.000000] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000] Fallback order for Node 0: 0
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 524288
+[    0.000000] Policy zone: DMA
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000] software IO TLB: SWIOTLB bounce buffer size adjusted to 2MB
+[    0.000000] software IO TLB: area num 2.
+[    0.000000] software IO TLB: mapped [mem 0x00000000b9600000-0x00000000b9800000] (2MB)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000] ftrace: allocating 50750 entries in 200 pages
+[    0.000000] ftrace: allocated 200 pages with 3 groups
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=512 to nr_cpu_ids=2.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.000000] RCU Tasks Rude: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.
+[    0.000000] RCU Tasks Trace: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000053] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.010656] Console: colour dummy device 80x25
+[    0.014228] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.014475] pid_max: default: 32768 minimum: 301
+[    0.016475] LSM: security=selinux is ignored because it is superseded by lsm=capability,selinux
+[    0.016908] LSM: initializing lsm=lockdown,capability,selinux,ima,evm
+[    0.017769] SELinux:  Initializing.
+[    0.024730] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.024804] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.089300] rcu: Hierarchical SRCU implementation.
+[    0.089408] rcu: 	Max phase no-delay instances is 1000.
+[    0.091402] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    0.101621] EFI services will not be available.
+[    0.103766] smp: Bringing up secondary CPUs ...
+[    0.112407] Detected PIPT I-cache on CPU1
+[    0.113691] CPU1: Booted secondary processor 0x0000000001 [0x414fd0b1]
+[    0.119847] smp: Brought up 1 node, 2 CPUs
+[    0.119905] SMP: Total of 2 processors activated.
+[    0.119934] CPU: All CPU(s) started at EL1
+[    0.120142] CPU features: detected: 32-bit EL0 Support
+[    0.120198] CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+[    0.120266] CPU features: detected: Common not Private translations
+[    0.120272] CPU features: detected: CRC32 instructions
+[    0.120277] CPU features: detected: Data cache clean to Point of Persistence
+[    0.120442] CPU features: detected: RCpc load-acquire (LDAPR)
+[    0.120477] CPU features: detected: LSE atomic instructions
+[    0.120483] CPU features: detected: Privileged Access Never
+[    0.120487] CPU features: detected: RAS Extension Support
+[    0.120522] CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+[    0.141598] alternatives: applying system-wide alternatives
+[    0.172658] CPU features: detected: Hardware dirty bit management on CPU0-1
+[    0.247726] node 0 deferred pages initialised in 24ms
+[    0.248930] Memory: 1942528K/2097152K available (15744K kernel code, 3822K rwdata, 13988K rodata, 3136K init, 938K bss, 85756K reserved, 65536K cma-reserved)
+[    0.277670] devtmpfs: initialized
+[    0.311808] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.316992] 2G module region forced by RANDOMIZE_MODULE_REGION_FULL
+[    0.317048] 0 pages in range for non-PLT usage
+[    0.317196] 514816 pages in range for PLT usage
+[    0.322594] pinctrl core: initialized pinctrl subsystem
+[    0.334821] DMI not present or invalid.
+[    0.369787] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.388799] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[    0.390601] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.391721] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.392160] audit: initializing netlink subsys (disabled)
+[    0.396222] audit: type=2000 audit(0.328:1): state=initialized audit_enabled=0 res=1
+[    0.406158] thermal_sys: Registered thermal governor 'fair_share'
+[    0.406207] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.406225] thermal_sys: Registered thermal governor 'step_wise'
+[    0.406231] thermal_sys: Registered thermal governor 'user_space'
+[    0.406241] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.407237] cpuidle: using governor ladder
+[    0.408084] cpuidle: using governor menu
+[    0.409438] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.410431] ASID allocator initialised with 32768 entries
+[    0.415301] Serial: AMBA PL011 UART driver
+[    0.464454] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 13, base_baud = 0) is a PL011 rev1
+[    0.466890] printk: legacy console [ttyAMA0] enabled
+[    0.518377] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.518848] HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.519091] HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.519347] HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[    0.519693] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.519854] HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.520003] HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[    0.520157] HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[    0.556037] ACPI: Interpreter disabled.
+[    0.564221] iommu: Default domain type: Translated
+[    0.564956] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.579505] pps_core: LinuxPPS API ver. 1 registered
+[    0.579770] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.580050] PTP clock support registered
+[    0.580510] EDAC MC: Ver: 3.0.0
+[    0.585133] scmi_core: SCMI protocol bus registered
+[    0.606087] NetLabel: Initializing
+[    0.606509] NetLabel:  domain hash size = 128
+[    0.606636] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.607854] NetLabel:  unlabeled traffic allowed by default
+[    0.609957] vgaarb: loaded
+[    0.617772] clocksource: Switched to clocksource arch_sys_counter
+[    0.651987] VFS: Disk quotas dquot_6.6.0
+[    0.652996] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.658794] pnp: PnP ACPI: disabled
+[    0.703808] NET: Registered PF_INET protocol family
+[    0.708871] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.858951] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    0.860161] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.860827] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.866789] TCP bind hash table entries: 16384 (order: 7, 524288 bytes, linear)
+[    0.868512] TCP: Hash tables configured (established 16384 bind 16384)
+[    0.871500] MPTCP token hash table entries: 2048 (order: 4, 49152 bytes, linear)
+[    0.872216] UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    0.872612] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+[    0.878454] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.879374] NET: Registered PF_XDP protocol family
+[    0.879612] PCI: CLS 0 bytes, default 64
+[    0.882147] kvm [1]: HYP mode not available
+[    0.894774] Trying to unpack rootfs image as initramfs...
+[    0.902693] Initialise system trusted keyrings
+[    0.907648] Key type blacklist registered
+[    0.911957] workingset: timestamp_bits=42 max_order=19 bucket_order=0
+[    0.912674] zbud: loaded
+[    0.916742] fuse: init (API version 7.41)
+[    0.930478] integrity: Platform Keyring initialized
+[    0.931283] integrity: Machine keyring initialized
+[    0.953496] Freeing initrd memory: 4396K
+[    1.067472] Key type asymmetric registered
+[    1.067824] Asymmetric key parser 'x509' registered
+[    1.091255] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 245)
+[    1.093592] io scheduler mq-deadline registered
+[    1.126838] pl061_gpio 9030000.pl061: PL061 GPIO chip registered
+[    1.130879] ledtrig-cpu: registered to indicate activity on CPUs
+[    1.132654] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[    1.134798] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[    1.136053] pci-host-generic 4010000000.pcie:       IO 0x003eff0000..0x003effffff -> 0x0000000000
+[    1.136667] pci-host-generic 4010000000.pcie:      MEM 0x0010000000..0x003efeffff -> 0x0010000000
+[    1.136895] pci-host-generic 4010000000.pcie:      MEM 0x8000000000..0xffffffffff -> 0x8000000000
+[    1.137763] pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+[    1.138620] pci-host-generic 4010000000.pcie: ECAM at [mem 0x4010000000-0x401fffffff] for [bus 00-ff]
+[    1.140596] pci-host-generic 4010000000.pcie: PCI host bridge to bus 0000:00
+[    1.141429] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    1.141606] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    1.141828] pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff]
+[    1.141955] pci_bus 0000:00: root bus resource [mem 0x8000000000-0xffffffffff]
+[    1.144468] pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000 conventional PCI endpoint
+[    1.150905] pci 0000:00:01.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+[    1.151559] pci 0000:00:01.0: BAR 0 [io  0x0000-0x007f]
+[    1.151717] pci 0000:00:01.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    1.151854] pci 0000:00:01.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    1.152747] pci 0000:00:02.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+[    1.152906] pci 0000:00:02.0: BAR 0 [io  0x0000-0x007f]
+[    1.152995] pci 0000:00:02.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    1.153621] pci 0000:00:02.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    1.156865] pci 0000:00:01.0: BAR 4 [mem 0x8000000000-0x8000003fff 64bit pref]: assigned
+[    1.158007] pci 0000:00:02.0: BAR 4 [mem 0x8000004000-0x8000007fff 64bit pref]: assigned
+[    1.158470] pci 0000:00:01.0: BAR 1 [mem 0x10000000-0x10000fff]: assigned
+[    1.158779] pci 0000:00:02.0: BAR 1 [mem 0x10001000-0x10001fff]: assigned
+[    1.158900] pci 0000:00:01.0: BAR 0 [io  0x1000-0x107f]: assigned
+[    1.159115] pci 0000:00:02.0: BAR 0 [io  0x1080-0x10ff]: assigned
+[    1.159594] pci_bus 0000:00: resource 4 [io  0x0000-0xffff]
+[    1.159733] pci_bus 0000:00: resource 5 [mem 0x10000000-0x3efeffff]
+[    1.159962] pci_bus 0000:00: resource 6 [mem 0x8000000000-0xffffffffff]
+[    1.194048] virtio-pci 0000:00:01.0: enabling device (0000 -> 0003)
+[    1.201255] virtio-pci 0000:00:02.0: enabling device (0000 -> 0003)
+[    1.208808] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    1.220142] Serial: AMBA driver
+[    1.221779] msm_serial: driver initialized
+[    1.222099] SuperH (H)SCI(F) driver initialized
+[    1.237365] mousedev: PS/2 mouse device common for all mice
+[    1.248560] rtc-pl031 9010000.pl031: registered as rtc0
+[    1.250073] rtc-pl031 9010000.pl031: setting system clock to 2026-12-25T16:55:45 UTC (1798217745)
+[    1.270220] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 (0,8000003f) counters available
+[    1.280407] NET: Registered PF_INET6 protocol family
+[    1.312355] Segment Routing with IPv6
+[    1.312925] In-situ OAM (IOAM) with IPv6
+[    1.313822] mip6: Mobile IPv6
+[    1.314435] NET: Registered PF_PACKET protocol family
+[    1.316757] mpls_gso: MPLS GSO support
+[    1.371789] registered taskstats version 1
+[    1.376380] Loading compiled-in X.509 certificates
+[    1.584795] Loaded X.509 cert 'Build time autogenerated kernel key: 2fc8a82867c0598eba9dc6f69627471209c11e97'
+[    1.622781] Demotion targets for Node 0: null
+[    1.631902] Key type .fscrypt registered
+[    1.634029] Key type fscrypt-provisioning registered
+[    1.678258] Key type encrypted registered
+[    1.679640] ima: No TPM chip found, activating TPM-bypass!
+[    1.679825] ima: Allocated hash algorithm: sha256
+[    1.684261] ima: No architecture policies found
+[    1.686140] evm: Initialising EVM extended attributes:
+[    1.687259] evm: security.selinux
+[    1.688476] evm: security.SMACK64 (disabled)
+[    1.689023] evm: security.SMACK64EXEC (disabled)
+[    1.689454] evm: security.SMACK64TRANSMUTE (disabled)
+[    1.689542] evm: security.SMACK64MMAP (disabled)
+[    1.689772] evm: security.apparmor
+[    1.689834] evm: security.ima
+[    1.690081] evm: security.capability
+[    1.690311] evm: HMAC attrs: 0x1
+[    1.887303] clk: Disabling unused clocks
+[    1.892498] PM: genpd: Disabling unused power domains
+[    2.157619] Freeing unused kernel memory: 3136K
+[    2.336545] Checked W+X mappings: passed, no W+X pages found
+[    2.337491] Run /init as init process
+[    2.646276] virtio_blk virtio0: 2/0/0 default/read/poll queues
+[    2.670645] virtio_blk virtio0: [vda] 6291456 512-byte logical blocks (3.22 GB/3.00 GiB)
+[    2.700753] virtio_blk virtio1: 2/0/0 default/read/poll queues
+[    2.706137] virtio_blk virtio1: [vdb] 1048576 512-byte logical blocks (537 MB/512 MiB)
+[    3.252061] EXT4-fs (vda): mounted filesystem a7bdd01b-2b97-5bd9-b1c4-5e3e3f5bf663 ro without journal. Quota mode: none.
+[    3.291475] EXT4-fs (vdb): mounted filesystem 76750546-6362-5e20-b579-1c0b7e9d20e4 ro without journal. Quota mode: none.
+ro.build.version.sdk=28
+ro.product.model=X10A
+ro.product.device=mico_x10a
+ro.vendor.build.fingerprint=XiaoAiTongXue/mico_x10a/mico_x10a:9/PPR1.180610.011/114:user/release-keys
+ro.board.platform=mt8168
+vendor policy 28.0
+aarch64
+toybox exit=0
+Found 0 services:
+service list exit=0
+Terminated
+=== Android PID 1 ===
+[    7.109413] init: init first stage started!
+[    7.116679] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    7.120792] init: First stage mount skipped (missing/incompatible fstab in device tree)
+[    7.122471] init: Skipped setting INIT_AVB_VERSION (not in recovery mode)
+[    7.124102] init: Loading SELinux policy
+[    7.192665] SELinux:  Class process2 not defined in policy.
+[    7.192949] SELinux:  Permission watch in class filesystem not defined in policy.
+[    7.193092] SELinux:  Permission watch in class file not defined in policy.
+[    7.193872] SELinux:  Permission watch_mount in class file not defined in policy.
+[    7.194169] SELinux:  Permission watch_sb in class file not defined in policy.
+[    7.194410] SELinux:  Permission watch_with_perm in class file not defined in policy.
+[    7.194518] SELinux:  Permission watch_reads in class file not defined in policy.
+[    7.194630] SELinux:  Permission watch in class dir not defined in policy.
+[    7.194723] SELinux:  Permission watch_mount in class dir not defined in policy.
+[    7.194823] SELinux:  Permission watch_sb in class dir not defined in policy.
+[    7.194918] SELinux:  Permission watch_with_perm in class dir not defined in policy.
+[    7.195087] SELinux:  Permission watch_reads in class dir not defined in policy.
+[    7.195274] SELinux:  Permission watch in class lnk_file not defined in policy.
+[    7.195406] SELinux:  Permission watch_mount in class lnk_file not defined in policy.
+[    7.195511] SELinux:  Permission watch_sb in class lnk_file not defined in policy.
+[    7.195611] SELinux:  Permission watch_with_perm in class lnk_file not defined in policy.
+[    7.195719] SELinux:  Permission watch_reads in class lnk_file not defined in policy.
+[    7.195950] SELinux:  Permission watch in class chr_file not defined in policy.
+[    7.196052] SELinux:  Permission watch_mount in class chr_file not defined in policy.
+[    7.196155] SELinux:  Permission watch_sb in class chr_file not defined in policy.
+[    7.196255] SELinux:  Permission watch_with_perm in class chr_file not defined in policy.
+[    7.196416] SELinux:  Permission watch_reads in class chr_file not defined in policy.
+[    7.196588] SELinux:  Permission watch in class blk_file not defined in policy.
+[    7.196687] SELinux:  Permission watch_mount in class blk_file not defined in policy.
+[    7.196792] SELinux:  Permission watch_sb in class blk_file not defined in policy.
+[    7.196892] SELinux:  Permission watch_with_perm in class blk_file not defined in policy.
+[    7.196998] SELinux:  Permission watch_reads in class blk_file not defined in policy.
+[    7.197481] SELinux:  Permission watch in class sock_file not defined in policy.
+[    7.197790] SELinux:  Permission watch_mount in class sock_file not defined in policy.
+[    7.198043] SELinux:  Permission watch_sb in class sock_file not defined in policy.
+[    7.198174] SELinux:  Permission watch_with_perm in class sock_file not defined in policy.
+[    7.198283] SELinux:  Permission watch_reads in class sock_file not defined in policy.
+[    7.198427] SELinux:  Permission watch in class fifo_file not defined in policy.
+[    7.198527] SELinux:  Permission watch_mount in class fifo_file not defined in policy.
+[    7.198775] SELinux:  Permission watch_sb in class fifo_file not defined in policy.
+[    7.199028] SELinux:  Permission watch_with_perm in class fifo_file not defined in policy.
+[    7.199143] SELinux:  Permission watch_reads in class fifo_file not defined in policy.
+[    7.199408] SELinux:  Permission perfmon in class capability2 not defined in policy.
+[    7.199516] SELinux:  Permission bpf in class capability2 not defined in policy.
+[    7.199613] SELinux:  Permission checkpoint_restore in class capability2 not defined in policy.
+[    7.199808] SELinux:  Permission perfmon in class cap2_userns not defined in policy.
+[    7.199918] SELinux:  Permission bpf in class cap2_userns not defined in policy.
+[    7.200015] SELinux:  Permission checkpoint_restore in class cap2_userns not defined in policy.
+[    7.200134] SELinux:  Permission name_connect in class sctp_socket not defined in policy.
+[    7.200242] SELinux:  Permission association in class sctp_socket not defined in policy.
+[    7.200454] SELinux:  Class infiniband_pkey not defined in policy.
+[    7.200543] SELinux:  Class infiniband_endport not defined in policy.
+[    7.200634] SELinux:  Class xdp_socket not defined in policy.
+[    7.200712] SELinux:  Class mctp_socket not defined in policy.
+[    7.200855] SELinux:  Class perf_event not defined in policy.
+[    7.200940] SELinux:  Class anon_inode not defined in policy.
+[    7.201019] SELinux:  Class io_uring not defined in policy.
+[    7.201477] SELinux:  Class user_namespace not defined in policy.
+[    7.201651] SELinux: the above unknown classes and permissions will be denied
+[    7.218464] SELinux:  policy capability network_peer_controls=1
+[    7.218710] SELinux:  policy capability open_perms=1
+[    7.218786] SELinux:  policy capability extended_socket_class=1
+[    7.218867] SELinux:  policy capability always_check_network=0
+[    7.218947] SELinux:  policy capability cgroup_seclabel=0
+[    7.219065] SELinux:  policy capability nnp_nosuid_transition=0
+[    7.219149] SELinux:  policy capability genfs_seclabel_symlinks=0
+[    7.219256] SELinux:  policy capability ioctl_skip_cloexec=0
+[    7.219338] SELinux:  policy capability userspace_initial_context=0
+[    7.304182] audit: type=1403 audit(1798217751.552:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+[    7.310218] selinux: SELinux: Loaded policy from /vendor/etc/selinux/precompiled_sepolicy
+[    7.310218]
+[    7.316101] audit: type=1404 audit(1798217751.564:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+[    7.460263] selinux: SELinux: Loaded file_contexts
+[    7.460263]
+[    7.531736] init: init second stage started!
+[    8.196459] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    8.308682] selinux: SELinux: Loaded file_contexts
+[    8.308682]
+[    8.311680] init: Running restorecon...
+[    8.430046] selinux: SELinux:  Could not stat /dev/block: No such file or directory.
+[    8.430046]
+[    8.476096] init: Untracked pid 160 exited with status 0
+[    8.477157] init: waitid failed: No child processes
+[    8.487731] init: Couldn't load property file '/system/ro.prop': open() failed: No such file or directory: No such file or directory
+[    8.489303] init: Couldn't load property file '/vendor/ro.prop': open() failed: No such file or directory: No such file or directory
+[    8.515628] init: PropSet [security.perf_harden]=[1] Done
+[    9.703473] cgroup: Unknown subsys name 'memory'
+[    9.738851] audit: type=1400 audit(1798217753.984:4): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    9.741350] audit: type=1400 audit(1798217753.988:5): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    9.744790] audit: type=1400 audit(1798217753.992:6): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    9.749890] audit: type=1400 audit(1798217753.996:7): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[    9.858256] ueventd: ueventd started!
+[    9.892582] selinux: SELinux: Loaded file_contexts
+[    9.892582]
+[    9.896058] ueventd: Parsing file /ueventd.rc...
+[    9.922207] ueventd: Parsing file /vendor/ueventd.rc...
+[    9.932755] ueventd: Parsing file /odm/ueventd.rc...
+[    9.935296] ueventd: Unable to read config file '/odm/ueventd.rc': open() failed: No such file or directory
+[    9.939457] ueventd: Parsing file /ueventd.unknown.rc...
+[    9.940640] ueventd: Unable to read config file '/ueventd.unknown.rc': open() failed: No such file or directory
+[    9.952088] ueventd: [libfs_mgr]fs_mgr_read_fstab_default(): failed to find device default fstab
+[    9.954317] ueventd: [libfs_mgr]fs_mgr_read_fstab_dt(): failed to read fstab from dt
+[   11.867618] cgroup: Unknown subsys name 'schedtune'
+[   12.203057] audit: type=1400 audit(1798217756.452:8): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.207955] audit: type=1400 audit(1798217756.456:9): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.208740] audit: type=1400 audit(1798217756.456:10): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.210322] audit: type=1400 audit(1798217756.456:11): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.343567] kauditd_printk_skb: 8 callbacks suppressed
+[   12.343825] audit: type=1400 audit(1798217756.592:20): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.354809] audit: type=1400 audit(1798217756.604:21): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.358119] audit: type=1400 audit(1798217756.604:22): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.358706] audit: type=1400 audit(1798217756.608:23): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.501435] audit: type=1400 audit(1798217756.748:24): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.503277] audit: type=1400 audit(1798217756.752:25): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.514475] audit: type=1400 audit(1798217756.760:26): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.515188] audit: type=1400 audit(1798217756.764:27): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.535746] init: Command 'exec_background - system log -- /system/bin/recovery-refresh' action=post-fs (/system/etc/init/recovery-refresh.rc:2) took 55ms and succeeded
+[   12.536946] init: processing action (late-fs) from (/init.rc:376)
+[   12.561607] init: starting service 'vendor.boot-hal-1-0'...
+[   12.585366] audit: type=1400 audit(1798217756.832:28): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.595545] audit: type=1400 audit(1798217756.836:29): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   12.642876] init: starting service 'vendor.keymaster-3-0'...
+[   12.701081] init: Command 'class_start early_hal' action=late-fs (/init.rc:382) took 153ms and succeeded
+[   12.714421] init: processing action (post-fs-data) from (/init.rc:384)
+[   12.715331] init: Command 'chown system system /data' action=post-fs-data (/init.rc:386) took 0ms and failed: lchown() failed: Read-only file system
+[   12.716261] init: Command 'chmod 0771 /data' action=post-fs-data (/init.rc:387) took 0ms and failed: fchmodat() failed: Read-only file system
+[   12.778319] init: starting service 'vold'...
+[   12.899913] init: Command 'start vold' action=post-fs-data (/init.rc:392) took 126ms and succeeded
+[   12.973172] binder_linux: BINDER_SET_CONTEXT_MGR bad uid 1000 != 0
+[   12.973665] binder_linux: 174:174 ioctl 40046207 0 returned -1
+[   13.265219] hrtimer: interrupt took 51674064 ns
+[   13.526194] logd.auditd: start
+[   13.582707] type=1400 audit(1798217757.792:46): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   17.960507] init: Command 'chown bluetooth bluetooth /data/misc/bluedroid/bt_config.conf' action=post-fs-data (/init.rc:422) took 61ms and failed: lchown() failed: No such file or directory
+[   18.295874] init: Command 'mkdir /data/misc/bluetooth 0770 bluetooth bluetooth' action=post-fs-data (/init.rc:423) took 203ms and failed: mkdir() failed: No such file or directory
+[   18.355874] init: Command 'mkdir /data/misc/bluetooth/logs 0770 bluetooth bluetooth' action=post-fs-data (/init.rc:424) took 58ms and failed: mkdir() failed: No such file or directory
+[   18.415997] init: Command 'mkdir /data/misc/keystore 0700 keystore keystore' action=post-fs-data (/init.rc:425) took 58ms and failed: mkdir() failed: No such file or directory
+[   18.553679] init: Command 'mkdir /data/misc/net 0750 root shell' action=post-fs-data (/init.rc:428) took 96ms and failed: mkdir() failed: No such file or directory
+[   18.650374] init: Command 'mkdir /data/misc/sms 0770 system radio' action=post-fs-data (/init.rc:430) took 73ms and failed: mkdir() failed: No such file or directory
+[   18.910291] init: Command 'mkdir /data/misc/vpn 0770 system vpn' action=post-fs-data (/init.rc:436) took 86ms and failed: mkdir() failed: No such file or directory
+[   19.054138] init: Command 'mkdir /data/misc/wifi/wpa_supplicant 0770 wifi wifi' action=post-fs-data (/init.rc:441) took 61ms and failed: mkdir() failed: No such file or directory
+[   19.220645] init: Command 'mkdir /data/local 0751 root root' action=post-fs-data (/init.rc:448) took 87ms and failed: mkdir() failed: Read-only file system
+[   19.390537] init: Command 'mkdir /data/misc/vold 0700 root root' action=post-fs-data (/init.rc:452) took 66ms and failed: mkdir() failed: No such file or directory
+[   21.722781] binder_linux: BINDER_SET_CONTEXT_MGR bad uid 1000 != 0
+[   21.723250] binder_linux: 195:195 ioctl 40046207 0 returned -1
+[   22.116958] audit_log_lost: 20 callbacks suppressed
+[   22.118137] audit: audit_lost=12 audit_rate_limit=5 audit_backlog_limit=64
+[   22.118486] audit: rate limit exceeded
+[   22.600154] binder_linux: 180:180 cannot find target node
+[   22.600625] binder_linux: 180:180 transaction call to 0:0 failed 13/29189/-22, size 0-0 line 3160
+[   22.988447] init: Command 'mkdir /data/media 0770 media_rw media_rw' action=post-fs-data (/init.rc:536) took 29ms and failed: mkdir() failed: Read-only file system
+[   23.016615] init: starting service 'zygote'...
+[   23.115749] init: Created socket '/dev/socket/zygote', mode 660, user 0, group 1000
+[   23.132521] init: starting service 'audioserver'...
+[   23.173019] audit: audit_lost=80 audit_rate_limit=5 audit_backlog_limit=64
+[   23.173750] audit: rate limit exceeded
+[   23.242068] init: starting service 'cameraserver'...
+[   23.345744] init: couldn't write 207 to /dev/cpuset/camera-daemon/tasks: No such file or directory
+[   23.395950] init: starting service 'drm'...
+[   23.587898] init: starting service 'gatekeeperd'...
+[   23.614278] binder_linux: 180:180 cannot find target node
+[   23.614685] binder_linux: 180:180 transaction call to 0:0 failed 16/29189/-22, size 0-0 line 3160
+[   23.819665] init: starting service 'keystore'...
+[   24.024662] init: starting service 'media'...
+[   24.366161] audit: audit_lost=100 audit_rate_limit=5 audit_backlog_limit=64
+[   24.366505] audit: rate limit exceeded
+[   24.649513] binder_linux: 180:180 cannot find target node
+[   24.649808] binder_linux: 180:180 transaction call to 0:0 failed 25/29189/-22, size 0-0 line 3160
+[   25.670066] binder_linux: 180:180 cannot find target node
+[   25.670424] binder_linux: 180:180 transaction call to 0:0 failed 26/29189/-22, size 0-0 line 3160
+[   26.671904] binder_linux: 180:180 cannot find target node
+[   26.672431] binder_linux: 180:180 transaction call to 0:0 failed 27/29189/-22, size 0-0 line 3160
+[   27.678412] binder_linux: 180:180 cannot find target node
+[   27.678643] binder_linux: 180:180 transaction call to 0:0 failed 28/29189/-22, size 0-0 line 3160
+[   28.246852] binder_linux: BINDER_SET_CONTEXT_MGR bad uid 1000 != 0
+[   28.247474] binder_linux: 212:212 ioctl 40046207 0 returned -1
+[   28.476102] type=1400 audit(1798217772.196:197): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   28.477163] type=1400 audit(1798217772.700:198): avc: denied { module_request } for pid=203 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   28.491655] init: Service 'servicemanager' (pid 212) exited with status 255
+[   28.492254] init: Sending signal 9 to service 'servicemanager' (pid 212) process group...
+[   28.515705] libprocessgroup: Successfully killed process cgroup uid 1000 pid 212 in 22ms
+[   28.530618] type=1400 audit(1798217772.700:198): avc: denied { module_request } for pid=203 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   28.531564] type=1400 audit(1798217772.740:199): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   28.540105] audit: audit_lost=108 audit_rate_limit=5 audit_backlog_limit=64
+[   28.540550] audit: rate limit exceeded
+[   28.556108] init: Command 'restart healthd' action=onrestart (<Service 'servicemanager' onrestart>:1) took 0ms and failed: service healthd not found
+[   28.557191] init: Sending signal 9 to service 'zygote' (pid 205) process group...
+[   28.722092] binder_linux: 180:180 cannot find target node
+[   28.722475] binder_linux: 180:180 transaction call to 0:0 failed 29/29189/-22, size 0-0 line 3160
+[   28.730481] libprocessgroup: Successfully killed process cgroup uid 0 pid 205 in 122ms
+[   28.756438] init: Command 'restart zygote' action=onrestart (<Service 'servicemanager' onrestart>:2) took 198ms and succeeded
+[   28.770372] init: Sending signal 9 to service 'audioserver' (pid 206) process group...
+[   28.811229] libprocessgroup: Successfully killed process cgroup uid 1041 pid 206 in 40ms
+[   28.824578] init: Command 'restart audioserver' action=onrestart (<Service 'servicemanager' onrestart>:3) took 54ms and succeeded
+[   29.086070] type=1400 audit(1798217772.764:201): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0 duplicate messages suppressed
+[   29.089982] type=1400 audit(1798217773.296:215): avc: denied { module_request } for pid=203 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   29.126043] binder_linux: 203:203 cannot find target node
+[   29.126420] binder_linux: 203:203 transaction call to 0:0 failed 30/29189/-22, size 0-0 line 3160
+[   29.145038] type=1400 audit(1798217773.296:215): avc: denied { module_request } for pid=203 comm="wificond" kmod="net-pf-16-proto-16-family-nl80211" scontext=u:r:wificond:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[   29.164240] type=1400 audit(1798217773.336:216): avc: denied { dac_read_search } for pid=1 comm="init" capability=2 scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=0
+[   29.542430] audit: audit_lost=157 audit_rate_limit=5 audit_backlog_limit=64
+[   29.542764] audit: rate limit exceeded
+[   29.611709] binder_linux: 214:214 cannot find target node
+[   29.612196] binder_linux: 214:214 transaction call to 0:0 failed 31/29189/-22, size 0-0 line 3160
+[   29.723903] binder_linux: 180:180 cannot find target node
+[   29.724278] binder_linux: 180:180 transaction call to 0:0 failed 32/29189/-22, size 0-0 line 3160
+[   32.735544] binder_debug: 10 callbacks suppressed
+[   32.735954] binder_linux: 180:180 cannot find target node
+[   32.740219] binder_linux: 180:180 transaction call to 0:0 failed 38/29189/-22, size 0-0 line 3160
+[   33.647990] binder_linux: 214:214 cannot find target node
+[   33.648445] binder_linux: 214:214 transaction call to 0:0 failed 39/29189/-22, size 0-0 line 3160
+[   33.743258] binder_linux: 180:180 cannot find target node
+[   33.743918] binder_linux: 180:180 transaction call to 0:0 failed 40/29189/-22, size 0-0 line 3160
+[   34.649898] binder_linux: 214:214 cannot find target node
+[   34.652403] binder_linux: 214:214 transaction call to 0:0 failed 41/29189/-22, size 0-0 line 3160
+[   34.745655] binder_linux: 180:180 cannot find target node
+[   34.746003] binder_linux: 180:180 transaction call to 0:0 failed 42/29189/-22, size 0-0 line 3160
+[   37.222950] init: Service 'zygote_secondary' (pid 220) received signal 6
+[   37.224673] init: Sending signal 9 to service 'zygote_secondary' (pid 220) process group...
+[   37.241097] libprocessgroup: Successfully killed process cgroup uid 0 pid 220 in 15ms
+[   37.247312] init: Untracked pid 223 exited with status 0
+[   37.247928] init: Untracked pid 225 exited with status 0
+[   37.755989] binder_debug: 10 callbacks suppressed
+[   37.756059] binder_linux: 180:180 cannot find target node
+[   37.756715] binder_linux: 180:180 transaction call to 0:0 failed 48/29189/-22, size 0-0 line 3160
+[   38.666429] binder_linux: 214:214 cannot find target node
+[   38.666865] binder_linux: 214:214 transaction call to 0:0 failed 49/29189/-22, size 0-0 line 3160
+[   38.759285] binder_linux: 180:180 cannot find target node
+[   38.759567] binder_linux: 180:180 transaction call to 0:0 failed 50/29189/-22, size 0-0 line 3160
+[   39.668915] binder_linux: 214:214 cannot find target node
+[   39.669701] binder_linux: 214:214 transaction call to 0:0 failed 51/29189/-22, size 0-0 line 3160
+[   39.764639] binder_linux: 180:180 cannot find target node
+[   39.764940] binder_linux: 180:180 transaction call to 0:0 failed 52/29189/-22, size 0-0 line 3160
+[   42.770346] binder_debug: 10 callbacks suppressed
+[   42.770428] binder_linux: 180:180 cannot find target node
+[   42.771146] binder_linux: 180:180 transaction call to 0:0 failed 58/29189/-22, size 0-0 line 3160
+[   43.677774] binder_linux: 214:214 cannot find target node
+[   43.677991] binder_linux: 214:214 transaction call to 0:0 failed 59/29189/-22, size 0-0 line 3160
+[   43.773855] binder_linux: 180:180 cannot find target node
+[   43.774076] binder_linux: 180:180 transaction call to 0:0 failed 60/29189/-22, size 0-0 line 3160
+[   44.679868] binder_linux: 214:214 cannot find target node
+[   44.680113] binder_linux: 214:214 transaction call to 0:0 failed 61/29189/-22, size 0-0 line 3160
+[   44.775512] binder_linux: 180:180 cannot find target node
+[   44.775752] binder_linux: 180:180 transaction call to 0:0 failed 62/29189/-22, size 0-0 line 3160
+[   47.788546] binder_debug: 10 callbacks suppressed
+[   47.788607] binder_linux: 180:180 cannot find target node
+[   47.788869] binder_linux: 180:180 transaction call to 0:0 failed 68/29189/-22, size 0-0 line 3160
+qemu-system-aarch64: terminating on signal 15 from pid 42763 (timeout)

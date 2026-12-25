@@ -1,0 +1,32 @@
+# X10A 2.11.3 全量 OTA 与晓星 V39 对照实验
+
+用户提供的[小米 CDN 链接](https://cdn.cnbj1.fds.api.mi-img.com/xiaoqiang/rom/x10a/payload_2.11.3_0a62c.bin)已实际下载，目标样本确认。2.11.3 来自文件名，系统内部增量构建号为 114。未独立验证厂商签名，也不能凭此认定澎湃 OS 品牌或最新版本。
+
+## 完整性及身份
+
+整包 812814159 字节，MD5 与 CDN 返回的 e38b275dc327d01a38613bb60e80a62c 一致。SHA-256 为 `a610f8fc7b2d5eaa265456cd9ea86acdae8db6f52e136eb6bc0930aca30b70f2`。CrAU v2 只含全量替换操作，无旧分区依赖。boot、dtbo、system、vendor、vbmeta、logo、lk、tee、preloader 共九个镜像均通过清单 SHA-256 校验。详见[日志](logs/x10-ota.txt)。
+
+System 和 Vendor 指纹一致，型号 X10A、设备 mico_x10a，Android 9 SDK 28，MT8168，支持 arm64-v8a 和 armeabi-v7a，Treble 开启。System 3 GiB，Vendor 512 MiB。System 有 VNDK 28 目录，兼容矩阵最高为 3，策略映射最高为 28.0。Vendor 目标 FCM 3、策略 28.0。包含 MicoLauncher、MicoSettings、MicoAccount、MicoCameraMonitor 等。
+
+## 只读 QEMU 对照
+
+使用相同的 ARM64 Debian 6.12 内核、Cortex-A76 模拟 CPU、2 GiB 内存、无网络、只读双盘。实验 initramfs 预挂载 system 与 vendor，先运行 toybox 及 Binder 查询，再切换到原始 Android init。两组 toybox 与 service list 均返回 0，查询时服务数为零。未接入真实 T606、设备树、独立可写 userdata 或完整 ODM，不能等同实机启动。
+
+* [X10A 原配 Vendor](logs/x10-qemu-x10a.txt) 成功加载预编译策略，进入第二阶段 init，尝试启动 Zygote。出现 /data 只读、服务重启和 zygote_secondary 收到信号 6。50 秒超时结束，退出码 124。
+* [晓星 V39 Vendor](logs/x10-qemu-st03.txt) 已挂载 EROFS，平台 ums9230。init 未找到可用预编译策略，编译时提示 Policy version must be between 15 and 31，secilc 返回 1，策略加载失败后 PID 1 退出，内核 panic。这里的二进制策略格式版本与平台映射版本 33.0 含义不同，不能由报错推定实机内核必然同样失败。
+
+[静态检查](logs/x10-static.txt) 显示 V39 目标 FCM 7，策略 33.0。按相同位数在晓星 Vendor、ODM 和小米 System 库目录递归查找，45 个 HAL 可执行文件中 35 个缺少至少一个直接依赖文件名。例如音频缺 libbinder_ndk.so，相机缺 mapper 3.0 和 4.0。未覆盖 APEX、运行时命名空间或符号版本，匹配文件名也不能证明可加载。
+
+结论是采用该包作为原版上层研究基准。不能把整包刷入晓星，也尚不建议单刷 System。下一步应在独立环境中验证平台策略映射和匹配 V39 的运行库，保留 SELinux 强制执行和硬件安全机制。
+
+## 复现
+
+在已准备好项目工具和晓星 V39 样本的目录内运行以下命令。镜像保留在本地缓存，未纳入 Git。
+
+```sh
+source ./env
+python3 x10-ota.py
+python3 x10-static.py
+bash vm-x10.sh st03
+bash vm-x10.sh x10a
+```

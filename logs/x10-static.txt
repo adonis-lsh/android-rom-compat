@@ -1,0 +1,125 @@
+system
+ro.build.version.incremental=114
+ro.build.version.sdk=28
+ro.build.version.release=9
+ro.product.model=X10A
+ro.product.device=mico_x10a
+ro.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.product.cpu.abilist64=arm64-v8a
+ro.build.fingerprint=XiaoAiTongXue/mico_x10a/mico_x10a:9/PPR1.180610.011/114:user/release-keys
+ro.treble.enabled=true
+vendor
+ro.vendor.build.fingerprint=XiaoAiTongXue/mico_x10a/mico_x10a:9/PPR1.180610.011/114:user/release-keys
+ro.board.platform=mt8168
+Vendor SEPolicy 28.0
+X10A {'version': '1.0', 'type': 'device', 'target-level': '3'}
+android.hardware.audio 4.0 @4.0::IDevicesFactory/default
+android.hardware.audio.effect 4.0 @4.0::IEffectsFactory/default
+android.hardware.bluetooth 1.0 @1.0::IBluetoothHci/default
+android.hardware.boot 1.0 @1.0::IBootControl/default
+android.hardware.camera.provider 2.4 @2.4::ICameraProvider/internal/0
+android.hardware.cas 1.0 @1.0::IMediaCasService/default
+android.hardware.configstore 1.1 @1.1::ISurfaceFlingerConfigs/default
+android.hardware.drm 1.0 @1.0::ICryptoFactory/default,@1.0::IDrmFactory/default,@1.1::ICryptoFactory/clearkey,@1.1::ICryptoFactory/widevine,@1.1::IDrmFactory/clearkey,@1.1::IDrmFactory/widevine
+android.hardware.gatekeeper 1.0 @1.0::IGatekeeper/default
+android.hardware.graphics.allocator 2.0 @2.0::IAllocator/default
+android.hardware.graphics.composer 2.1 @2.1::IComposer/default
+android.hardware.graphics.mapper 2.0 @2.0::IMapper/default
+android.hardware.health 2.0 @2.0::IHealth/default
+android.hardware.ir 2.0 @2.0::IConsumerIr/default
+android.hardware.keymaster 3.0 @3.0::IKeymasterDevice/default
+android.hardware.light 2.0 @2.0::ILight/default
+android.hardware.media.omx 1.0 @1.0::IOmx/default,@1.0::IOmxStore/default
+android.hardware.memtrack 1.0 @1.0::IMemtrack/default
+android.hardware.neuralnetworks 1.1 @1.1::IDevice/apunn,@1.1::IDevice/gpunn
+android.hardware.power 1.2 @1.2::IPower/default
+android.hardware.renderscript 1.0 @1.0::IDevice/default
+android.hardware.sensors 1.0 @1.0::ISensors/default
+android.hardware.thermal 1.0 @1.0::IThermal/default
+android.hardware.usb 1.1 @1.1::IUsb/default
+android.hardware.wifi 1.2 @1.2::IWifi/default
+android.hardware.wifi.hostapd 1.0 @1.0::IHostapd/default
+android.hardware.wifi.supplicant 1.1 @1.1::ISupplicant/default
+vendor.mediatek.hardware.camera.ccap 1.0 @1.0::ICCAPControl/internal/0
+vendor.mediatek.hardware.camera.security 1.0 @1.0::ISecureCamera/internal/0
+vendor.mediatek.hardware.engineermode 1.0 @1.0::IEmd/EmHidlServer
+vendor.mediatek.hardware.keymanage 1.0 @1.0::IKeymanage/default
+vendor.mediatek.hardware.keymaster_attestation 1.1 @1.1::IKeymasterDevice/default
+vendor.mediatek.hardware.mms 1.5 @1.5::IMms/default
+vendor.mediatek.hardware.mtkcodecservice 1.1 @1.1::IMtkCodecService/default
+vendor.mediatek.hardware.netdagent 1.0 @1.0::INetdagent/default
+vendor.mediatek.hardware.nvram 1.1 @1.1::INvram/default
+vendor.mediatek.hardware.power 2.0 @2.0::IPower/default
+vendor.mediatek.hardware.pq 2.2 @2.2::IPictureQuality/default
+vendor.mediatek.hardware.wifi.hostapd 2.0 @2.0::IHostapd/default
+vendor.mediatek.hardware.wifi.supplicant 2.0 @2.0::ISupplicant/default
+V39 {'version': '5.0', 'type': 'device', 'target-level': '7'}
+android.hardware.audio 7.1 @7.1::IDevicesFactory/default
+android.hardware.audio.effect 7.0 @7.0::IEffectsFactory/default
+android.hardware.bluetooth 1.1 @1.1::IBluetoothHci/default
+android.hardware.boot 1.2 @1.2::IBootControl/default
+android.hardware.broadcastradio 2.0 @2.0::IBroadcastRadio/default
+android.hardware.camera.provider 2.4 @2.4::ICameraProvider/legacy/0
+android.hardware.graphics.allocator 4.0 @4.0::IAllocator/default
+android.hardware.graphics.composer 2.4 @2.4::IComposer/default
+android.hardware.graphics.mapper 4.0 @4.0::IMapper/default
+android.hardware.media.omx 1.0 @1.0::IOmx/default,@1.0::IOmxStore/default
+android.hardware.neuralnetworks 4 IDevice/armnn-gpu
+android.hardware.renderscript 1.0 @1.0::IDevice/default
+vendor.sprd.hardware.connmgr 1.0 @1.0::IConnmgr/default
+vendor.sprd.hardware.enhance  IEnhance/default
+vendor.sprd.hardware.network  INetworkControl/default
+app ['CaptivePortalLogin', 'CertInstaller', 'CompanionDeviceManager', 'CtsShimPrebuilt', 'DuoXueGuide', 'ExtShared', 'HTMLViewer', 'KeyChain', 'MeshGateway', 'MiConnectService', 'MiGallery', 'MiSmartHome', 'MiVisualAlgo', 'MicoAppStore', 'MicoCameraMonitor', 'MicoFeedback', 'MicoLauncher', 'MicoOverrides', 'MicoScreenSaver', 'MicoVoip', 'MicoVoipListener', 'MtkBluetooth', 'QuickApp', 'SogouIME', 'Traceur', 'TxAiAgent', 'TxVideo', 'WallpaperBackup', 'Youku', 'iQIYISDK', 'mqtt.service.application', 'webview', 'xiaoxun']
+priv-app ['BackupRestoreConfirmation', 'Baidu_Location', 'CtsShimPrivPrebuilt', 'DefaultContainerService', 'DuraSpeed', 'EngineerMode', 'ExtServices', 'ExternalStorageProvider', 'FusedLocation', 'InputDevices', 'ManagedProvisioning', 'MiSystemUI', 'MicoAccount', 'MicoFallbackHome', 'MicoProvision', 'MicoRomUpdate', 'MicoSettings', 'MtkDownloadProvider', 'MtkDownloadProviderUi', 'MtkMediaProvider', 'MtkSettingsProvider', 'PackageInstaller', 'Provision', 'ProxyHandler', 'SharedStorageBackup', 'Shell', 'StatementService', 'StorageManager', 'WallpaperCropper']
+etc/vintf ['compatibility_matrix.1.xml', 'compatibility_matrix.2.xml', 'compatibility_matrix.3.xml', 'compatibility_matrix.device.xml', 'compatibility_matrix.legacy.xml', 'manifest.xml']
+etc/selinux/mapping ['26.0.cil', '27.0.cil', '28.0.cil']
+etc/init ['android.hidl.allocator@1.0-service.rc', 'atrace.rc', 'audioserver.rc', 'blank_screen.rc', 'bootanim.rc', 'bootlogoupdater.rc', 'bootstat.rc', 'cameraserver.rc', 'cppreopts.rc', 'drmserver.rc', 'dumpstate.rc', 'duraspeed.rc', 'gatekeeperd.rc', 'ged_srv.rc', 'hwservicemanager.rc', 'incidentd.rc', 'init.thermald.rc', 'installd.rc', 'keystore.rc', 'lmkd.rc', 'logd.rc', 'mdnsd.rc', 'mediadrmserver.rc', 'mediaextractor.rc', 'mediametrics.rc', 'mediaserver.rc', 'mtpd.rc', 'netd.rc', 'otapreopt.rc', 'perfetto.rc', 'racoon.rc', 'recovery-persist.rc', 'recovery-refresh.rc', 'servicemanager.rc', 'statsd.rc', 'storaged.rc', 'storagemanagerd.rc', 'surfaceflinger.rc', 'terserver.rc', 'thermalservice.rc', 'tombstoned.rc', 'uncrypt.rc', 'update_engine.rc', 'update_verifier.rc', 'usbd.rc', 'vdc.rc', 'vold.rc', 'wait_for_keymaster.rc', 'wifi-events.rc', 'wificond.rc']
+lib ['drm', 'hw', 'vndk-28', 'vndk-sp-28']
+lib64 ['drm', 'extractors', 'hw', 'vndk-28', 'vndk-sp-28']
+android.hardware.audio.service lib MISSING_BY_NAME libbinder_ndk.so
+android.hardware.bluetooth@1.1-service.unisoc lib64 MISSING_BY_NAME
+android.hardware.camera.provider@2.4-service_64 lib64 MISSING_BY_NAME android.hardware.graphics.mapper@3.0.so android.hardware.graphics.mapper@4.0.so
+android.hardware.cas@1.2-service lib MISSING_BY_NAME
+android.hardware.drm-service.clearkey lib64 MISSING_BY_NAME android.hardware.drm-V1-ndk.so libbinder_ndk.so
+android.hardware.drm-service.widevine lib MISSING_BY_NAME android.hardware.drm-V1-ndk.so libbinder_ndk.so
+android.hardware.gatekeeper@1.0-service.trusty lib64 MISSING_BY_NAME
+android.hardware.graphics.allocator@4.0-service lib64 MISSING_BY_NAME android.hardware.graphics.allocator@4.0.so
+android.hardware.graphics.composer@2.4-service lib64 MISSING_BY_NAME
+android.hardware.health-service.example lib64 MISSING_BY_NAME android.hardware.health-V1-ndk.so libbinder_ndk.so
+android.hardware.identity-service.trusty lib64 MISSING_BY_NAME libbinder_ndk.so
+android.hardware.media.c2@1.1-unisoc-service lib MISSING_BY_NAME libcodec2.so
+android.hardware.media.omx@1.0-service lib MISSING_BY_NAME
+android.hardware.neuralnetworks@aidl-service-armnn-gpu lib64 MISSING_BY_NAME libbinder_ndk.so
+android.hardware.power.stats-service.example lib64 MISSING_BY_NAME android.hardware.power.stats-V1-ndk.so libbinder_ndk.so
+android.hardware.rebootescrow-service.default lib64 MISSING_BY_NAME android.hardware.rebootescrow-V1-ndk.so libbinder_ndk.so
+android.hardware.security.keymint@2.0-unisoc.service.trusty lib64 MISSING_BY_NAME android.hardware.security.keymint-V2-ndk.so android.hardware.security.secureclock-V1-ndk.so android.hardware.security.sharedsecret-V1-ndk.so libbinder_ndk.so
+android.hardware.sensors-service.multihal lib64 MISSING_BY_NAME android.hardware.sensors-V1-ndk.so libbinder_ndk.so
+android.hardware.usb-service.unisoc lib64 MISSING_BY_NAME android.hardware.usb-V1-ndk.so libbinder_ndk.so
+android.hardware.wifi@1.0-service lib64 MISSING_BY_NAME
+hostapd lib64 MISSING_BY_NAME android.hardware.wifi.hostapd-V1-ndk.so libbinder_ndk.so
+unionpnp_service lib64 MISSING_BY_NAME libbinder_ndk.so
+urild lib64 MISSING_BY_NAME
+vendor.sprd.hardware.biometrics.face-service lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.sprd.hardware.boot@1.2-service lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.sprd.hardware.broadcastradio@2.0-service lib64 MISSING_BY_NAME
+vendor.sprd.hardware.connmgr@1.0-service lib64 MISSING_BY_NAME
+vendor.sprd.hardware.cplog_svc-service lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.sprd.hardware.enhance-service lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.sprd.hardware.gnss-service lib64 MISSING_BY_NAME android.hardware.gnss-V2-ndk.so libbinder_ndk.so
+vendor.sprd.hardware.hdcp-service-lazy lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.sprd.hardware.ifaa-service lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.sprd.hardware.lights-service lib64 MISSING_BY_NAME android.hardware.light-V2-ndk.so libbinder_ndk.so
+vendor.sprd.hardware.memtrack-service lib64 MISSING_BY_NAME android.hardware.memtrack-V1-ndk.so libbinder_ndk.so
+vendor.sprd.hardware.network-service lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.sprd.hardware.oemlock-service lib64 MISSING_BY_NAME android.hardware.oemlock-V1-ndk.so libbinder_ndk.so
+vendor.sprd.hardware.soter-service lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.sprd.hardware.thermal@2.0-service lib64 MISSING_BY_NAME
+vendor.sprd.hardware.tool-service lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.sprd.hardware.trusty-service lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.sprd.hardware.tui-service lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.sprd.hardware.vibrator-service lib64 MISSING_BY_NAME android.hardware.vibrator-V2-ndk.so libbinder_ndk.so
+vendor.unisoc.hardware.ai_engine-service lib64 MISSING_BY_NAME libbinder_ndk.so
+vendor.unisoc.hardware.power-service lib64 MISSING_BY_NAME android.hardware.power-V3-ndk.so libbinder_ndk.so
+wpa_supplicant lib64 MISSING_BY_NAME android.hardware.wifi.supplicant-V1-ndk.so libbinder_ndk.so
+V39 executables 45 with missing names 35
