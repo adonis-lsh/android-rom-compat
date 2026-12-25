@@ -1,0 +1,8 @@
+/dev/shm/check-nPORxv: recovering journal
+/dev/shm/check-nPORxv: Clearing orphaned inode 1188 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/check-nPORxv: clean, 1316/96000 files, 28043/384000 blocks
+<package name="com.xiaomi.mico.romupdate"
+<package name="lab.x10.check"
+      3 system_app_anr
+      2 system_app_crash
+      1 system_app_native_crash
