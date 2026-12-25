@@ -1,0 +1,32 @@
+P30 DTS SHA256 373251a77ddaa955c74aeede97c1e143b2203f0d5b6370a1d054dbe888187859
+patch count 61
+P30 / V39 GPU Hz [384000000, 512000000, 614400000, 768000000, 850000000] [384000000, 512000000, 614400000, 768000000, 850000000] equal True
+P30 h active/front/sync/back [800, 80, 20, 80]
+P30 v active/front/sync/back [1280, 20, 4, 12]
+P30 76800000 Hz / [980, 1316] = 59.550 Hz
+V39 CF13 h active/front/sync/back [800, 60, 4, 90]
+V39 CF13 v active/front/sync/back [1280, 30, 4, 28]
+V39 CF13 76800000 Hz / [954, 1342] = 59.987 Hz
+P30 PCM [('CapturePCM', 'hw:${CardId},1'), ('PlaybackPCM', 'hw:${CardId},0')]
+V39 playback {'channels': '2', 'rate': '48000', 'period_size': '960', 'period_count': '4', 'format': '0', 'card': 'sprdphone-sc2730', 'device': '3', 'FE_device': 'FE_ST_FAST'}
+V39 record {'channels': '2', 'period_size': '1920', 'period_count': '4', 'format': '0', 'start_threshold': '1920', 'rate': '48000', 'card': 'sprdphone-sc2730', 'device': '2', 'FE_device': 'FE_ST_CAPTURE_DSP'}
+V39 speaker ['HP mix mode', 'DAC LRCLK Select', 'HPL EAR Sel', 'HPL Mixer DACLHPL Switch', 'HPR Mixer DACRHPR Switch', 'HPR Pin Switch', 'Speaker Function', 'Speaker1 Function', 'SpkrLeftOne Sipa Audio Scene', 'SpkrLeftTwo Sipa Audio Scene', 'SpkrRightOne Sipa Audio Scene', 'SpkrRightTwo Sipa Audio Scene']
+UCM vs route XML control counts 10 124 exact overlap []
+vendor_dlkm/lib/modules/mali_kbase.ko ['r41p0-01eac0', 'version=r41p0-01eac0 (UK version 11.38)']
+vendor/lib64/egl/libGLES_mali.so ['/dev/mali', 'r41p0-01eac0']
+original CONTROL passed 2 of 2
+original TEST passed 6 of 12
+32 egl/libGLES_mali.so eglGetDisplay DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+32 hw/android.hardware.graphics.allocator@4.0-impl-arm.so HIDL_FETCH_IAllocator DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+32 hw/android.hardware.graphics.mapper@4.0-impl-arm.so HIDL_FETCH_IMapper DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+64 egl/libGLES_mali.so eglGetDisplay DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+64 hw/android.hardware.graphics.allocator@4.0-impl-arm.so HIDL_FETCH_IAllocator DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+64 hw/android.hardware.graphics.mapper@4.0-impl-arm.so HIDL_FETCH_IMapper DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+relr CONTROL passed 2 of 2
+relr TEST passed 6 of 12
+32 egl/libGLES_mali.so eglGetDisplay DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+32 hw/android.hardware.graphics.allocator@4.0-impl-arm.so HIDL_FETCH_IAllocator DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+32 hw/android.hardware.graphics.mapper@4.0-impl-arm.so HIDL_FETCH_IMapper DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+64 egl/libGLES_mali.so eglGetDisplay DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+64 hw/android.hardware.graphics.allocator@4.0-impl-arm.so HIDL_FETCH_IAllocator DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+64 hw/android.hardware.graphics.mapper@4.0-impl-arm.so HIDL_FETCH_IMapper DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found

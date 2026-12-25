@@ -1,0 +1,46 @@
+CONTROL 32
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 32 Pie/libtinyalsa.so pcm_open
+OK dlopen + dlsym pcm_open
+exit=0
+TEST 32 Pie/libtinyalsa.so mixer_open
+OK dlopen + dlsym mixer_open
+exit=0
+CONTROL 64
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 64 Pie/libtinyalsa.so pcm_open
+OK dlopen + dlsym pcm_open
+exit=0
+TEST 64 Pie/libtinyalsa.so mixer_open
+OK dlopen + dlsym mixer_open
+exit=0
+TEST 32 egl/libGLES_mali.so eglGetDisplay
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 32 libdrm.so drmModeAtomicCommit
+OK dlopen + dlsym drmModeAtomicCommit
+exit=0
+TEST 32 hw/android.hardware.graphics.allocator@4.0-impl-arm.so HIDL_FETCH_IAllocator
+DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+exit=2
+TEST 32 hw/android.hardware.graphics.mapper@4.0-impl-arm.so HIDL_FETCH_IMapper
+DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+exit=2
+TEST 64 egl/libGLES_mali.so eglGetDisplay
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 64 libdrm.so drmModeAtomicCommit
+OK dlopen + dlsym drmModeAtomicCommit
+exit=0
+TEST 64 hw/android.hardware.graphics.allocator@4.0-impl-arm.so HIDL_FETCH_IAllocator
+DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+exit=2
+TEST 64 hw/android.hardware.graphics.mapper@4.0-impl-arm.so HIDL_FETCH_IMapper
+DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+exit=2
+BOARD DONE
+[    5.975911] reboot: Power down

@@ -1,12 +1,17 @@
 """Collect selected V39 objects and recursively include local dependencies missing in Pie."""
 from pathlib import Path
+import sys
+mode=sys.argv[1] if len(sys.argv)>1 else 'board'
+if mode not in ('p30','board'):raise ValueError(mode)
 import re,subprocess,shutil
 v=Path('cache/st03/vendor')
 pie=Path('cache/tree/system')
-dst=Path('cache/board-root/lab')
+dst=Path(f'cache/{mode}-root/lab')
 objects={'hw/'+name+'.so':'HMI' for name in 'vibrator.default thermal.default power.default gralloc.default gps.default audio.usb.default camera.unisoc hwcomposer.unisoc audio.r_submix.default audio.primary.ums9230'.split()}
 objects.update({'hw/libwifi-hal-unisoc.so':'init_wifi_vendor_hal_func_table','hw/android.hardware.graphics.mapper@4.0-impl-arm.so':'HIDL_FETCH_IMapper','android.hardware.sensors@2.X-sprd_subhal.so':'sensorsHalGetSubHal_2_1','hw/android.hardware.camera.provider@2.4-impl-sprd.so':'HIDL_FETCH_ICameraProvider'})
 objects.update({'hw/sensors.unisoc.so':'HMI','libbt-vendor.so':'BLUETOOTH_VENDOR_LIB_INTERFACE'})
+if mode=='p30':
+    objects={'egl/libGLES_mali.so':'eglGetDisplay','libdrm.so':'drmModeAtomicCommit','hw/android.hardware.graphics.allocator@4.0-impl-arm.so':'HIDL_FETCH_IAllocator','hw/android.hardware.graphics.mapper@4.0-impl-arm.so':'HIDL_FETCH_IMapper'}
 todo=[]
 with (dst/'cases').open('w') as out:
     for lib,arch in [('lib','32'),('lib64','64')]:

@@ -1,0 +1,5 @@
+13550795fc57be1592fb15c155727c51bd3f8c75a70b428e24f5f7cf23822c18 https://codeload.github.com/xb-557/p30-linux-build/tar.gz/6bc4174363742645cd328e263d85584759c88254af28af97a981eedcb706f5d1
+3f701eb3e515bce904f99deed1c15605e3460e4e62d869e539315667463d349e https://raw.githubusercontent.com/xb-557/p30-mainline/1374e7fc5e90056000dacb11056d57eab6f0714e0d635b3f1dd3f57f4aade64e/device/root/usr/share/alsa/ucm2/conf.d/P30/HiFi.conf
+c477ee211b7f3e7cd9838bd2026487ae0b454ba0723bea148827f602f9451bf0 https://raw.githubusercontent.com/xb-557/p30-mainline/1374e7fc5e90056000dacb11056d57eab6f0714e0d635b3f1dd3f57f4aade64e/device/root/usr/share/alsa/ucm2/conf.d/P30/P30.conf
+ae4034db8efd8e1511e728df502354a8fa9686c9c9a403af476ce2828a9af604 https://raw.githubusercontent.com/xb-557/p30-mainline/1374e7fc5e90056000dacb11056d57eab6f0714e0d635b3f1dd3f57f4aade64e/docs/status.md
+373251a77ddaa955c74aeede97c1e143b2203f0d5b6370a1d054dbe888187859 https://raw.githubusercontent.com/xb-557/p30-mainline/1374e7fc5e90056000dacb11056d57eab6f0714e0d635b3f1dd3f57f4aade64e/kernel/dts/ums9230-teclast-p30.dts

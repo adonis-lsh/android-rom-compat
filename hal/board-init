@@ -13,6 +13,13 @@ for arch in 32 64; do
   echo "CONTROL $arch"
   LD_LIBRARY_PATH=/system/$l:/system/$l/vndk-sp-28:/system/$l/vndk-28 timeout 5 chroot /rom /vendor/probe$arch /system/$l/hw/audio.a2dp.default.so HMI
   echo "exit=$?"
+  if [ -e /lab/$l/egl/libGLES_mali.so ]; then
+    for sym in pcm_open mixer_open; do
+      echo "TEST $arch Pie/libtinyalsa.so $sym"
+      LD_LIBRARY_PATH=/system/$l:/system/$l/vndk-sp-28:/system/$l/vndk-28 timeout 5 chroot /rom /vendor/probe$arch /system/$l/libtinyalsa.so $sym
+      echo "exit=$?"
+    done
+  fi
 done
 while read l arch name sym; do
   echo "TEST $arch $name $sym"

@@ -2,9 +2,12 @@
 Android Pie bionic libc/include/elf.h lines 251-254 uses experimental tag values.
 """
 from pathlib import Path
+import sys
+mode=sys.argv[1] if len(sys.argv)>1 else 'board'
+if mode not in ('p30','board'):raise ValueError(mode)
 import struct
 tags={36:0x6fffe000,35:0x6fffe001,37:0x6fffe003}
-for f in sorted(Path('cache/board-root/lab').glob('lib*/**/*.so')):
+for f in sorted(Path(f'cache/{mode}-root/lab').glob('lib*/**/*.so')):
     assert not f.is_symlink() and f.stat().st_nlink==1
     b=bytearray(f.read_bytes())
     assert b[:4]==b'\x7fELF' and b[5]==1
@@ -27,4 +30,4 @@ for f in sorted(Path('cache/board-root/lab').glob('lib*/**/*.so')):
         assert struct.unpack_from(word,b,found[37]+width)[0]==width
         for tag,j in found.items():struct.pack_into(word,b,j,tags[tag])
         f.write_bytes(b)
-        print(f.relative_to('cache/board-root/lab'))
+        print(f.relative_to(Path('cache')/(mode+'-root')/'lab'))
