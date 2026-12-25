@@ -1,0 +1,35 @@
+https://raw.githubusercontent.com/azwhikaru/OpenMico_php/3bac0e63362fa29b1d721a7ed1eb073f81369a18/data/firmwares.json
+X08A 1.24.9 https://cdn.cnbj1.fds.api.mi-img.com/xiaoqiang/rom/x08a/payload_1.24.9_90df0.bin
+content-range: bytes 0-150000/731185073
+CrAU v2 metadata SHA256 OK ea25bbd1b2589262114dde9ca153bea66fbd78b6639a204375f051648250b6cf
+dtbo 32768 old_info False op_types {8: 1}
+tee 2531328 old_info False op_types {8: 2}
+vendor 536870912 old_info False op_types {8: 63, 1: 191, 0: 2}
+cache/cdn/x08a.full 731185073 e79eafdbe9769994244ad5ef74dc7c2efb7886042a9163b27d823cd1bdf9fe8a
+cache/cdn/x08a.vendor.img 536870912 beffe23cda5da5787070f35232757eda54de6095075d3c1362e626fd8d3c3d8f
+boot 12296192 old_info False op_types {8: 5, 0: 1}
+system 2147483648 old_info False op_types {8: 632, 0: 12, 1: 380}
+cache/cdn/x08a.full 731185073 e79eafdbe9769994244ad5ef74dc7c2efb7886042a9163b27d823cd1bdf9fe8a
+cache/cdn/x08a.system.img 2147483648 1ed0a9f5800d04d6ee1d86f47392f2be4812c0a482984179f584ab5e27ce9a1b
+lk 446464 old_info False op_types {8: 1}
+preloader 176128 old_info False op_types {8: 1}
+X08C 1.27.6 https://cdn.cnbj1.fds.api.mi-img.com/xiaoqiang/rom/x08c/payload_1.27.6_37cbb.bin
+content-range: bytes 0-150000/770019411
+CrAU v2 metadata SHA256 OK 0088790c050a7a3e4b028a4d8f78ea699bb82e20e993a88088a1a9e4e51958b0
+dtbo 32768 old_info False op_types {8: 1}
+tee 2531328 old_info False op_types {8: 2}
+vendor 536870912 old_info False op_types {8: 62, 1: 192, 0: 2}
+boot 12320768 old_info False op_types {8: 5, 0: 1}
+system 2147483648 old_info False op_types {8: 663, 0: 16, 1: 345}
+lk 446464 old_info False op_types {8: 1}
+preloader 176128 old_info False op_types {8: 1}
+X08E 1.24.9 https://cdn.cnbj1.fds.api.mi-img.com/xiaoqiang/rom/x08e/payload_1.24.9_0f400.bin
+content-range: bytes 0-150000/745108921
+CrAU v2 metadata SHA256 OK dde859fc1ef0fea369a7de230b71d388995c5cf7ff61e31d1a6d4a0753973dd2
+dtbo 40960 old_info False op_types {8: 1}
+tee 2531328 old_info False op_types {8: 2}
+vendor 268435456 old_info False op_types {8: 60, 1: 67, 0: 1}
+boot 12328960 old_info False op_types {8: 5, 0: 1}
+system 1610612736 old_info False op_types {8: 653, 0: 12, 1: 103}
+lk 454656 old_info False op_types {8: 1}
+preloader 176128 old_info False op_types {8: 1}

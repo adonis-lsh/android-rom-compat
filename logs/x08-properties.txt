@@ -1,0 +1,48 @@
+cache/cdn/x08a.system.img /system/build.prop
+ro.build.version.sdk=28
+ro.build.version.release=9
+ro.product.model=X08A
+ro.product.device=mi_x08a
+ro.product.cpu.abilist=armeabi-v7a,armeabi
+ro.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.product.cpu.abilist64=
+ro.build.fingerprint=XiaoAiTongXue/mi_x08a/mi_x08a:9/PPR1.180610.011/572:userdebug/release-keys
+ro.treble.enabled=true
+cache/cdn/x08a.vendor.img /build.prop
+ro.vendor.build.fingerprint=XiaoAiTongXue/mi_x08a/mi_x08a:9/PPR1.180610.011/572:userdebug/release-keys
+ro.board.platform=mt8167
+ro.product.vendor.device=mi_x08a
+<manifest version="1.0" type="device" target-level="3">
+        <name>android.hardware.audio</name>
+        <name>android.hardware.audio.effect</name>
+        <name>android.hardware.graphics.allocator</name>
+        <name>android.hardware.graphics.composer</name>
+        <name>android.hardware.graphics.mapper</name>
+        <name>vendor.mediatek.hardware.atci</name>
+        <name>vendor.mediatek.hardware.camera.ccap</name>
+        <name>vendor.mediatek.hardware.engineermode</name>
+        <name>vendor.mediatek.hardware.keymanage</name>
+        <name>vendor.mediatek.hardware.keymaster_attestation</name>
+        <name>vendor.mediatek.hardware.log</name>
+        <name>vendor.mediatek.hardware.mtkcodecservice</name>
+        <name>vendor.mediatek.hardware.netdagent</name>
+        <name>vendor.mediatek.hardware.nvram</name>
+        <name>vendor.mediatek.hardware.power</name>
+        <name>vendor.mediatek.hardware.pq</name>
+        <name>vendor.mediatek.hardware.wifi.hostapd</name>
+        <name>vendor.mediatek.hardware.wifi.supplicant</name>
+/system/app
+/1335/040755/0/0/MicoOverrides//
+/1341/040755/0/0/MiConnectService//
+/1455/040755/0/0/MicoLauncher//
+/1466/040755/0/0/MicoVoip//
+/1507/040755/0/0/MicoAppStore//
+/system/priv-app
+/125/040755/0/0/MicoSettings//
+/127/040755/0/0/MicoProvision//
+/144/040755/0/0/MicoAccount//
+/172/040755/0/0/MicoRomUpdate//
+/182/040755/0/0/MicoFallbackHome//
+/system/lib
+/1942/040755/0/0/vndk-28//
+/2240/040755/0/0/vndk-sp-28//
