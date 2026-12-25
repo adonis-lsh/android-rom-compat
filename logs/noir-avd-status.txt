@@ -1,0 +1,144 @@
+noir-sdk.txt
+vendor.keymaster-3-0 starts 56 exits {'exited with status 1': 56}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 1 exits {}
+netd starts 1 exits {}
+zygote starts 1 exits {}
+zygote_secondary starts 1 exits {}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 0 exits {}
+vendor.gnss_service starts 0 exits {}
+virt_check starts 0 exits {}
+sys.rescue_boot_count ['1']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout True
+noir-avd.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 21 exits {'received signal 6': 20}
+vendor.camera-provider-2-4 starts 32 exits {'exited with status 1': 31}
+vendor.sensors-hal-1-0 starts 36 exits {'exited with status 1': 35}
+audioserver starts 9 exits {'received signal 11': 7, 'received signal 9': 1}
+netd starts 2 exits {'received signal 9': 1}
+zygote starts 2 exits {'received signal 9': 1}
+zygote_secondary starts 3 exits {'received signal 6': 1, 'received signal 9': 1}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 20 exits {'received signal 31': 19}
+vendor.gnss_service starts 35 exits {'exited with status 1': 34}
+virt_check starts 0 exits {}
+sys.rescue_boot_count ['1', '2']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout True
+noir-avd-audio.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 35 exits {'exited with status 1': 34}
+vendor.sensors-hal-1-0 starts 37 exits {'exited with status 1': 37}
+audioserver starts 10 exits {'received signal 11': 8, 'received signal 9': 1}
+netd starts 2 exits {'received signal 9': 1}
+zygote starts 2 exits {'received signal 9': 1}
+zygote_secondary starts 2 exits {'received signal 6': 1}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 24 exits {'received signal 31': 23}
+vendor.gnss_service starts 37 exits {'exited with status 1': 36}
+virt_check starts 0 exits {}
+sys.rescue_boot_count ['1', '2']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout True
+noir-avd-minimal.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 15 exits {'received signal 11': 12, 'received signal 9': 2}
+netd starts 3 exits {'received signal 9': 2}
+zygote starts 3 exits {'received signal 9': 2}
+zygote_secondary starts 4 exits {'received signal 6': 2, 'received signal 9': 1}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 32 exits {'received signal 31': 31}
+vendor.gnss_service starts 46 exits {'exited with status 1': 45}
+virt_check starts 0 exits {}
+sys.rescue_boot_count ['1', '2', '3']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout True
+noir-avd-mtk.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 3 exits {'received signal 9': 2}
+netd starts 3 exits {'received signal 9': 2}
+zygote starts 3 exits {'received signal 9': 2}
+zygote_secondary starts 3 exits {'received signal 6': 2}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 40 exits {'received signal 31': 40}
+vendor.gnss_service starts 48 exits {'exited with status 1': 48}
+virt_check starts 0 exits {}
+sys.rescue_boot_count ['1', '2', '1']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout True
+noir-avd-lazy.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 4 exits {'received signal 9': 3}
+netd starts 4 exits {'received signal 9': 3}
+zygote starts 4 exits {'received signal 9': 3}
+zygote_secondary starts 4 exits {'received signal 6': 3}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 41 exits {'received signal 31': 40}
+vendor.gnss_service starts 50 exits {'exited with status 1': 49}
+virt_check starts 0 exits {}
+sys.rescue_boot_count ['1', '2', '1']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout True
+noir-avd-dual.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 4 exits {'received signal 9': 3}
+netd starts 4 exits {'received signal 9': 3}
+zygote starts 4 exits {'received signal 9': 3}
+zygote_secondary starts 5 exits {'received signal 6': 3, 'received signal 9': 1}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 47 exits {'received signal 31': 46}
+vendor.gnss_service starts 55 exits {'exited with status 1': 55}
+virt_check starts 0 exits {}
+sys.rescue_boot_count ['1', '2', '3', '1']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout True
+noir-avd-label.txt
+vendor.keymaster-3-0 starts 1 exits {}
+keystore starts 1 exits {}
+vendor.gatekeeper-1-0 starts 1 exits {}
+vendor.camera-provider-2-4 starts 0 exits {}
+vendor.sensors-hal-1-0 starts 0 exits {}
+audioserver starts 1 exits {}
+netd starts 1 exits {}
+zygote starts 1 exits {}
+zygote_secondary starts 1 exits {}
+surfaceflinger starts 1 exits {}
+vendor.media.omx starts 61 exits {'received signal 31': 61}
+vendor.gnss_service starts 63 exits {'exited with status 1': 63}
+virt_check starts 0 exits {}
+sys.rescue_boot_count ['1']
+service.bootanim.exit ['0']
+sys.boot_completed []
+timeout True

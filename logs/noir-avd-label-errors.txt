@@ -1,0 +1,8 @@
+/dev/shm/x10-inspect-J1fkyR: recovering journal
+/dev/shm/x10-inspect-J1fkyR: Clearing orphaned inode 1014 (uid=0, gid=0, mode=0100600, size=16777216)
+/dev/shm/x10-inspect-J1fkyR: clean, 1064/96000 files, 31905/384000 blocks
+batterystats.bin display-manager-state.xml entropy.dat heapdump ifw inputmethod install_sessions last-fstrim overlays.xml package_cache packages.list packages.xml procstats screen_on_time sensor_service uiderrors.txt usagestats users watchlist_report.db watchlist_report.db-shm watchlist_report.db-wal watchlist_settings.xml
+/dev/shm/x10-stacks-9rg1DU: recovering journal
+/dev/shm/x10-stacks-9rg1DU: Clearing orphaned inode 1014 (uid=0, gid=0, mode=0100600, size=16777216)
+/dev/shm/x10-stacks-9rg1DU: clean, 1064/96000 files, 31905/384000 blocks
+Registered updater count 1

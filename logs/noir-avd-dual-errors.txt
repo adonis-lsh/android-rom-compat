@@ -1,0 +1,52 @@
+/dev/shm/x10-inspect-TNJ9aQ: recovering journal
+/dev/shm/x10-inspect-TNJ9aQ: clean, 1092/96000 files, 25532/384000 blocks
+appops.xml battery-saver batterystats.bin display-manager-state.xml dropbox entropy.dat graphicsstats heapdump ifw inputmethod install_sessions job last-fstrim locksettings.db locksettings.db-shm locksettings.db-wal ndebugsocket netpolicy.xml netstats overlays.xml package_cache packages.list packages.xml procstats screen_on_time sensor_service shortcut_service.xml sync uiderrors.txt usagestats users watchlist_report.db watchlist_report.db-shm watchlist_report.db-wal watchlist_settings.xml
+system_server_wtf@1798223734519.txt
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+system_server_wtf@1798223815374.txt
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+system_server_wtf@1798223818785.txt
+Subject: KernelWakelockReader
+android.util.Log$TerribleFailure: neither /proc/wakelocks nor /d/wakeup_sources exists
+	at android.util.Log.wtf(Log.java:299)
+	at android.util.Slog.wtf(Slog.java:82)
+system_server_wtf@1798223878015.txt
+/dev/shm/x10-stacks-9V2osQ: recovering journal
+/dev/shm/x10-stacks-9V2osQ: clean, 1092/96000 files, 25532/384000 blocks
+pid: 937, tid: 937, name: main  >>> zygote <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'couldn't find an OpenGL ES implementation'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 00010483  /system/lib/libEGL.so (android::Loader::open(android::egl_connection_t*)+458)
+    #03 pc 0000ba5f  /system/lib/libEGL.so (android::egl_init_drivers()+54)
+    #04 pc 0000bc49  /system/lib/libEGL.so (eglGetDisplay+60)
+    #05 pc 0007ae5b  /system/lib/libandroid_runtime.so (android_eglGetDisplayInt(_JNIEnv*, _jobject*, int)+30)
+    #06 pc 003958c3  /system/framework/arm/boot-framework.oat (offset 0x38a000) (android.media.EncoderCapabilities.native_get_audio_encoder_cap [DEDUPED]+98)
+pid: 1211, tid: 1211, name: main  >>> zygote <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'couldn't find an OpenGL ES implementation'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 00010483  /system/lib/libEGL.so (android::Loader::open(android::egl_connection_t*)+458)
+    #03 pc 0000ba5f  /system/lib/libEGL.so (android::egl_init_drivers()+54)
+    #04 pc 0000bc49  /system/lib/libEGL.so (eglGetDisplay+60)
+    #05 pc 0007ae5b  /system/lib/libandroid_runtime.so (android_eglGetDisplayInt(_JNIEnv*, _jobject*, int)+30)
+    #06 pc 003958c3  /system/framework/arm/boot-framework.oat (offset 0x38a000) (android.media.EncoderCapabilities.native_get_audio_encoder_cap [DEDUPED]+98)
+pid: 1408, tid: 1408, name: main  >>> zygote <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'couldn't find an OpenGL ES implementation'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 00010483  /system/lib/libEGL.so (android::Loader::open(android::egl_connection_t*)+458)
+    #03 pc 0000ba5f  /system/lib/libEGL.so (android::egl_init_drivers()+54)
+    #04 pc 0000bc49  /system/lib/libEGL.so (eglGetDisplay+60)
+    #05 pc 0007ae5b  /system/lib/libandroid_runtime.so (android_eglGetDisplayInt(_JNIEnv*, _jobject*, int)+30)
+    #06 pc 003958c3  /system/framework/arm/boot-framework.oat (offset 0x38a000) (android.media.EncoderCapabilities.native_get_audio_encoder_cap [DEDUPED]+98)
+Registered updater count 1

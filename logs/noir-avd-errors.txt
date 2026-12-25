@@ -1,0 +1,103 @@
+/dev/shm/x10-inspect-VQvigz: recovering journal
+/dev/shm/x10-inspect-VQvigz: clean, 1085/96000 files, 25484/384000 blocks
+batterystats.bin display-manager-state.xml entropy.dat heapdump ifw install_sessions overlays.xml package_cache packages.list packages.xml procstats screen_on_time uiderrors.txt usagestats users
+/dev/shm/x10-stacks-kMCd1Q: recovering journal
+/dev/shm/x10-stacks-kMCd1Q: clean, 1085/96000 files, 25484/384000 blocks
+pid: 1384, tid: 1384, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.gatekeeper@1.0-service <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Unable to open GateKeeper HAL'
+    #00 pc 0000000000021a7c  /system/lib64/libc.so (abort+124)
+    #01 pc 00000000000080f8  /system/lib64/liblog.so (__android_log_assert+296)
+    #02 pc 0000000000002f30  /vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so (HIDL_FETCH_IGatekeeper+160)
+    #03 pc 00000000000302f8  /system/lib64/vndk-sp-28/libhidltransport.so (_ZZN7android8hardware25PassthroughServiceManager3getERKNS0_11hidl_stringES4_ENKUlPvRKNSt3__112basic_strin
+    #04 pc 000000000002c96c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::openLibs(std::__1::basic_string<char, std::__1::char_traits
+    #05 pc 000000000002ea88  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::get(android::hardware::hidl_string const&, android::hardwar
+    #06 pc 000000000002d92c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::details::getRawServiceInternal(std::__1::basic_string<char, std::__1::char_traits<char
+pid: 1447, tid: 1447, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.gatekeeper@1.0-service <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Unable to open GateKeeper HAL'
+    #00 pc 0000000000021a7c  /system/lib64/libc.so (abort+124)
+    #01 pc 00000000000080f8  /system/lib64/liblog.so (__android_log_assert+296)
+    #02 pc 0000000000002f30  /vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so (HIDL_FETCH_IGatekeeper+160)
+    #03 pc 00000000000302f8  /system/lib64/vndk-sp-28/libhidltransport.so (_ZZN7android8hardware25PassthroughServiceManager3getERKNS0_11hidl_stringES4_ENKUlPvRKNSt3__112basic_strin
+    #04 pc 000000000002c96c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::openLibs(std::__1::basic_string<char, std::__1::char_traits
+    #05 pc 000000000002ea88  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::get(android::hardware::hidl_string const&, android::hardwar
+    #06 pc 000000000002d92c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::details::getRawServiceInternal(std::__1::basic_string<char, std::__1::char_traits<char
+pid: 1410, tid: 1410, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 1480, tid: 1480, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.gatekeeper@1.0-service <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Unable to open GateKeeper HAL'
+    #00 pc 0000000000021a7c  /system/lib64/libc.so (abort+124)
+    #01 pc 00000000000080f8  /system/lib64/liblog.so (__android_log_assert+296)
+    #02 pc 0000000000002f30  /vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so (HIDL_FETCH_IGatekeeper+160)
+    #03 pc 00000000000302f8  /system/lib64/vndk-sp-28/libhidltransport.so (_ZZN7android8hardware25PassthroughServiceManager3getERKNS0_11hidl_stringES4_ENKUlPvRKNSt3__112basic_strin
+    #04 pc 000000000002c96c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::openLibs(std::__1::basic_string<char, std::__1::char_traits
+    #05 pc 000000000002ea88  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::get(android::hardware::hidl_string const&, android::hardwar
+    #06 pc 000000000002d92c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::details::getRawServiceInternal(std::__1::basic_string<char, std::__1::char_traits<char
+pid: 1539, tid: 1539, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.gatekeeper@1.0-service <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Unable to open GateKeeper HAL'
+    #00 pc 0000000000021a7c  /system/lib64/libc.so (abort+124)
+    #01 pc 00000000000080f8  /system/lib64/liblog.so (__android_log_assert+296)
+    #02 pc 0000000000002f30  /vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so (HIDL_FETCH_IGatekeeper+160)
+    #03 pc 00000000000302f8  /system/lib64/vndk-sp-28/libhidltransport.so (_ZZN7android8hardware25PassthroughServiceManager3getERKNS0_11hidl_stringES4_ENKUlPvRKNSt3__112basic_strin
+    #04 pc 000000000002c96c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::openLibs(std::__1::basic_string<char, std::__1::char_traits
+    #05 pc 000000000002ea88  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::get(android::hardware::hidl_string const&, android::hardwar
+    #06 pc 000000000002d92c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::details::getRawServiceInternal(std::__1::basic_string<char, std::__1::char_traits<char
+pid: 1318, tid: 1318, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.gatekeeper@1.0-service <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Unable to open GateKeeper HAL'
+    #00 pc 0000000000021a7c  /system/lib64/libc.so (abort+124)
+    #01 pc 00000000000080f8  /system/lib64/liblog.so (__android_log_assert+296)
+    #02 pc 0000000000002f30  /vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so (HIDL_FETCH_IGatekeeper+160)
+    #03 pc 00000000000302f8  /system/lib64/vndk-sp-28/libhidltransport.so (_ZZN7android8hardware25PassthroughServiceManager3getERKNS0_11hidl_stringES4_ENKUlPvRKNSt3__112basic_strin
+    #04 pc 000000000002c96c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::openLibs(std::__1::basic_string<char, std::__1::char_traits
+    #05 pc 000000000002ea88  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::get(android::hardware::hidl_string const&, android::hardwar
+    #06 pc 000000000002d92c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::details::getRawServiceInternal(std::__1::basic_string<char, std::__1::char_traits<char
+pid: 1301, tid: 1301, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 1341, tid: 1341, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.gatekeeper@1.0-service <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Unable to open GateKeeper HAL'
+    #00 pc 0000000000021a7c  /system/lib64/libc.so (abort+124)
+    #01 pc 00000000000080f8  /system/lib64/liblog.so (__android_log_assert+296)
+    #02 pc 0000000000002f30  /vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so (HIDL_FETCH_IGatekeeper+160)
+    #03 pc 00000000000302f8  /system/lib64/vndk-sp-28/libhidltransport.so (_ZZN7android8hardware25PassthroughServiceManager3getERKNS0_11hidl_stringES4_ENKUlPvRKNSt3__112basic_strin
+    #04 pc 000000000002c96c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::openLibs(std::__1::basic_string<char, std::__1::char_traits
+    #05 pc 000000000002ea88  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::get(android::hardware::hidl_string const&, android::hardwar
+    #06 pc 000000000002d92c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::details::getRawServiceInternal(std::__1::basic_string<char, std::__1::char_traits<char
+pid: 1360, tid: 1360, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.gatekeeper@1.0-service <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'Unable to open GateKeeper HAL'
+    #00 pc 0000000000021a7c  /system/lib64/libc.so (abort+124)
+    #01 pc 00000000000080f8  /system/lib64/liblog.so (__android_log_assert+296)
+    #02 pc 0000000000002f30  /vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so (HIDL_FETCH_IGatekeeper+160)
+    #03 pc 00000000000302f8  /system/lib64/vndk-sp-28/libhidltransport.so (_ZZN7android8hardware25PassthroughServiceManager3getERKNS0_11hidl_stringES4_ENKUlPvRKNSt3__112basic_strin
+    #04 pc 000000000002c96c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::openLibs(std::__1::basic_string<char, std::__1::char_traits
+    #05 pc 000000000002ea88  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::PassthroughServiceManager::get(android::hardware::hidl_string const&, android::hardwar
+    #06 pc 000000000002d92c  /system/lib64/vndk-sp-28/libhidltransport.so (android::hardware::details::getRawServiceInternal(std::__1::basic_string<char, std::__1::char_traits<char
+pid: 1356, tid: 1356, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+Registered updater count 1

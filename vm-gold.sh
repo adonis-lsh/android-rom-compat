@@ -65,7 +65,14 @@ finish_lab() {
  unlink "$data"
 }
 trap finish_lab EXIT
-if [ "${RESUME_LAB:-0}" = 1 ]; then
+if [[ -n ${AVD_RESTART:-} ]];then
+ [[ $scratch = /dev/shm && ${SDK_BOARD:-0} = 1 && ${RESUME_LAB:-0} = 0 && ${KEEP_LAB:-0} = 0 ]]
+ [[ $AVD_RESTART =~ ^/dev/shm/resume-[0-9]+\.ext4$ && ! -L $AVD_RESTART && -O $AVD_RESTART ]]
+ [[ $(stat -c %h "$AVD_RESTART") = 1 && $(stat -c %s "$AVD_RESTART") = 1572864000 ]]
+ echo "Restart isolated lab from $AVD_RESTART"
+ cp --sparse=always "$AVD_RESTART" "$data"
+ e2fsck -p "$data" || [ "$?" = 1 ]
+elif [ "${RESUME_LAB:-0}" = 1 ]; then
  [[ ${2:-} = lab || ${2:-} = noir || ${2:-} = virtio ]]
  cp --sparse=always cache/goldfish/boot-cache.ext4 "$data"
  e2fsck -p "$data" || [ "$?" = 1 ]
@@ -90,5 +97,6 @@ if [[ ${SDK_BOARD:-0} = 1 ]];then
  [[ ${RESUME_LAB:-0} = 0 && ${KEEP_LAB:-0} = 0 ]]
  lan+=,restrict=on
  ln "$data" "$scratch/resume-$$.ext4"
+ echo "Isolated AVD volume $scratch/resume-$$.ext4 ($data)"
 fi
 timeout "${LIMIT:-225}" qemu-system-aarch64 -M virt,gic-version=2 -accel tcg,thread=multi -cpu cortex-a57 -m 2048 -smp 2 -display none -monitor none -nodefaults -serial "$serial" -no-reboot -kernel "$d.kernel" -initrd "$d.cpio" -append "console=ttyAMA0 loglevel=7 panic=1 androidboot.hardware=virtlab security=selinux $diag" -drive file="$data",format=raw,if=none,id=usr -device virtio-blk-device,drive=usr -drive file=cache/x10a/system.img,format=raw,if=none,id=sys,readonly=on -device virtio-blk-device,drive=sys -drive file="$vendor",format=raw,if=none,id=ven,readonly=on -device virtio-blk-device,drive=ven -netdev "$lan" -device virtio-net-device,netdev=lan

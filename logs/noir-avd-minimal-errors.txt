@@ -1,0 +1,125 @@
+/dev/shm/x10-inspect-5CXBNY: recovering journal
+/dev/shm/x10-inspect-5CXBNY: clean, 1068/96000 files, 25636/384000 blocks
+batterystats.bin display-manager-state.xml entropy.dat heapdump ifw inputmethod install_sessions last-fstrim netstats overlays.xml package_cache packages.list packages.xml procstats screen_on_time sensor_service uiderrors.txt usagestats users watchlist_report.db watchlist_report.db-shm watchlist_report.db-wal watchlist_settings.xml
+/dev/shm/x10-stacks-8bDYMr: recovering journal
+/dev/shm/x10-stacks-8bDYMr: clean, 1068/96000 files, 25636/384000 blocks
+pid: 1483, tid: 1483, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 1561, tid: 1561, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 1135, tid: 1135, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 1151, tid: 1151, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 1194, tid: 1194, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 939, tid: 939, name: main  >>> zygote <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'couldn't find an OpenGL ES implementation'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 00010483  /system/lib/libEGL.so (android::Loader::open(android::egl_connection_t*)+458)
+    #03 pc 0000ba5f  /system/lib/libEGL.so (android::egl_init_drivers()+54)
+    #04 pc 0000bc49  /system/lib/libEGL.so (eglGetDisplay+60)
+    #05 pc 0007ae5b  /system/lib/libandroid_runtime.so (android_eglGetDisplayInt(_JNIEnv*, _jobject*, int)+30)
+    #06 pc 003958c3  /system/framework/arm/boot-framework.oat (offset 0x38a000) (android.media.EncoderCapabilities.native_get_audio_encoder_cap [DEDUPED]+98)
+pid: 1220, tid: 1220, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 1261, tid: 1261, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 1337, tid: 1337, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 1400, tid: 1400, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 1440, tid: 1440, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+pid: 1259, tid: 1259, name: main  >>> zygote <<<
+signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
+Abort message: 'couldn't find an OpenGL ES implementation'
+    #00 pc 0001cc86  /system/lib/libc.so (abort+58)
+    #01 pc 00006ccd  /system/lib/liblog.so (__android_log_assert+156)
+    #02 pc 00010483  /system/lib/libEGL.so (android::Loader::open(android::egl_connection_t*)+458)
+    #03 pc 0000ba5f  /system/lib/libEGL.so (android::egl_init_drivers()+54)
+    #04 pc 0000bc49  /system/lib/libEGL.so (eglGetDisplay+60)
+    #05 pc 0007ae5b  /system/lib/libandroid_runtime.so (android_eglGetDisplayInt(_JNIEnv*, _jobject*, int)+30)
+    #06 pc 003958c3  /system/framework/arm/boot-framework.oat (offset 0x38a000) (android.media.EncoderCapabilities.native_get_audio_encoder_cap [DEDUPED]+98)
+pid: 1465, tid: 1465, name: audioserver  >>> /system/bin/audioserver <<<
+signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+    #00 pc 0000613a  /system/lib/libaudio_param_parser-sys.so (registerAudioParameterChangedCallback+354)
+    #01 pc 00009449  /system/lib/libaudio_param_parser-sys.so (appHandleParseXml+296)
+    #02 pc 000092e1  /system/lib/libaudio_param_parser-sys.so (appHandleGetInstance+56)
+    #03 pc 0000d985  /system/lib/libaudiopolicycustomextensions.so (android::AudioPolicyManagerCustomImpl::AudioPolicyManagerCustomImpl()+164)
+    #04 pc 00000823  /system/lib/libaudiopolicymanager.so (createAudioPolicyManager+14)
+    #05 pc 000067ad  /system/lib/libaudiopolicyservice.so (android::AudioPolicyService::onFirstRef()+280)
+    #06 pc 000038b1  /system/bin/audioserver (android::BinderService<android::AudioPolicyService>::publish(bool, int)+72)
+Registered updater count 1

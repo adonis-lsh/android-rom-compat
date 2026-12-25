@@ -20,4 +20,3 @@ for run in ('noir','noir-ipc','noir-nosensors','noir-alarm'):
         print(part.splitlines()[0],part.splitlines()[1])
         for line in part.splitlines():
             if '.vdex' in line or '__stack_chk_fail' in line: print(line.strip())
-    print()

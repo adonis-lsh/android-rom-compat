@@ -1,0 +1,17 @@
+egl/libGLES_mali.so same_process_hal_file
+libladder.so same_process_hal_file
+libgralloc_extra.so same_process_hal_file
+libged.so same_process_hal_file
+libgpu_aux.so same_process_hal_file
+vendor.mediatek.hardware.mms@1.5.so same_process_hal_file
+vendor.mediatek.hardware.mms@1.4.so same_process_hal_file
+vendor.mediatek.hardware.mms@1.3.so same_process_hal_file
+vendor.mediatek.hardware.mms@1.2.so same_process_hal_file
+vendor.mediatek.hardware.mms@1.1.so same_process_hal_file
+vendor.mediatek.hardware.mms@1.0.so same_process_hal_file
+libdpframework.so same_process_hal_file
+vendor.mediatek.hardware.pq@2.0.so same_process_hal_file
+libpq_prot.so same_process_hal_file
+libm4u.so same_process_hal_file
+libion_mtk.so same_process_hal_file
+libion_ulit.so same_process_hal_file

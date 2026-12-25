@@ -13,7 +13,6 @@ update check 0
 #01 pc 000000000006f41c  /system/lib64/libc.so (__stack_chk_fail+20)
 #04 pc 0000000000007e78  /system/framework/oat/arm64/mediatek-services.vdex (com.mediatek.amplus.AlarmManagerPlus.<init>+16)
 #10 pc 000000000000c8de  /system/framework/oat/arm64/mediatek-services.vdex (com.mediatek.server.MtkAlarmManagerService.initAlarmGrouping+62)
-
 noir-ipc
 IR requests 0
 sensor requests 2
@@ -27,7 +26,6 @@ update check 0
 #07 pc 0000000000004a12  /system/framework/boot-mediatek-common.vdex (com.mediatek.common.jpe.a.a+14)
 #13 pc 000000000000846c  /system/framework/oat/arm64/mediatek-services.vdex (com.mediatek.amplus.PowerSavingUtils.init+10)
 #19 pc 000000000000844a  /system/framework/oat/arm64/mediatek-services.vdex (com.mediatek.amplus.PowerSavingUtils.<init>+60)
-
 noir-nosensors
 IR requests 0
 sensor requests 0
@@ -40,7 +38,6 @@ update check 0
 #01 pc 000000000006f41c  /system/lib64/libc.so (__stack_chk_fail+20)
 1275, tid: 1275, name: system_server  >>> system_server <<< signal 6 (SIGABRT), code -6 (SI_TKILL), fault addr --------
 #01 pc 000000000006f41c  /system/lib64/libc.so (__stack_chk_fail+20)
-
 noir-alarm
 IR requests 0
 sensor requests 4
@@ -49,4 +46,3 @@ zygote exits ['received signal 9', 'received signal 9']
 netd exits ['received signal 9', 'received signal 9']
 boot completed 0
 update check 0
-

@@ -1,0 +1,114 @@
+#!/bin/bash
+# Stock Android 9 SDK vendor with only virtual board configuration and display adaptations.
+set -euo pipefail
+source ./env
+d=$(mktemp -d /dev/shm/x10-avd.XXXXXX)
+cleanup() {
+ for f in "$d"/audio_param/*.xml "$d"/egl32-*.so "$d"/{vendor.img,dirlabel,dirlabel-lib,dirlabel-egl,features.xml,mtk-impl,mtk-intf,manifest.xml,prop,commands,config,rc,fstab,vendor_file,vendor_configs_file,same_process_hal_file,egl-list};do
+  if [[ -f $f ]];then unlink "$f";fi
+ done
+ if [[ -d $d/audio_param ]];then rmdir "$d/audio_param";fi
+ rmdir "$d"
+}
+trap cleanup EXIT
+img=$d/vendor.img
+cp --sparse=always cache/sf/vendor.ext4 "$img"
+if [[ ${AVD_EGL32:-0} = 1 ]];then
+ e2fsck -fp "$img" || test $? = 1
+ resize2fs "$img" 192M
+ python3 avd-egl32.py "$d" >"$d/egl-list"
+fi
+debugfs -R 'cat /build.prop'  "$img" >"$d/prop"
+cat >>"$d/prop" <<'PROPS'
+
+debug.sf.nobootanimation=1
+persist.vendor.duraspeed.support=0
+persist.vendor.duraspeed.app.on=0
+persist.vendor.alarmgroup=0
+ro.vendor.mtk_bg_power_saving_support=0
+PROPS
+if [[ ${AVD_LAZY_GL:-0} = 1 ]];then echo ro.zygote.disable_gl_preload=true >>"$d/prop";fi
+if [[ ${AVD_AUDIO:-0} = 1 ]];then
+ echo 'ro.hardware.gatekeeper=ranchu' >> "$d/prop"
+ debugfs -R "rdump /etc/audio_param $d" cache/x10a/vendor.img
+ test -s "$d/audio_param/AudioParamOptions.xml"
+fi
+echo '/dev/block/vdc /data ext4 noatime,nosuid,nodev wait,check' >"$d/fstab"
+printf 'on fs\n    mount_all /vendor/etc/fstab.virtlab\n' >"$d/rc"
+sed '/^on boot/,$d' x10-check.rc >>"$d/rc"
+add(){
+ printf 'u:object_r:%s:s0\0' "$3" > "$d/$3"
+ printf 'u:object_r:vendor_file:s0\0' >"$d/vendor_file"
+ echo "write $1 $2"
+ echo "set_inode_field $2 mode 0100644"
+ echo "ea_set -f $d/$3 $2 security.selinux"
+}
+lab=cache/sf-swift-root/lab/lib64
+{
+ if [[ -d $d/audio_param ]];then
+  echo 'mkdir /etc/audio_param'
+  echo 'set_inode_field /etc/audio_param mode 040755'
+  echo "ea_set -f $d/vendor_configs_file /etc/audio_param security.selinux"
+  for f in "$d"/audio_param/*.xml;do add "$f" "/etc/audio_param/${f##*/}" vendor_configs_file;done
+ fi
+ if [[ ${AVD_MINIMAL:-0} = 1 ]];then
+  python3 - "$d/manifest.xml" "${AVD_LIMITED:-0}" <<'PYTHON'
+from pathlib import Path
+from xml.etree import ElementTree as ET
+import sys
+t=ET.parse('cache/sf/extract/manifest.xml')
+root=t.getroot()
+targets=['android.hardware.sensors','android.hardware.camera.provider']
+if sys.argv[2]=='1': targets.extend(['android.hardware.gnss','android.hardware.media.omx'])
+for tag in targets:
+    matches=[h for h in root.findall('hal') if h.findtext('name')==tag]
+    assert len(matches)==1
+    root.remove(matches[0])
+t.write(sys.argv[1])
+PYTHON
+  if [[ ${AVD_LIMITED:-0} = 1 ]];then
+   for v in gnss media.omx;do echo "rm /etc/init/android.hardware.$v@1.0-service.rc";done
+   core=/etc/permissions/handheld_core_hardware.xml
+   sed -E '/<feature name="android.hardware.(location.gps|camera[^"]*|sensor[.][^"]*)"/d' "cache/sf/extract$core" >"$d/features.xml"
+   echo "rm $core"
+   add "$d/features.xml" "$core" vendor_configs_file
+  fi
+  echo 'rm /manifest.xml'
+  add "$d/manifest.xml" /manifest.xml vendor_configs_file
+  echo 'rm /etc/init/android.hardware.sensors@1.0-service.rc'
+  echo 'rm /etc/init/android.hardware.camera.provider@2.4-service_64.rc'
+  for file in cache/sf/extract/etc/permissions/android.hardware.camera*.xml;do echo "rm /etc/permissions/${file##*/}";done
+ fi
+ if [[ ${MTK_AUDIO:-0} = 1 ]];then
+  debugfs -R 'cat /lib64/hw/android.hardware.audio@4.0-impl-mediatek.so' cache/x10a/vendor.img >"$d/mtk-impl"
+  debugfs -R 'cat /lib64/vendor.mediatek.hardware.audio@4.1.so' cache/x10a/vendor.img >"$d/mtk-intf"
+  readelf -h "$d/mtk-impl" |grep -q AArch64
+  readelf -h "$d/mtk-intf" |grep -q AArch64
+  echo 'rm /lib64/hw/android.hardware.audio@4.0-impl.so'
+  add "$d/mtk-impl" /lib64/hw/android.hardware.audio@4.0-impl-mediatek.so vendor_file
+  add "$d/mtk-intf" /lib64/vendor.mediatek.hardware.audio@4.1.so vendor_file
+ fi
+ if [[ -f $d/egl-list ]];then
+  for dir in /lib /lib/egl;do
+   echo "mkdir $dir"
+   echo "set_inode_field $dir mode 040755"
+   debugfs -R "ea_get -f $d/dirlabel $dir security.selinux" cache/x10a/vendor.img 2>/dev/null
+   cp "$d/dirlabel" "$d/dirlabel-${dir##*/}"
+   echo "ea_set -f $d/dirlabel-${dir##*/} $dir security.selinux"
+  done
+  while read -r path label;do add "$d/egl32-${path##*/}" "/lib/$path" "$label";done <"$d/egl-list"
+ fi
+ echo 'rm /build.prop'
+ add "$d/prop" /build.prop vendor_file
+ add "$d/rc" /etc/init/hw/init.virtlab.rc vendor_configs_file
+ add "$d/fstab" /etc/fstab.virtlab vendor_configs_file
+ for f in cache/sf/extract/lib64/egl/*.so;do echo "rm /lib64/egl/${f##*/}";done
+ for f in "$lab"/egl/*.so;do add "$f" "/lib64/egl/${f##*/}" same_process_hal_file;done
+ add "$lab/libGLESv1_CM_ss.so" /lib64/libGLESv1_CM_ss.so same_process_hal_file
+ add cache/x10a/sink.so /lib64/hw/hwcomposer.default.so vendor_file
+} > "$d/commands"
+debugfs -w -f "$d/commands" "$img"
+for f in /etc/selinux/precompiled_sepolicy /bin/hw/android.hardware.keymaster@3.0-service /lib64/hw/android.hardware.keymaster@3.0-impl.so;do
+ debugfs -R "cat $f" "$img" 2>/dev/null |cmp - "cache/sf/extract$f"
+done
+BOARD_NOIR=$img SDK_BOARD=1 RESUME_LAB=0 KEEP_LAB=0 LIMIT=${LIMIT:-260} bash vm-gold.sh 4.4 noir
