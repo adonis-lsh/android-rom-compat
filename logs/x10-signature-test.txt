@@ -1,0 +1,4 @@
+cache/x10a/system.img: OK
+cache/x10a/vendor.img: OK
+PASS baseline
+PASS incomplete file rejected

@@ -1,6 +1,6 @@
 # X10A 2.11.3 全量 OTA 与晓星 V39 对照实验
 
-用户提供的[小米 CDN 链接](https://cdn.cnbj1.fds.api.mi-img.com/xiaoqiang/rom/x10a/payload_2.11.3_0a62c.bin)已实际下载，目标样本确认。2.11.3 来自文件名，系统内部增量构建号为 114。未独立验证厂商签名，也不能凭此认定澎湃 OS 品牌或最新版本。
+用户提供的[小米 CDN 链接](https://cdn.cnbj1.fds.api.mi-img.com/xiaoqiang/rom/x10a/payload_2.11.3_0a62c.bin)已实际下载，目标样本确认。2.11.3 来自文件名，系统内部增量构建号为 114。已用原始系统内置公钥核对两层签名。没有包外独立信任锚，不能据此认定澎湃 OS 品牌或最新版本。
 
 ## 完整性及身份
 
@@ -38,3 +38,21 @@ bash vm-x10.sh x10a
 上节历史双盘实验使用提交 fd04204 的脚本。该实验的启动前 root Binder 探针干扰了原厂 servicemanager 注册，日志有 bad uid 1000 != 0，不能把它归因于原厂系统。更新的 vm-x10.sh x10a 去掉探针，挂载临时可写 ext4 数据盘，仍保留 SELinux、只读 System 和 Vendor。[本次日志](logs/x10-data.txt) 未再出现该 UID 报错。SurfaceFlinger 收到信号 11，硬件合成服务收到信号 6。lmkd 多次退出触发 init 重启到 bootloader，退出原因尚未定位。无图形输出或网络，未执行 OTA 查询。上述现象仅限 QEMU。
 
 GitHub 代码和 Issues 检索 xiaoqiang/rom/x10a/ 及型号与 2.11.3 的组合没有查到更新包，连已知地址也未被检索到，无法据此判断最新版本。需用更新包的 System 属性或可信发布资料确认 SDK 33。
+
+## 原版载荷签名复核
+
+[脚本](verify-x10a.py)用 debugfs 只读提取原始 2.11.3 System 中的 update-payload-key.pub.pem 和 otacerts.zip 内的 releasekey.x509.pem，核对两者公钥的 DER SPKI 摘要。OpenSSL 标准验证接口分别核验 CrAU v2 的元数据签名和载荷签名，再检查整包 SHA-256、清单操作类型和旧分区依赖。未执行更新引擎。
+
+```bash
+source ./env
+python3 verify-x10a.py cache/x10a/payload.bin
+bash check-probe/test-baseline.sh
+```
+
+[签名日志](logs/x10-signature.txt)显示两次验证均通过。[回归测试](logs/x10-signature-test.txt)重新核对 System 和 Vendor，验证完整文件成功，截断副本被拒绝。[官方 CDN 的 HEAD 复查](logs/x10-cdn-recheck.txt)仍为 812814159 字节，Last-Modified 是 2023-03-31。对象修改时间不代表编译或推送时间。
+
+适用范围为与基线相同公钥、相同单签名编码的 CrAU v2 原始 bin。其他格式或换钥需要单独核对，不可仅因本工具无法验证就判定文件有问题。这里的信任材料来自同一基线，不能独立证明发行方、机型适用性或当前可升级版本。候选包还需从原厂更新结果确认型号、版本及包类型，并对其 System 的 build.prop 做独立检查。
+
+## 最新全量包取得条件
+
+[原厂程序记录](logs/updater-audit.txt)显示普通检查采用响应的 upgradeInfo，取得链接、版本、大小及元数据。检查按钮本身没有保证全量的含义。另有更新引擎报告错误码 20 后请求全量的分支，成功后会发送执行更新的消息。实验没有触发该路径，也没有安装或刷写。目前可复核的[两次手动检查](X10-MENU.md)只确认客户端执行了检查。未获得服务器返回的新版信息。

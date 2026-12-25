@@ -1,0 +1,15 @@
+Baseline SPKI SHA-256 14b8d4440a38301fa3af085bf243728f1cacee27f19b01d0eaf9ec532b3b36d1
+Baseline OTA certificate SPKI matches update_engine key
+Metadata signature verified
+Payload signature verified
+File SHA-256 a610f8fc7b2d5eaa265456cd9ea86acdae8db6f52e136eb6bc0930aca30b70f2
+boot 8 [0, 1, 8]
+dtbo 4 [1, 8]
+system 1536 [0, 1, 8]
+vendor 256 [0, 1, 8]
+vbmeta 1 [8]
+logo 1 [8]
+lk 1 [8]
+tee 1 [8]
+preloader 1 [8]
+Full replacement manifest confirmed. Version and deployment eligibility require separate evidence.
