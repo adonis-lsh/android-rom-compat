@@ -4,7 +4,7 @@
 set -euo pipefail
 source ./env
 p=$1
-qemu-system-aarch64 -M "virt,gic-version=2,dumpdtb=$p.dtb" -cpu cortex-a57 -m 2048 -smp 2 -display none -nodefaults -monitor none -serial stdio
+qemu-system-aarch64 -M "virt,gic-version=2,dumpdtb=$p.dtb" -cpu cortex-a57 -m 2048 -smp "${LAB_CPUS:-2}" -display none -nodefaults -monitor none -serial stdio
 node=/battery@bf100000
 fdtput -c "$p.dtb" "$node"
 fdtput -t s "$p.dtb" "$node" compatible google,goldfish-battery

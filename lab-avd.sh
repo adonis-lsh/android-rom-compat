@@ -78,6 +78,12 @@ PYTHON
    if [[ $AVD_LIMITED = 1 ]];then echo 'rm /etc/init/android.hardware.media.omx@1.0-service.rc';fi
    core=/etc/permissions/handheld_core_hardware.xml
    sed -E '/<feature name="android.hardware.(location.gps|camera[^"]*|sensor[.][^"]*)"/d' "cache/sf/extract$core" >"$d/features.xml"
+   # Offline framework-adapter test only. No RF controller or pairing support.
+   if [[ ${BT_FRAMEWORK:-0} = 1 ]];then
+    [[ ${SETTINGS_PROBE:-0} = 1 && ${OTA_TUNNEL:-0} = 0 ]]
+    sed -i '/<\/permissions>/i\    <feature name="android.hardware.bluetooth"/>' "$d/features.xml"
+    grep -q '<feature name="android.hardware.bluetooth"/>' "$d/features.xml"
+   fi
    echo "rm $core"
    add "$d/features.xml" "$core" vendor_configs_file
   fi
@@ -125,6 +131,9 @@ PYTHON
    [[ -n ${PANEL_DIR:-} && ${SETTINGS_PROBE:-0} = 1 ]]
    cat display/touch.cil >>"$d/battery.cil"
    cat display/touch.rc >>"$d/rc"
+   if [[ ${LATE_TOUCH:-0} = 1 ]];then
+    printf '    disabled\n\non property:sys.boot_completed=1\n    start vendor.lab-panel\n' >>"$d/rc"
+   fi
    add cache/x10a/lab-panel /bin/lab-panel vendor_lab_panel_exec
    echo "set_inode_field /bin/lab-panel mode 0100755"
   fi

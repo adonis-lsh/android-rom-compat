@@ -1,6 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 source ./env
+[[ ${LAB_CPUS:-2} =~ ^[24]$ ]] || exit 2
 ver=${1:-4.4}
 if [[ ${2:-} = noir ]]; then : "${BOARD_NOIR:?use lab-noir.sh}";fi
 vendor=cache/x10a/updatecheck.img
@@ -128,4 +129,5 @@ if [[ -n ${PANEL_DIR:-} ]];then
   hardware+=(-chardev "socket,id=touch,path=$PANEL_DIR/wire" -device virtserialport,nr=2,chardev=touch,name=lab.touch)
  fi
 fi
-timeout "${LIMIT:-225}" qemu-system-aarch64 -M virt,gic-version=2 -accel tcg,thread=multi -cpu cortex-a57 -m 2048 -smp 2 -display none -monitor none -nodefaults -serial "$serial" -no-reboot "${hardware[@]}" -kernel "$d.kernel" -initrd "$d.cpio" -append "console=ttyAMA0 loglevel=7 panic=1 androidboot.hardware=virtlab security=selinux $diag" -drive file="$data",format=raw,if=none,id=usr -device virtio-blk-device,drive=usr -drive file=cache/x10a/system.img,format=raw,if=none,id=sys,readonly=on -device virtio-blk-device,drive=sys -drive file="$vendor",format=raw,if=none,id=ven,readonly=on -device virtio-blk-device,drive=ven -netdev "$lan" -device virtio-net-device,netdev=lan
+echo "Virtual CPUs ${LAB_CPUS:-2}"
+timeout "${LIMIT:-225}" qemu-system-aarch64 -M virt,gic-version=2 -accel tcg,thread=multi -cpu cortex-a57 -m 2048 -smp "${LAB_CPUS:-2}" -display none -monitor none -nodefaults -serial "$serial" -no-reboot "${hardware[@]}" -kernel "$d.kernel" -initrd "$d.cpio" -append "console=ttyAMA0 loglevel=7 panic=1 androidboot.hardware=virtlab security=selinux $diag" -drive file="$data",format=raw,if=none,id=usr -device virtio-blk-device,drive=usr -drive file=cache/x10a/system.img,format=raw,if=none,id=sys,readonly=on -device virtio-blk-device,drive=sys -drive file="$vendor",format=raw,if=none,id=ven,readonly=on -device virtio-blk-device,drive=ven -netdev "$lan" -device virtio-net-device,netdev=lan

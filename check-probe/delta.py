@@ -13,9 +13,10 @@ def snapshot(name):
         def fs(cmd):return sp.check_output(['debugfs','-R',cmd,t],stderr=sp.DEVNULL)
         data=fs('cat /media/0/Android/data/com.xiaomi.mico.romupdate/files/log/MicoRomUpdate.log')
         markers=[]
-        for file in ('boot-received','startActivity-returned'):
-            stat=fs('stat /data/lab.x10.check/files/'+file)
-            markers.append((file,re.findall(rb'mtime:\s+([0-9a-fx:]+)',stat)))
+        for package in ('lab.x10.check','lab.x10.settings'):
+            for file in ('boot-received','startActivity-returned'):
+                stat=fs('stat /data/'+package+'/files/'+file)
+                markers.append((package+' '+file,re.findall(rb'mtime:\s+([0-9a-fx:]+)',stat)))
         return data,markers
 old,prior=snapshot(sys.argv[1])
 new,after=snapshot(sys.argv[2])

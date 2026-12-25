@@ -25,3 +25,18 @@ python3 display/evidence.py logs/screens/check-update.png logs/noir-avd-mid-disp
 ```
 
 dualgl 组与 linear 组从同一个旧卷 79515 开始。dualgl 改用 960×600 并加上 SWIFT32=1，收到虚拟触摸设备上线消息，但出现两次 [android.ui 看门狗阻塞](logs/noir-avd-dualgl-errors.txt)，主动停止，未点按。多项条件不同，不能将故障归因于某一个库。这两组使用更名前的设置探针。为减少与已存在的检查探针包名冲突，后续 SETTINGS_PROBE=1 生成独立的 lab.x10.settings，原厂 APK 不参与重签名。
+
+## 从设置菜单进入
+
+menu 组从 mid 测试卷 96983 重启。两次 android.ui 阻塞，手动停止。旧任务表中的 CheckUpdateActivity 来自上轮，本次没有新增应用事件。测试进行中修改了启动脚本，模拟器退出后外层 Bash 报 EOF，故不能视为脚本正常退出。修改后的脚本单独通过语法检查。
+late 组从 82664 启动，LATE_TOUCH=1 把实验触摸服务启动推迟到 sys.boot_completed=1。出现 android.display 阻塞后手动停止，未收到触摸就绪。不同实验的数据卷及宿主负载不同，不能确定单一根因。
+
+quad 组仅改 QEMU 处理器数，串口显示 NR_CPUS=4 但 nr_cpu_ids=2。原因是附带电池节点的设备树仍按双核生成。发现后立即停止，将 goldfish-power.sh 和 vm-gold.sh 的处理器数统一由 LAB_CPUS 设置。four 组实测内核输出 SMP: Total of 4 processors activated.
+
+four 组从 82664 运行。开机和触摸就绪均成功，[新增标记](logs/noir-avd-four-delta.txt)表明启动设置的调用已经返回，但[崩溃栈](logs/noir-avd-four-errors.txt)出现 com.xiaomi.mico.settings 对空对象调用 BluetoothAdapter.getName()。没有点按，人工停止。
+bt 组在同一基线上启用 BT_FRAMEWORK。实验板只声明经典蓝牙功能以启动框架 BluetoothManagerService，未接入蓝牙硬件、未指定地址或设备名。仅允许隔离实验，不能据此认为蓝牙驱动可用。
+
+```bash
+SETTINGS_PROBE=1 bash check-probe/build.sh
+BT_FRAMEWORK=1 LAB_CPUS=4 LATE_TOUCH=1 LINEAR_PANEL=1 MID_PANEL=1 TOUCH_PANEL=1 SETTINGS_PROBE=1 LIMIT=1050 bash display/run.sh /dev/shm/resume-82664.ext4
+```
