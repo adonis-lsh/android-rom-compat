@@ -1,0 +1,5 @@
+  at android.os.BinderProxy.transactNative(Native method)
+  at android.os.BinderProxy.transact(Binder.java:1129)
+  at android.os.IInstalld$Stub$Proxy.markBootComplete(IInstalld.java:1135)
+  at com.android.server.pm.Installer.markBootComplete(Installer.java:418)
+  at com.android.server.am.ActivityManagerService.finishBooting(ActivityManagerService.java:8181)

@@ -25,3 +25,13 @@ python3 check-probe/delta.py /dev/shm/resume-{79515,82664}.ext4
 ## 隔离网络
 
 OTA_TUNNEL=1 在数据卷副本的空 /misc/ethernet 目录写入 Android 9 [IpConfigStore v3](https://android.googlesource.com/platform/frameworks/base/+/android-9.0.0_r1/services/core/java/com/android/server/net/IpConfigStore.java) 格式的 DHCP 和显式代理配置。保留 restrict=on。QEMU guestfwd 只将来宾 10.0.2.100:8080 连接交给本地脚本。它只允许对 api.miwifi.com:443 的 CONNECT，再经已有云端代理连接同一目的地。不终止 TLS、不接受其他目标、不解析请求正文。没有为来宾增加根证书。
+
+## 代理和显示初测
+
+第一轮显式代理实验从 oem 副本启动。[看门狗线程](logs/noir-avd-tunnel-installer.txt) 卡在 markBootComplete，Zygote 重启后观察到开机完成。[本次增量](logs/noir-avd-tunnel-delta.txt) 有网络就绪、引擎空闲和检查调度，690 秒内没有进入检查处理函数。check-probe/replay.sh 从已成功打开原版更新页的 ethernet 副本重试。代理脚本单元检查用非许可目标返回 403，许可目标通过上游 CONNECT 得到 200。这一状态仅证明隧道连接可以建立，不等于收到 OTA 接口响应。
+
+显示与输入独立于联网测试。仅在没有实名账号或用户内容的虚拟实验卷运行，禁止与 OTA_TUNNEL 同开触摸通道。display/run.sh 创建宿主私有目录和 Unix socket，运行时输出目录名。HWC 仅导出实验屏的客户合成缓冲区，扫描输出在后台完成，未从宿主读取客体内存。虚拟触摸设备只接受固定屏幕范围内的点按，输入通道为空时不产生触摸。只在明确看到目标页面、无需身份操作且不会启动安装时才能测试。
+
+* panel 及 settings 轮误用单外设测试时的 /dev/vport0p1。完整板 Linux 实测实际为 /dev/vport4p1，故人工停止。settings4 轮收到 HWC online，没有收到帧，退出动画后未观察到开机完成，人工结束。
+* touch 轮发现专用服务缺少执行自身程序的规则。按 SDK 同类 HAL 模板补上 init 对本程序文件的执行权限。保留 noatsecure 限制。input 轮收到 [Touch online](logs/noir-avd-input-devices.txt)，只确认 Linux 虚拟输入设备创建，无实际点击。两轮均已在观察到故障后主动停止。输入轮出现 [UI 线程阻塞](logs/noir-avd-input-stack.txt)。
+* HWC 调用掩码按位为创建层 1、设置合成类型 2、校验 4、客户缓冲 8、提交 16、同步 32。52 对应校验、提交、同步，无法据此确认有图像。输出状态 0 代表尚未记录缓冲检查，1 为句柄不合要求，2 为同步等待超时，3 为 ashmem 大小不符或 ioctl 失败，4 为映射失败，5 为已能拷贝。只有宿主收到完整帧后才可以检查屏幕。

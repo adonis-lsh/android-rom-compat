@@ -1,13 +1,15 @@
 #!/bin/bash
 set -euo pipefail
 source ./env
+source display/geometry.sh
+echo "Screen ${w}x${h}"
 bash display/build.sh
 export PANEL_DIR=$(mktemp -d /dev/shm/panel.XXXXXX)
 echo "Panel $PANEL_DIR"
-python3 display/read.py "$PANEL_DIR" >"$PANEL_DIR/events" 2>&1 &
+python3 display/read.py "$PANEL_DIR" "$w" "$h" >"$PANEL_DIR/events" 2>&1 &
 reader=$!
 if [[ ${TOUCH_PANEL:-0} = 1 ]];then
- python3 display/touch.py "$PANEL_DIR" >"$PANEL_DIR/input" 2>&1 &
+ python3 display/touch.py "$PANEL_DIR" "$w" "$h" >"$PANEL_DIR/input" 2>&1 &
  touchpid=$!
  for i in {1..100};do test -S "$PANEL_DIR/wire" && break;sleep .1;done
 fi

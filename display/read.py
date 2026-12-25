@@ -3,6 +3,7 @@ import socket,sys,hashlib,time
 from pathlib import Path
 from PIL import Image
 d=Path(sys.argv[1])
+w,h=map(int,sys.argv[2:4])
 s=socket.socket(socket.AF_UNIX)
 s.bind(str(d/'panel'))
 s.listen(1)
@@ -25,14 +26,14 @@ while True:
         print('Output state',int(magic[5:]),flush=True)
         continue
     if magic!=b'X10ARGBA':raise ValueError(magic)
-    data=f.read(800*1280*4)
-    if len(data)!=800*1280*4:break
+    data=f.read(w*h*4)
+    if len(data)!=w*h*4:break
     sha=hashlib.sha256(data).hexdigest()
     if sha==last:continue
     last=sha
     index+=1
-    screen=Image.frombytes('RGBA',(800,1280),data).convert('RGB')
+    screen=Image.frombytes('RGBA',(w,h),data).convert('RGB')
     screen.save(d/'next.png',compress_level=1)
     (d/'next.png').replace(d/'screen.png')
-    if index%5==1:screen.resize((320,512)).save(d/f'view-{(index//5)%24}.png')
+    if index%5==1:screen.resize((w*2//5,h*2//5)).save(d/f'view-{(index//5)%24}.png')
     print(int(time.time()),index,sha,screen.getbbox(),flush=True)

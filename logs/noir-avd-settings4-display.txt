@@ -1,0 +1,3 @@
+Display connected
+HWC online
+Output state 0

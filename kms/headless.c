@@ -1,5 +1,9 @@
 // Android 9 HWC2 offscreen test sink. CLIENT composition; no physical scanout.
 #include "lab.h"
+#ifndef PANEL_W
+#define PANEL_W 800
+#define PANEL_H 1280
+#endif
 #include "gralloc.h"
 #include "hwc.h"
 extern int strcmp(const char*,const char*),close(int),usleep(unsigned);
@@ -44,7 +48,7 @@ static int accept(Hwc*d,L id){
 }
 static int attr(Hwc*d,L id,U config,int key,int*v){
  if(id||config)return CONFIG;
- switch(key){case 1:*v=800;break;case 2:*v=1280;break;case 3:*v=16666667;break;
+ switch(key){case 1:*v=PANEL_W;break;case 2:*v=PANEL_H;break;case 3:*v=16666667;break;
  case 4: case 5:*v=160000;break;default:return PARAM;}
  return OK;
 }

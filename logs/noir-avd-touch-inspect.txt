@@ -1,0 +1,9 @@
+/dev/shm/check-i9gFfQ: recovering journal
+/dev/shm/check-i9gFfQ: Clearing orphaned inode 1157 (uid=0, gid=0, mode=0100600, size=0)
+/dev/shm/check-i9gFfQ: clean, 1199/96000 files, 27471/384000 blocks
+<package name="com.xiaomi.mico.romupdate"
+<package name="lab.x10.check"
+      1 system_app_anr
+Engine log update_engine.20261225-192802
+[1225/192803.175290:ERROR:boot_control_android.cc(60)] Error getting bootctrl HIDL module.
+[1225/192803.177151:WARNING:daemon_state_android.cc(32)] Unable to create BootControl instance, using stub instead. All update attempts will fail.

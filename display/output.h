@@ -1,9 +1,9 @@
-// Only the synthetic board's HWC client target, 800x1280 RGBA. No layers or guest RAM.
+// Only the synthetic board's HWC client target, RGBA. No layers or guest RAM.
 extern long write(int,const void*,L);
 extern int ioctl(int,U,...);
 extern int munmap(void*,L);
 extern void *memcpy(void*,const void*,L);
-static struct { char magic[8]; U pixels[800*1280]; } frame = {{'X','1','0','A','R','G','B','A'}};
+static struct { char magic[8]; U pixels[PANEL_W*PANEL_H]; } frame = {{'X','1','0','A','R','G','B','A'}};
 static int busy, thread_ok;
 static int stage,calls;
 struct Wait {int fd;short events,revents;};
@@ -42,7 +42,7 @@ static void scanout(const Handle*h,int fence){
   struct Wait f={fence,1,0};
   if(poll(&f,1,20)<=0){status(2);return;}
  }
- // Android default gralloc uses one ashmem FD, tightly packed for width 800.
+ // Android default gralloc uses one ashmem FD, tightly packed for these aligned widths.
  L bytes=sizeof(frame.pixels);
  if(ioctl(h->prime,0x7704)<(int)bytes){status(3);return;} // ASHMEM_GET_SIZE
  void*ptr=mmap(0,bytes,1,1,h->prime,0);
