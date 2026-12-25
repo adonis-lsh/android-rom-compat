@@ -1,0 +1,7 @@
+Official product download list https://pan.quark.cn/download
+No Linux desktop download listed. Agent CLI 1.0.26 earlier returned 23018 at 52428800 bytes.
+https://github.com/ethanzhou22455663/quark-drive-linux
+Checked build.sh and AppRun. Tested Kron4ek Wine 11.18 staging amd64 WoW64 with the existing Quark 7.7.5.841 x64 executable and --disable-gpu --disable-gpu-compositing. Window appeared then closed, new crash report. Not an exact test of the bundled AppImage which references 7.3.5.810.
+https://github.com/pengstem/NetdiskGo/releases/tag/v0.21.0
+Linux amd64 archive SHA-256 2f3b829839996f8b997253fb9e2351c3374cb51d562997f1c259037d783f4470 matched the GitHub release asset digest.
+Ran isolated with bubblewrap, Xvfb and GTK 4.18.6. Quark login QR rendered. No account sign-in or large file transfer tested.
