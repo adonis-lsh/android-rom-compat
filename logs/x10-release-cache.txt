@@ -1,0 +1,15 @@
+ethernet default preferences successfully parsed
+NewVersionName missing
+NewVersionUrl missing
+PayloadSize missing
+PayloadMetaData missing
+replay default preferences successfully parsed
+NewVersionName missing
+NewVersionUrl missing
+PayloadSize missing
+PayloadMetaData missing
+later default preferences successfully parsed
+NewVersionName missing
+NewVersionUrl missing
+PayloadSize missing
+PayloadMetaData missing

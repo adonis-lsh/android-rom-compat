@@ -56,3 +56,11 @@ bash check-probe/test-baseline.sh
 ## 最新全量包取得条件
 
 [原厂程序记录](logs/updater-audit.txt)显示普通检查采用响应的 upgradeInfo，取得链接、版本、大小及元数据。检查按钮本身没有保证全量的含义。另有更新引擎报告错误码 20 后请求全量的分支，成功后会发送执行更新的消息。实验没有触发该路径，也没有安装或刷写。目前可复核的[两次手动检查](X10-MENU.md)只确认客户端执行了检查。未获得服务器返回的新版信息。
+
+## 本地更新缓存和备用来源
+
+在 cache/x10a/decoded/sources/com/xiaomi/mico/romupdate 的反编译结果中，Constants.java 第 10 行定义 https://api.miwifi.com/rs/grayupgrade/v2/ 。RomUpdateService.java 第 533 和 1025 行均使用这个常量与型号拼接请求地址。这个包的 Java 源码中没有找到其他公开的 ROM 检查 URL 字面量。不能排除服务端动态分配链接。
+
+RomUpdatePreferences.java 第 33 行使用默认 SharedPreferences。运行 `source ./env && python3 check-probe/cache-report.py`，从三个停机实验卷各自的临时副本中读取默认配置。脚本只报告四个发行字段是否存在或为空，不输出字段值。原始实验卷不随 Git 分发。
+
+[结果](logs/x10-release-cache.txt)显示 ethernet、replay、later 三份 XML 都能解析，均无 NewVersionName、NewVersionUrl、PayloadSize、PayloadMetaData。三个卷共享部分启动历史，仅代表各次停机时的状态。无法从这些缓存恢复候选版本或下载地址，不能据此判断小米是否发布过新版本。
