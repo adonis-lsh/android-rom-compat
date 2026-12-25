@@ -21,3 +21,12 @@ if [ -r /proc/modules ]; then
     awk '/^(mali|sprd_drm|gsl|novatek|snd_soc_sprd)/ {print $1}' /proc/modules
 fi
 if command -v tinymix >/dev/null; then tinymix controls; fi
+# CPU policy limits in kHz, independent of the marketing model property.
+for policy in /sys/devices/system/cpu/cpufreq/policy*; do
+    for item in related_cpus cpuinfo_max_freq scaling_available_frequencies; do
+        if [ -r "$policy/$item" ]; then
+            echo "$policy/$item"
+            cat "$policy/$item"
+        fi
+    done
+done

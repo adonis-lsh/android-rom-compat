@@ -1,0 +1,9 @@
+https://www.chuwi.com/ph/product/items/chuwi-hi10-xpro-2023/specs.html
+SHA256 7637b0a3f4324da52f4be3ed7b19e85160a8d0bc2921d263f3f3b42767021369
+ Display 10.1 inches, 800*1280 IPS, 16:10 Processor Unisoc T606 Graphics Mali-G57-3EE-1core 650MHz Storage 128G Memory 4GB Battery
+cache/st03/vendor/build.prop:ro.product.vendor.brand=CHUWI
+cache/st03/vendor/build.prop:ro.vendor.build.version.incremental=20240516
+cache/st03/vendor/build.prop:ro.vendor.build.version.sdk=33
+cache/st03/vendor/build.prop:ro.soc.model=T616
+cache/st03/odm/etc/build.prop:ro.product.odm.model=Hi10_XPro_Pad
+cache/st03/odm/etc/build.prop:ro.odm.build.fingerprint=CHUWI/Hi10_XPro_Pad/Hi10_XPro_Pad:13/TP1A.220624.014/20240516:user/release-keys
