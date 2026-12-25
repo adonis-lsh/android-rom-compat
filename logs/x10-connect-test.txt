@@ -1,0 +1,5 @@
+Non-OTA host rejected
+Preloaded CA count 1
+X10A roots added 137
+Valid HTTP CONNECT response with stderr merged
+TLS verification rejected 19 self-signed certificate in certificate chain

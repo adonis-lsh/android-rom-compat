@@ -1851,7 +1851,7 @@ type=1400 audit(1798227170.208:720): avc: denied { read } for pid=991 comm="SWWa
 type=1400 audit(1798227170.264:721): avc: denied { read } for pid=1415 comm="re-initialized>" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=1230 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
 type=1400 audit(1798227170.264:721): avc: denied { read } for pid=1415 comm="re-initialized>" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=1230 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
 type=1400 audit(1798227171.212:722): avc: denied { read } for pid=991 comm="SWWatchDog" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=1230 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
-init: PropSet [persist.netd.stable_secret]=[3703:9a4:de10::] Done
+init: PropSet [persist.netd.stable_secret]=[redacted] Done
 type=1400 audit(1798227177.292:742): avc: denied { read } for pid=991 comm="SWWatchDog" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=1230 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0 duplicate messages suppressed
 type=1400 audit(1798227177.892:743): avc: denied { read } for pid=1429 comm="crash_dump64" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=1230 scontext=u:r:crash_dump:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
 type=1400 audit(1798227177.892:743): avc: denied { read } for pid=1429 comm="crash_dump64" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=1230 scontext=u:r:crash_dump:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0

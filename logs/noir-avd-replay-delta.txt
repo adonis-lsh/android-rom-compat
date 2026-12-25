@@ -1,0 +1,107 @@
+Prior bytes 20404 new bytes 27306
+boot-received updated
+startActivity-returned updated
+RomUpdateEngineCallback.onStatusUpdate, status = 0
+RomUpdateService: process startup
+onProcessStartup
+MSG_CHECK_UPDATE will be sent after 180000 ms
+MSG_TRY_SILENT_UPDATE
+Network becomes available
+MSG_CHECK_UPDATE will be sent after 180000 ms
+MSG_TRY_SILENT_UPDATE
+handleCheckUpdate
+checking rom update, retry = 0
+ProtocolException: Unexpected status line: X10A OTA CONNECT accepted
+null http response
+checking rom update, retry = 1
+ProtocolException: Unexpected status line: X10A OTA CONNECT accepted
+null http response
+checking rom update, retry = 2
+ProtocolException: Unexpected status line: X10A OTA CONNECT accepted
+null http response
+MSG_CHECK_UPDATE will be sent after 14400000 ms
+MSG_TRY_SILENT_UPDATE
+CheckUpdateActivity onCreate
+CheckUpdateActivity onResume
+romUpdateServiceConnection.onServiceConnected
+MSG_CHECK_UPDATE will be sent after 0 ms
+handleCheckUpdate
+checking rom update, retry = 0
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+checking rom update, retry = 1
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+checking rom update, retry = 2
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+MSG_CHECK_UPDATE will be sent after 14400000 ms
+CheckUpdateActivity onPause
+CheckUpdateActivity onResume
+romUpdateServiceConnection.onServiceConnected
+MSG_CHECK_UPDATE will be sent after 0 ms
+handleCheckUpdate
+checking rom update, retry = 0
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+checking rom update, retry = 1
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+checking rom update, retry = 2
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+MSG_CHECK_UPDATE will be sent after 14400000 ms
+CheckUpdateActivity onPause
+CheckUpdateActivity onResume
+romUpdateServiceConnection.onServiceConnected
+MSG_CHECK_UPDATE will be sent after 0 ms
+handleCheckUpdate
+checking rom update, retry = 0
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+checking rom update, retry = 1
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+checking rom update, retry = 2
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+MSG_CHECK_UPDATE will be sent after 14400000 ms
+CheckUpdateActivity onPause
+CheckUpdateActivity onResume
+romUpdateServiceConnection.onServiceConnected
+MSG_CHECK_UPDATE will be sent after 0 ms
+handleCheckUpdate
+checking rom update, retry = 0
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+checking rom update, retry = 1
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+checking rom update, retry = 2
+SSLHandshakeException
+CertPathValidatorException
+Trust anchor for certification path not found
+null http response
+MSG_CHECK_UPDATE will be sent after 14400000 ms

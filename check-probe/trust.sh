@@ -6,7 +6,7 @@ d=$(mktemp -d /dev/shm/x10trust.XXXXXX)
 trap 'rm -r "$d"' EXIT
 mkdir "$d/empty"
 debugfs -R "rdump /system/etc/security/cacerts $d" cache/x10a/system.img 2>/dev/null
-cat "$d"/cacerts/* >"$d/roots"
+for cert in "$d"/cacerts/*;do cat "$cert";echo;done >"$d/roots"
 echo "X10A roots: $(grep -c 'BEGIN CERTIFICATE' "$d/roots")"
 test -s "$d/roots"
 for set in host X10A;do

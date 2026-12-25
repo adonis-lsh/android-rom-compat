@@ -1931,7 +1931,7 @@ binder: 998:1243 transaction failed 29189/-22, size 60-0 line 3019
 init: Untracked pid 1447 received signal 9
 type=1400 audit(1798226835.352:995): avc: denied { read } for pid=984 comm="SWWatchDog" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=4091 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0 duplicate messages suppressed
 type=1400 audit(1798226835.428:996): avc: denied { read } for pid=1004 comm="ActivityManager" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=4091 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
-init: PropSet [persist.netd.stable_secret]=[eddd:fe65:920a::] Done
+init: PropSet [persist.netd.stable_secret]=[redacted] Done
 type=1400 audit(1798226835.708:998): avc: denied { read } for pid=1004 comm="ActivityManager" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=4091 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0 duplicate messages suppressed
 type=1400 audit(1798226836.368:999): avc: denied { read } for pid=984 comm="SWWatchDog" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=4091 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
 init: Untracked pid 1461 exited with status 0

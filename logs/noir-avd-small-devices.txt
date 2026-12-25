@@ -1,0 +1,7 @@
+Touch online
+Display connected
+HWC online
+HWC call mask 0
+Output state 0
+HWC call mask 32
+HWC call mask 52

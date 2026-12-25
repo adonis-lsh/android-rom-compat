@@ -11,6 +11,14 @@ def header(read):
         msg.extend(c)
         if msg.endswith(b'\r\n\r\n'):return msg.split(b'\r\n')[0]
     return b''
+def note(event):
+    # QEMU guestfwd attaches stderr to the same stream as stdout.
+    # Only fixed diagnostics, never destination, payload or request headers.
+    try:
+        fd=os.open("cache/ota-events.txt",os.O_WRONLY|os.O_CREAT|os.O_APPEND|os.O_NOFOLLOW,0o600)
+        try:os.write(fd,("%d %s\n"%(time.time(),event)).encode())
+        finally:os.close(fd)
+    except OSError:pass
 def main():
     proxy=urlsplit(os.environ['HTTPS_PROXY'])
     if proxy.scheme!='http' or proxy.username or not proxy.hostname:return
@@ -18,11 +26,11 @@ def main():
     if header(lambda n:os.read(0,n)).split() not in ([b'CONNECT',b'api.miwifi.com:443',v] for v in (b'HTTP/1.0',b'HTTP/1.1')):
         os.write(1,b'HTTP/1.1 403 Forbidden\r\nConnection: close\r\n\r\n')
         return
-    print('X10A OTA CONNECT accepted',file=sys.stderr,flush=True)
+    note('OTA CONNECT accepted')
     with socket.create_connection((proxy.hostname,proxy.port or 80),timeout=12) as sock:
         sock.sendall(b'CONNECT api.miwifi.com:443 HTTP/1.1\r\nHost: api.miwifi.com:443\r\n\r\n')
         if header(sock.recv).split()[1:2]!=[b'200']:return
-        print('X10A OTA upstream connected',file=sys.stderr,flush=True)
+        note('OTA upstream connected')
         os.write(1,b'HTTP/1.1 200 Connection Established\r\n\r\n')
         end=time.monotonic()+60
         while time.monotonic()<end:
@@ -39,4 +47,4 @@ def main():
                     while buf:buf=buf[os.write(1,buf):]
 if __name__=='__main__':
     try:main()
-    except OSError as ex:print('OTA transport',type(ex).__name__,file=sys.stderr)
+    except (OSError,ValueError,KeyError) as ex:note('OTA transport '+type(ex).__name__)

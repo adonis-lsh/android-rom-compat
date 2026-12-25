@@ -2002,7 +2002,7 @@ type=1400 audit(1798226393.316:936): avc: denied { read } for pid=977 comm="Bind
 type=1400 audit(1798226393.636:937): avc: denied { read } for pid=1432 comm="dex2oat" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=3566 scontext=u:r:dex2oat:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
 audit: audit_lost=159 audit_rate_limit=5 audit_backlog_limit=64
 audit: rate limit exceeded
-init: PropSet [persist.netd.stable_secret]=[52af:235e:c2d0::] Done
+init: PropSet [persist.netd.stable_secret]=[redacted] Done
 type=1400 audit(1798226393.636:937): avc: denied { read } for pid=1432 comm="dex2oat" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=3566 scontext=u:r:dex2oat:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
 type=1400 audit(1798226394.892:941): avc: denied { read } for pid=977 comm="SWWatchDog" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=3566 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
 type=1400 audit(1798226394.896:943): avc: denied { read } for pid=977 comm="SWWatchDog" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=3566 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0 duplicate messages suppressed

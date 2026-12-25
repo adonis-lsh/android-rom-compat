@@ -1796,7 +1796,7 @@ type=1400 audit(1798226891.884:673): avc: denied { read } for pid=979 comm="RTT_
 type=1400 audit(1798226891.884:673): avc: denied { read } for pid=979 comm="RTT_Dumper" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=3050 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
 type=1400 audit(1798226891.888:674): avc: denied { read } for pid=979 comm="SWWatchDog" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=3050 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
 healthd: battery l=80 v=0 t=0.0 h=2 st=2 chg=a
-init: PropSet [persist.netd.stable_secret]=[c4c2:ce69:c380::] Done
+init: PropSet [persist.netd.stable_secret]=[redacted] Done
 init: Service 'vendor.media.omx' (pid 1371) received signal 31
 init: Sending signal 9 to service 'vendor.media.omx' (pid 1371) process group...
 libprocessgroup: Successfully killed process cgroup uid 1046 pid 1371 in 1ms

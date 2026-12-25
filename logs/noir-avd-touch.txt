@@ -1875,7 +1875,7 @@ type=1400 audit(1798227046.552:716): avc: denied { read } for pid=991 comm="SWWa
 type=1400 audit(1798227047.176:717): avc: denied { read } for pid=1430 comm="re-initialized>" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=3565 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
 type=1400 audit(1798227047.176:717): avc: denied { read } for pid=1430 comm="re-initialized>" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=3565 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
 type=1400 audit(1798227047.556:718): avc: denied { read } for pid=991 comm="SWWatchDog" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=3565 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
-init: PropSet [persist.netd.stable_secret]=[c7fb:50f0:589e::] Done
+init: PropSet [persist.netd.stable_secret]=[redacted] Done
 init: Untracked pid 1417 exited with status 0
 init: Untracked pid 1419 exited with status 0
 healthd: battery l=80 v=0 t=0.0 h=2 st=2 chg=a

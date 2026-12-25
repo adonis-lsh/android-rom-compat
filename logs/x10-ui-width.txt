@@ -1,0 +1,7 @@
+debugfs 1.47.2 (1-Jan-2025)
+      config w960dp:
+        resource 0x7f070404 com.android.systemui:dimen/quick_settings_container_width_add: t=0x05 d=0x00004601 (s=0x0008 r=0x00)
+          (dimension) 70.000000dp
+      config w1280dp:
+        resource 0x7f070404 com.android.systemui:dimen/quick_settings_container_width_add: t=0x05 d=0x00000001 (s=0x0008 r=0x00)
+          (dimension) 0.000000dp
