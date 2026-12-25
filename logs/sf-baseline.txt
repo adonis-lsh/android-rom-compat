@@ -1,0 +1,28 @@
+5b80375b480fbacbc662c4dbcb7a9197e5b9a12fd206ea20933a373b3abddda0  cache/kms-root/lab/libdrm.so
+11994 blocks
+/dev/binder     /dev/hwbinder   /dev/vndbinder
+
+/dev/dri:
+card0       renderD128
+LOG sink ready
+LOG 4 SELinux: SELinux: Loaded service_contexts from:
+
+LOG 4 SELinux:     /system/etc/selinux/plat_service_contexts
+
+SELinux: Loaded service_contexts from:
+    /system/etc/selinux/plat_hwservice_contexts
+LOG 5 libc: Using old property service protocol ("ro.property_service.version" is not set)
+LOG 6 hwservicemanager: Failed to set "hwservicemanager.ready" (error 2). HAL services will not start!
+
+LOG 4 hwservicemanager: hwservicemanager is ready now.
+Found 0 services:
+=== SurfaceFlinger ===
+Service SurfaceFlinger: not found
+  160 0        /system/bin/servicemanager
+  161 0        /system/bin/hwservicemanager
+  164 0        /system/bin/surfaceflinger
+  167 0        timeout -k 2 12 chroot /rom /system/bin/surfaceflinger
+  170 0        grep -E manager|surfaceflinger
+Terminated
+sf exit=143
+[   20.269265] reboot: Power down

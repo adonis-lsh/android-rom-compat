@@ -1,0 +1,55 @@
+5b80375b480fbacbc662c4dbcb7a9197e5b9a12fd206ea20933a373b3abddda0  cache/kms-root/lab/libdrm.so
+11994 blocks
+/dev/binder     /dev/hwbinder   /dev/vndbinder
+
+/dev/dri:
+card0       renderD128
+LOG sink ready
+LOG 4 SELinux: SELinux: Loaded service_contexts from:
+
+LOG 4 SELinux:     /system/etc/selinux/plat_service_contexts
+
+SELinux: Loaded service_contexts from:
+    /system/etc/selinux/plat_hwservice_contexts
+LOG 5 libc: Using old property service protocol ("ro.property_service.version" is not set)
+LOG 6 hwservicemanager: Failed to set "hwservicemanager.ready" (error 2). HAL services will not start!
+
+LOG 4 hwservicemanager: hwservicemanager is ready now.
+Found 0 services:
+=== SurfaceFlinger ===
+Service SurfaceFlinger: not found
+  163 0        /system/bin/servicemanager
+  164 0        /system/bin/hwservicemanager
+  167 0        /system/bin/strace -f -s 200 -o /dev/sftrace /system/bin/surfaceflinger
+  170 0        timeout -k 2 12 chroot /rom /system/bin/strace -f -s 200 -o /dev/sftrace /system/bin/surfaceflinger
+  172 0        /system/bin/surfaceflinger
+  175 0        grep -E manager|surfaceflinger
+Killed
+sf exit=137
+172   rt_sigaction(SIGABRT, {sa_handler=0xffffa52cf578, sa_mask=~[RTMIN RT_1 RT_2 RT_3], sa_flags=SA_ONSTACK|SA_RESTART|SA_SIGINFO}, NULL, 8) = 0
+172   openat(AT_FDCWD, "/system/lib64/android.frameworks.vr.composer@1.0.so", O_RDONLY|O_CLOEXEC) = 32
+172   readlinkat(AT_FDCWD, "/proc/self/fd/32", "/system/lib64/android.frameworks.vr.composer@1.0.so", 4096) = 51
+172   openat(AT_FDCWD, "/system/lib64/android.hardware.graphics.composer@2.1.so", O_RDONLY|O_CLOEXEC) = 33
+172   readlinkat(AT_FDCWD, "/proc/self/fd/33", "/system/lib64/android.hardware.graphics.composer@2.1.so", 4096) = 55
+172   openat(AT_FDCWD, "/system/lib64/android.hardware.graphics.composer@2.2.so", O_RDONLY|O_CLOEXEC) = 34
+172   readlinkat(AT_FDCWD, "/proc/self/fd/34", "/system/lib64/android.hardware.graphics.composer@2.2.so", 4096) = 55
+172   openat(AT_FDCWD, "/system/lib64/libEGL.so", O_RDONLY|O_CLOEXEC) = 38
+172   readlinkat(AT_FDCWD, "/proc/self/fd/38", "/system/lib64/libEGL.so", 4096) = 23
+172   openat(AT_FDCWD, "/dev/hwbinder", O_RDWR|O_CLOEXEC) = 3
+172   faccessat(AT_FDCWD, "/dev/hwbinder", R_OK|W_OK) = 0
+172   mprotect(0xffffa4fa1000, 4096, PROT_READ) = 0
+172   mprotect(0xffffa4fb5000, 4096, PROT_READ) = 0
+172   mprotect(0xffffa5016000, 4096, PROT_READ) = 0
+172   mprotect(0xffffa505b000, 4096, PROT_READ) = 0
+172   mprotect(0xffffa50fe000, 4096, PROT_READ) = 0
+172   mprotect(0xffffa53cf000, 4096, PROT_READ) = 0
+172   mprotect(0xffffa529b000, 4096, PROT_READ|PROT_WRITE) = 0
+172   mprotect(0xffffa529b000, 4096, PROT_READ) = 0
+172   rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_ONSTACK|SA_RESTART}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+172   openat(AT_FDCWD, "/dev/hwbinder", O_RDWR|O_CLOEXEC) = 3
+172   ioctl(3, BINDER_VERSION, 0xffffc116a754) = 0
+172   ioctl(3, BINDER_SET_MAX_THREADS, 0xffffc116a748) = 0
+172   mmap(NULL, 1040384, PROT_READ, MAP_PRIVATE|MAP_NORESERVE, 3, 0) = 0xffffa2a9d000
+172   ioctl(3, BINDER_SET_MAX_THREADS, 0xffffc116a790) = 0
+172   faccessat(AT_FDCWD, "/dev/hwbinder", R_OK|W_OK) = 0
+[   22.563009] reboot: Power down

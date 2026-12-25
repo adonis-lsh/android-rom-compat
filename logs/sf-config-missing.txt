@@ -1,0 +1,84 @@
+5b80375b480fbacbc662c4dbcb7a9197e5b9a12fd206ea20933a373b3abddda0  cache/sf-root/lab/libdrm.so
+18599 blocks
+[    0.023199] LSM: initializing lsm=lockdown,capability,landlock,yama,selinux,bpf,ipe,ima,evm
+[    0.026204] SELinux:  Initializing.
+/dev/binder     /dev/hwbinder   /dev/vndbinder
+
+/dev/dri:
+card0       renderD128
+LOG sink ready
+PROP area init=0
+LOG 4 SELinux: SELinux: Loaded service_contexts from:
+
+LOG 4 SELinux:     /system/etc/selinux/plat_service_contexts
+
+SELinux: Loaded service_contexts from:
+    /system/etc/selinux/plat_hwservice_contexts
+LOG 5 libc: Using old property service protocol ("ro.property_service.version" is not set)
+PROP hwservicemanager.ready=true add=0
+LOG 4 hwservicemanager: hwservicemanager is ready now.
+true
+Found 0 services:
+LOG 3 vndksupport: Loading /vendor/lib64/hw/hwcomposer.default.so from current namespace instead of sphal namespace.
+LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+unknown (type 0x25LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+ arg 0x8) (ignoring)
+DRM dumb=1 modes=26 selected=800x1280 crtc=36 connector=37
+Pie HIDL_FETCH_IComposer default returned interface
+factory exit=0
+CANNOT LINK EXECUTABLE "/vendor/bin/hw/android.hardware.configstore@1.1-service": library "libhwminijail.so" not found
+LOG 7 linker: CANNOT LINK EXECUTABLE "/vendor/bin/hw/android.hardware.configstore@1.1-service": library "libhwminijail.so" not found
+LOG 6 cutils-trace: Error opening trace file: No such file or directory (2)
+LOG 6 cutils-trace: Error opening trace file: No such file or directory (2)
+LOG 6 cutils-trace: Error opening trace file: No such file or directory (2)
+LOG 3 vndksupport: Loading /vendor/lib64/hw/android.hardware.graphics.allocator@2.0-impl.so from current namespace instead of sphal namespace.
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+LOG 3 vndksupport: Loading /vendor/lib64/hw/android.hardware.graphics.composer@2.1-impl.so from current namespace instead of sphal namespace.
+LOG 3 vndksupport: Loading /vendor/lib64/hw/gralloc.default.so from current namespace instead of sphal namespace.
+LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+LOG 3 vndksupport: Loading /vendor/lib64/hw/hwcomposer.default.so from current namespace instead of sphal namespace.
+LOG 4 ServiceManagement: Removing namespace from process name android.hardware.graphics.allocator@2.0-service to allocator@2.0-service.
+WARNING: linker: Warning: "LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+DRM dumb=1 modes=26 selected=800x1280 crtc=36 connector=37
+FAIL !drmModeSetCrtc(fd,crtc,black,0,0,&c->id,1,m) errno=13
+LOG 4 android.hardware.graphics.allocator@2.0-service: Registration complete for android.hardware.graphics.allocator@2.0::IAllocator/default.
+LOG 6 cutils-trace: Error opening trace file: No such file or directory (2)
+android.hardware.graphics.allocator@2.0::IAllocator/default
+android.hardware.graphics.allocator@2.0::IAllocator/default
+android.hardware.graphics.allocator@2.0::I*/* (/vendor/lib64/hw/)
+android.hardware.graphics.composer@2.1::I*/* (/vendor/lib64/hw/)
+=== SurfaceFlinger ===
+LOG 6 cutils-trace: Error opening trace file: No such file or directory (2)
+PROP unsupported ctl.interface_start
+LOG 4 ServiceManagement: getService: Trying again for android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default...
+PROP unsupported ctl.interface_start
+LOG 5 ServiceManagement: Waited one second for android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default. Waiting another...
+LOG 5 ServiceManagement: Waited one second for android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default. Waiting another...
+LOG 5 ServiceManagement: Waited one second for android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default. Waiting another...
+LOG 5 ServiceManagement: Waited one second for android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default. Waiting another...
+Service SurfaceFlinger: not found
+  172 0        /system/bin/servicemanager
+  173 0        /system/bin/hwservicemanager
+  182 0        {allocator@2.0-s} /vendor/bin/hw/android.hardware.graphics.allocator@2.0-service
+  214 0        /system/bin/surfaceflinger
+  217 0        timeout -k 2 12 chroot /rom /system/bin/surfaceflinger
+  223 0        grep -E manager|surfaceflinger|composer|allocator|configstore
+LOG 5 ServiceManagement: Waited one second for android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default. Waiting another...
+LOG 5 ServiceManagement: Waited one second for android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default. Waiting another...
+LOG 5 ServiceManagement: Waited one second for android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default. Waiting another...
+LOG 5 ServiceManagement: Waited one second for android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default. Waiting another...
+Terminated
+sf exit=143
+[   28.179595] reboot: Power down

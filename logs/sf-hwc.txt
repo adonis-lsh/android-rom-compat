@@ -1,0 +1,41 @@
+5b80375b480fbacbc662c4dbcb7a9197e5b9a12fd206ea20933a373b3abddda0  cache/kms-root/lab/libdrm.so
+12078 blocks
+[    1.793129] virtio-pci 0000:00:01.0: enabling device (0000 -> 0002)
+[    1.802562] virtio-pci 0000:00:02.0: enabling device (0000 -> 0003)
+[    3.235681] virtio_blk virtio1: 2/0/0 default/read/poll queues
+[    3.250945] virtio_blk virtio1: [vda] 4194304 512-byte logical blocks (2.15 GB/2.00 GiB)
+[    4.217203] [drm] pci: virtio-gpu-pci detected at 0000:00:01.0
+[    4.219016] [drm] features: -virgl +edid -resource_blob -host_visible
+[    4.219068] [drm] features: -context_init
+[    4.221871] [drm] number of scanouts: 1
+[    4.222009] [drm] number of cap sets: 0
+[    4.245151] [drm] Initialized virtio_gpu 0.1.0 for 0000:00:01.0 on minor 0
+[    4.343778] virtio-pci 0000:00:01.0: [drm] fb0: virtio_gpudrmfb frame buffer device
+[    5.590267] [drm] Initialized vgem 1.0.0 for vgem on minor 1
+virtio0  virtio1
+card0       card1       renderD128  renderD129
+linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+DRM dumb=1 modes=26 selected=800x1280 crtc=36 connector=37
+HWC2 module=ROM KMS CLIENT lab version=2000001 pid=165
+Pie HWC dispatch=42 hotplug=1 BGRA supported, RGBA and VSync unsupported
+HWC2 800x1280 DEVICE->CLIENT layers=2 validation negatives PASS
+PRODUCER pid=166 module=ROM KMS lab VGEM fd=7
+CAPTURE 1
+PIXELS PASS 1
+HELD 1
+PIXELS PASS held
+CAPTURE 2
+PIXELS PASS 2
+CAPTURE 122
+PIXELS PASS 122
+PRODUCER FD before=9 after=9
+PRODUCER release waits=122 clean shutdown
+HWC2 PASS presents=122 fences=122 fd=7/7
+frame exit=0
+[   23.128929] reboot: Power down
+PASS HWC2 captures and held frame

@@ -1,0 +1,3 @@
+https://dl.google.com/android/repository/sys-img/android/arm64-v8a-28_r02.zip 426760297
+arm64-v8a/vendor.img 102760448 0x91b9b09d 44fdea85db085010dc5554d17661a2273c47fa540f9188dbebf14a4cfc52f173
+GPT 2048 198655 aa9aba0e88b68a4e4d567084c9814f56a3260bd53619ff6029583830ba7155d4

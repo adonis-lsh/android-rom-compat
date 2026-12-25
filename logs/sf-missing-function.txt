@@ -1,0 +1,134 @@
+5b80375b480fbacbc662c4dbcb7a9197e5b9a12fd206ea20933a373b3abddda0  cache/sf-root/lab/libdrm.so
+18179 blocks
+/dev/binder     /dev/hwbinder   /dev/vndbinder
+
+/dev/dri:
+card0       renderD128
+LOG sink ready
+PROP area init=0
+LOG 4 SELinux: SELinux: Loaded service_contexts from:
+
+LOG 4 SELinux:     /system/etc/selinux/plat_service_contexts
+
+SELinux: Loaded service_contexts from:
+    /system/etc/selinux/plat_hwservice_contexts
+LOG 5 libc: Using old property service protocol ("ro.property_service.version" is not set)
+PROP hwservicemanager.ready=true add=0
+LOG 4 hwservicemanager: hwservicemanager is ready now.
+true
+Found 0 services:
+LOG 3 vndksupport: Loading /vendor/lib64/hw/hwcomposer.default.so from current namespace instead of sphal namespace.
+WARNING: linker: LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x24 arg 0x3450) (ignoring)
+WARNING: linker: LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "LOG 5 linker: Warning: "/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+/vendor/libdrm.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+DRM dumb=1 modes=26 selected=800x1280 crtc=36 connector=37
+LOG 6 ComposerHal: failed to get hwcomposer2 function 3
+Pie HIDL_FETCH_IComposer default returned null
+factory exit=4
+LOG 6 cutils-trace: Error opening trace file: No such file or directory (2)
+LOG 6 ServiceManagement: getService: defaultServiceManager()->getTransport returns Status(EX_TRANSACTION_FAILED): 'FAILED_TRANSACTION: '
+LOG 6 android.hardware.graphics.composer@2.1-service: Could not get passthrough implementation for android.hardware.graphics.composer@2.1::IComposer/default.
+=== SurfaceFlinger ===
+LOG 6 cutils-trace: Error opening trace file: No such file or directory (2)
+LOG 6 ServiceManagement: getService: defaultServiceManager()->getTransport returns Status(EX_TRANSACTION_FAILED): 'FAILED_TRANSACTION: '
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::startGraphicsAllocatorService retrieved: 0 (default)
+LOG 4 SurfaceFlinger: Using HWComposer service: 'default'
+LOG 4 SurfaceFlinger: SurfaceFlinger is starting
+LOG 6 ServiceManagement: getService: defaultServiceManager()->getTransport returns Status(EX_TRANSACTION_FAILED): 'FAILED_TRANSACTION: '
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::vsyncEventPhaseOffsetNs retrieved: 1000000 (default)
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::vsyncSfEventPhaseOffsetNs retrieved: 1000000 (default)
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasSyncFramework retrieved: 1 (default)
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::presentTimeOffsetFromVSyncNs retrieved: 0 (default)
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::useHwcForRGBtoYUV retrieved: 0 (default)
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::maxVirtualDisplaySize retrieved: 0 (default)
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::useVrFlinger retrieved: 0 (default)
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::maxFrameBufferAcquiredBuffers retrieved: 2 (default)
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0 (default)
+LOG 6 ServiceManagement: getService: defaultServiceManager()->getTransport returns Status(EX_TRANSACTION_FAILED): 'FAILED_TRANSACTION: '
+LOG 4 ConfigStore: android::hardware::configstore::V1_1::ISurfaceFlingerConfigs::primaryDisplayOrientation retrieved: ORIENTATION_0 (default)
+LOG 4 SurfaceFlinger: Enabling HWC virtual displays
+LOG 4 SurfaceFlinger: Disabling Triple Buffering
+LOG 4 SurfaceFlinger: Treble testing override: 'false'
+LOG 4 SurfaceFlinger: SurfaceFlinger's main thread ready to run. Initializing graphics H/W...
+LOG 4 SurfaceFlinger: Phase offest NS: 1000000
+LOG 3 vndksupport: Loading /vendor/lib64/egl/libEGL_emulation.so from current namespace instead of sphal namespace.
+LOG 3 libEGL: loaded /vendor/lib64/egl/libEGL_emulation.so
+LOG 3 vndksupport: Loading /vendor/lib64/egl/libGLESv1_CM_emulation.so from current namespace instead of sphal namespace.
+LOG 3 libEGL: loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+LOG 3 vndksupport: Loading /vendor/lib64/egl/libGLESv2_emulation.so from current namespace instead of sphal namespace.
+LOG 3 libEGL: loaded /vendor/lib64/egl/libGLESv2_emulation.so
+LOG 6 : connect: failed to connect to opengles pipe
+LOG 6 : pipe error: fd -1 errno 2
+LOG 6 HostConnection: Failed to connect to host (QemuPipeStream)!!!
+
+LOG 6 EGL_emulation: Failed to establish connection with the host
+
+LOG 5 libEGL: eglInitialize(0xffffadc7a028) failed (EGL_SUCCESS)
+LOG 6 ServiceManagement: getService: defaultServiceManager()->getTransport returns Status(EX_TRANSACTION_FAILED): 'FAILED_TRANSACTION: '
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0 (default)
+LOG 4 ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0 (default)
+LOG 7 libc: Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0 in tid 175 (surfaceflinger), pid 175 (surfaceflinger)
+LOG 6 cutils-trace: Error opening trace file: No such file or directory (2)
+LOG 4 crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstone
+LOG 6 libc: failed to connect to tombstoned: No such file or directory
+LOG 4 crash_dump64: performing dump of process 175 (target tid = 175)
+LOG 7 DEBUG: *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+
+LOG 7 DEBUG: Build fingerprint: 'unknown'
+
+LOG 7 DEBUG: Revision: 'unknown'
+
+LOG 7 DEBUG: ABI: 'arm64'
+
+LOG 7 DEBUG: pid: 175, tid: 175, name: surfaceflinger  >>> /system/bin/surfaceflinger <<<
+
+LOG 7 DEBUG: signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0
+
+LOG 7 DEBUG: Cause: null pointer dereference
+
+LOG 7 DEBUG:     x0  0000000000000000  x1  0000000000000000  x2  0000000000000000  x3  0000ffff2d849410
+
+LOG 7 DEBUG:     x4  0000000000000000  x5  0000000000000000  x6  0000000000000000  x7  0000000000000030
+
+LOG 7 DEBUG:     x8  0101010101010101  x9  40fb990a5dcd6789  x10 000000005f647079  x11 0000000000000001
+
+LOG 7 DEBUG:     x12 0000ffff2d80d848  x13 0000000000000018  x14 0000000000000005  x15 0000ffffc8a31258
+
+LOG 7 DEBUG:     x16 0000ffffae0f5e58  x17 0000ffffaef1e5d0  x18 0000000000000001  x19 0000ffff2d849410
+
+LOG 7 DEBUG:     x20 0000000000000000  x21 0000000000000000  x22 0000ffffb06495e0  x23 0000000000000000
+
+LOG 7 DEBUG:     x24 0000000000000001  x25 0000ffffc8a31f40  x26 0000ffffc8a32340  x27 00000000000f4240
+
+LOG 7 DEBUG:     x28 0000ffffc8a31f40  x29 0000ffffc8a31d10
+
+LOG 7 DEBUG:     sp  0000ffffc8a31cf0  lr  0000ffffae0d2f78  pc  0000ffffaef1e5e0
+
+LOG 7 DEBUG:
+backtrace:
+
+LOG 7 DEBUG:     #00 pc 000000000001e5e0  /system/lib64/libc.so (strlen+16)
+
+LOG 7 DEBUG:     #01 pc 000000000000cf74  /system/lib64/libutils.so (android::String8::setTo(char const*)+28)
+
+LOG 7 DEBUG:     #02 pc 000000000009c71c  /system/lib64/libsurfaceflinger.so (android::GLExtensions::initWithEGLStrings(char const*, char const*)+44)
+
+LOG 7 DEBUG:     #03 pc 000000000009f378  /system/lib64/libsurfaceflinger.so (android::RE::impl::RenderEngine::create(int, unsigned int)+132)
+
+LOG 7 DEBUG:     #04 pc 00000000000a4b10  /system/lib64/libsurfaceflinger.so (android::SurfaceFlinger::init()+832)
+
+LOG 7 DEBUG:     #05 pc 0000000000002f44  /system/bin/surfaceflinger (main+320)
+
+LOG 7 DEBUG:     #06 pc 00000000000aca5c  /system/lib64/libc.so (__libc_init+88)
+
+LOG 4 unwind: Malformed section header found, ignoring...
+LOG 6 crash_dump64: unable to connect to activity manager: No such file or directory
+Service SurfaceFlinger: not found
+  163 0        /system/bin/servicemanager
+  164 0        /system/bin/hwservicemanager
+  191 0        grep -E manager|surfaceflinger|composer
+sf exit=139
+[   22.080344] reboot: Power down

@@ -2,6 +2,11 @@
 #include "producer.h"
 #include "hwc.h"
 #define METHOD(name,code,...) int (*name)(Hwc*,L,##__VA_ARGS__)=(void*)hw->get(hw,code); CHECK(name)
+static int connected;
+static void hotplug(void *data,L display,int state){
+ CHECK(data==&connected && !display && state==1);
+ connected++;
+}
 void _start(void){
  int pair[2];CHECK(!socketpair(1,5,0,pair));
  int child=fork();CHECK(child>=0);
@@ -14,6 +19,23 @@ void _start(void){
  Hwc *hw=(Hwc*)device;
  dprintf(1,"HWC2 module=%s version=%x pid=%d\n",mod->name,device->version,getpid());
  CHECK(device->version>>24==2);
+ U required=0;
+ for(int k=1;k<=43;k++){
+  if(k==34)continue;
+  CHECK(hw->get(hw,k));required++;
+ }
+ CHECK(!hw->get(hw,34));
+ int (*reg)(Hwc*,int,void*,Fn)=(void*)hw->get(hw,21);
+ CHECK(!reg(hw,1,&connected,(Fn)hotplug)&&connected==1);
+ METHOD(get_configs,12,U*,U*);
+ METHOD(get_support,9,U,U,int,int);
+ METHOD(get_vsync,42,int);
+ U count=1,config=99;
+ CHECK(!get_configs(hw,0,&count,&config)&&count==1&&!config);
+ CHECK(!get_support(hw,0,800,1280,5,0));
+ CHECK(get_support(hw,0,800,1280,1,0)==UNSUPPORTED);
+ CHECK(get_vsync(hw,0,1)==UNSUPPORTED);
+ dprintf(1,"Pie HWC dispatch=%u hotplug=%d BGRA supported, RGBA and VSync unsupported\n",required,connected);
  METHOD(create,CREATE,L*);
  METHOD(destroy,DESTROY,L);
  METHOD(comp,COMPOSITION,L,int);

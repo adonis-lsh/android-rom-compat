@@ -50,6 +50,7 @@ static int accept(Hwc *dev,L display){
 static int attr(Hwc *dev,L display,U config,int key,int *value){
  if(display)return DISPLAY;
  if(config)return CONFIG;
+ if(key==3){*value=16666667;return OK;}
  if(key!=1 && key!=2)return PARAM;
  *value=key==1?m->w:m->h;return OK;
 }
@@ -87,6 +88,7 @@ static int present(Hwc *dev,L display,int *fence){
  return err||*fence<0?RESOURCES:OK;
 }
 static void caps(Hwc *dev,U *count,int *values){*count=0;}
+#include "display.h"
 static Fn get(Hwc *dev,int key){
  switch(key){
  case CREATE:return (Fn)create;
@@ -98,7 +100,7 @@ static Fn get(Hwc *dev,int key){
  case ATTR:return (Fn)attr;
  case TARGET:return (Fn)target;
  case PRESENT:return (Fn)present;
- default:return 0;
+ default:return display_fn(key);
  }
 }
 static int finish(Device *d){
