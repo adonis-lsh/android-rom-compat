@@ -1,0 +1,335 @@
+CONTROL 32
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+CONTROL 64
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 32 hw/vibrator.default.so HMI
+linker: Warning: "/vendor/lib/hw/vibrator.default.so" unused DT entry: unknown (type 0x24 arg 0x40c) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/vibrator.default.so" unused DT entry: unknown (type 0x24 arg 0x40c) (ignoring)
+linker: Warning: "/vendor/lib/hw/vibrator.default.so" unused DT entry: unknown (type 0x23 arg 0x10) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/vibrator.default.so" unused DT entry: unknown (type 0x23 arg 0x10) (ignoring)
+linker: Warning: "/vendor/lib/hw/vibrator.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/vibrator.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 32 hw/thermal.default.so HMI
+linker: Warning: "/vendor/lib/hw/thermal.default.so" unused DT entry: unknown (type 0x24 arg 0x4dc) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/thermal.default.so" unused DT entry: unknown (type 0x24 arg 0x4dc) (ignoring)
+linker: Warning: "/vendor/lib/hw/thermal.default.so" unused DT entry: unknown (type 0x23 arg 0x14) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/thermal.default.so" unused DT entry: unknown (type 0x23 arg 0x14) (ignoring)
+linker: Warning: "/vendor/lib/hw/thermal.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/thermal.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 32 hw/power.default.so HMI
+linker: Warning: "/vendor/lib/hw/power.default.so" unused DT entry: unknown (type 0x24 arg 0x278) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/power.default.so" unused DT entry: unknown (type 0x24 arg 0x278) (ignoring)
+linker: Warning: "/vendor/lib/hw/power.default.so" unused DT entry: unknown (type 0x23 arg 0x14) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/power.default.so" unused DT entry: unknown (type 0x23 arg 0x14) (ignoring)
+linker: Warning: "/vendor/lib/hw/power.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/power.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 32 hw/gralloc.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 32 hw/gps.default.so HMI
+linker: Warning: "/vendor/lib/hw/gps.default.so" unused DT entry: unknown (type 0x24 arg 0x12ac) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/gps.default.so" unused DT entry: unknown (type 0x24 arg 0x12ac) (ignoring)
+linker: Warning: "/vendor/lib/hw/gps.default.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/gps.default.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+linker: Warning: "/vendor/lib/hw/gps.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/gps.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 32 hw/audio.usb.default.so HMI
+linker: Warning: "/vendor/lib/hw/audio.usb.default.so" unused DT entry: unknown (type 0x24 arg 0xa8c) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/audio.usb.default.so" unused DT entry: unknown (type 0x24 arg 0xa8c) (ignoring)
+linker: Warning: "/vendor/lib/hw/audio.usb.default.so" unused DT entry: unknown (type 0x23 arg 0x10) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/audio.usb.default.so" unused DT entry: unknown (type 0x23 arg 0x10) (ignoring)
+linker: Warning: "/vendor/lib/hw/audio.usb.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/audio.usb.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+linker: Warning: "/vendor/lib/libalsautils.so" unused DT entry: unknown (type 0x24 arg 0xcd0) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libalsautils.so" unused DT entry: unknown (type 0x24 arg 0xcd0) (ignoring)
+linker: Warning: "/vendor/lib/libalsautils.so" unused DT entry: unknown (type 0x23 arg 0xc) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libalsautils.so" unused DT entry: unknown (type 0x23 arg 0xc) (ignoring)
+linker: Warning: "/vendor/lib/libalsautils.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libalsautils.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 32 hw/camera.unisoc.so HMI
+DLOPEN_ERROR dlopen failed: library "libjsoncpp.so" not found
+exit=2
+TEST 32 hw/hwcomposer.unisoc.so HMI
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 32 hw/audio.r_submix.default.so HMI
+linker: Warning: "/vendor/lib/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x24 arg 0x8a4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x24 arg 0x8a4) (ignoring)
+linker: Warning: "/vendor/lib/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x23 arg 0x10) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x23 arg 0x10) (ignoring)
+linker: Warning: "/vendor/lib/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+linker: Warning: "/vendor/lib/libnbaio_mono.so" unused DT entry: unknown (type 0x24 arg 0x11b8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libnbaio_mono.so" unused DT entry: unknown (type 0x24 arg 0x11b8) (ignoring)
+linker: Warning: "/vendor/lib/libnbaio_mono.so" unused DT entry: unknown (type 0x23 arg 0x14) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libnbaio_mono.so" unused DT entry: unknown (type 0x23 arg 0x14) (ignoring)
+linker: Warning: "/vendor/lib/libnbaio_mono.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libnbaio_mono.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android23sp_report_stack_pointerEv" referenced by "/vendor/lib/hw/audio.r_submix.default.so"...
+exit=2
+TEST 32 hw/audio.primary.ums9230.so HMI
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 32 hw/libwifi-hal-unisoc.so init_wifi_vendor_hal_func_table
+linker: Warning: "/vendor/lib/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x24 arg 0x8c2c) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x24 arg 0x8c2c) (ignoring)
+linker: Warning: "/vendor/lib/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x23 arg 0x68) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x23 arg 0x68) (ignoring)
+linker: Warning: "/vendor/lib/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+libc: Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x2c1a0 in tid 186 (probe32), pid 186 (probe32)
+Segmentation fault
+exit=139
+TEST 32 hw/android.hardware.graphics.mapper@4.0-impl-arm.so HIDL_FETCH_IMapper
+DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+exit=2
+TEST 32 android.hardware.sensors@2.X-sprd_subhal.so sensorsHalGetSubHal_2_1
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x24 arg 0x33f8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x24 arg 0x33f8) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0x9558) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0x9558) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0x84) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0x84) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x24 arg 0x7a0) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x24 arg 0x7a0) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x23 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x23 arg 0x8) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x24 arg 0xab8c) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x24 arg 0xab8c) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x23 arg 0x94) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x23 arg 0x94) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0x9558) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0x9558) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0x84) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0x84) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x24 arg 0xab8c) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x24 arg 0xab8c) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x23 arg 0x94) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x23 arg 0x94) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0x9558) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0x9558) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0x84) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0x84) (ignoring)
+linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZNK7android4hidl4base4V1_08BnHwBase13checkSubclassEPKv" referenced by "/vendor/lib/android.hardware.sensors@2.0.so"...
+exit=2
+TEST 32 hw/android.hardware.camera.provider@2.4-impl-sprd.so HIDL_FETCH_ICameraProvider
+DLOPEN_ERROR dlopen failed: library "android.hardware.graphics.mapper@3.0.so" not found
+exit=2
+TEST 32 hw/sensors.unisoc.so HMI
+linker: Warning: "/vendor/lib/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x24 arg 0x2030) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x24 arg 0x2030) (ignoring)
+linker: Warning: "/vendor/lib/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+linker: Warning: "/vendor/lib/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+linker: Warning: "/vendor/lib/libsensorlistcfg.so" unused DT entry: unknown (type 0x24 arg 0x2b4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libsensorlistcfg.so" unused DT entry: unknown (type 0x24 arg 0x2b4) (ignoring)
+linker: Warning: "/vendor/lib/libsensorlistcfg.so" unused DT entry: unknown (type 0x23 arg 0xbc) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libsensorlistcfg.so" unused DT entry: unknown (type 0x23 arg 0xbc) (ignoring)
+linker: Warning: "/vendor/lib/libsensorlistcfg.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libsensorlistcfg.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 32 libbt-vendor.so BLUETOOTH_VENDOR_LIB_INTERFACE
+linker: Warning: "/vendor/lib/libbt-vendor.so" unused DT entry: unknown (type 0x24 arg 0x13e4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libbt-vendor.so" unused DT entry: unknown (type 0x24 arg 0x13e4) (ignoring)
+linker: Warning: "/vendor/lib/libbt-vendor.so" unused DT entry: unknown (type 0x23 arg 0x38) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libbt-vendor.so" unused DT entry: unknown (type 0x23 arg 0x38) (ignoring)
+linker: Warning: "/vendor/lib/libbt-vendor.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+WARNING: linker: Warning: "/vendor/lib/libbt-vendor.so" unused DT entry: unknown (type 0x25 arg 0x4) (ignoring)
+BT size=16 in-module callbacks=0
+exit=4
+TEST 64 hw/vibrator.default.so HMI
+linker: Warning: "/vendor/lib64/hw/vibrator.default.so" unused DT entry: unknown (type 0x24 arg 0x548) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/vibrator.default.so" unused DT entry: unknown (type 0x24 arg 0x548) (ignoring)
+linker: Warning: "/vendor/lib64/hw/vibrator.default.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/vibrator.default.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+linker: Warning: "/vendor/lib64/hw/vibrator.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/vibrator.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 64 hw/thermal.default.so HMI
+linker: Warning: "/vendor/lib64/hw/thermal.default.so" unused DT entry: unknown (type 0x24 arg 0x658) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/thermal.default.so" unused DT entry: unknown (type 0x24 arg 0x658) (ignoring)
+linker: Warning: "/vendor/lib64/hw/thermal.default.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/thermal.default.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+linker: Warning: "/vendor/lib64/hw/thermal.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/thermal.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 64 hw/power.default.so HMI
+linker: Warning: "/vendor/lib64/hw/power.default.so" unused DT entry: unknown (type 0x24 arg 0x390) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/power.default.so" unused DT entry: unknown (type 0x24 arg 0x390) (ignoring)
+linker: Warning: "/vendor/lib64/hw/power.default.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/power.default.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+linker: Warning: "/vendor/lib64/hw/power.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/power.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 64 hw/gralloc.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 64 hw/gps.default.so HMI
+linker: Warning: "/vendor/lib64/hw/gps.default.so" unused DT entry: unknown (type 0x24 arg 0x1770) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/gps.default.so" unused DT entry: unknown (type 0x24 arg 0x1770) (ignoring)
+linker: Warning: "/vendor/lib64/hw/gps.default.so" unused DT entry: unknown (type 0x23 arg 0x28) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/gps.default.so" unused DT entry: unknown (type 0x23 arg 0x28) (ignoring)
+linker: Warning: "/vendor/lib64/hw/gps.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/gps.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 64 hw/audio.usb.default.so HMI
+linker: Warning: "/vendor/lib64/hw/audio.usb.default.so" unused DT entry: unknown (type 0x24 arg 0xd18) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/audio.usb.default.so" unused DT entry: unknown (type 0x24 arg 0xd18) (ignoring)
+linker: Warning: "/vendor/lib64/hw/audio.usb.default.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/audio.usb.default.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+linker: Warning: "/vendor/lib64/hw/audio.usb.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/audio.usb.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+linker: Warning: "/vendor/lib64/libalsautils.so" unused DT entry: unknown (type 0x24 arg 0xfa0) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libalsautils.so" unused DT entry: unknown (type 0x24 arg 0xfa0) (ignoring)
+linker: Warning: "/vendor/lib64/libalsautils.so" unused DT entry: unknown (type 0x23 arg 0x10) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libalsautils.so" unused DT entry: unknown (type 0x23 arg 0x10) (ignoring)
+linker: Warning: "/vendor/lib64/libalsautils.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libalsautils.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 64 hw/camera.unisoc.so HMI
+DLOPEN_ERROR dlopen failed: library "libjsoncpp.so" not found
+exit=2
+TEST 64 hw/hwcomposer.unisoc.so HMI
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 64 hw/audio.r_submix.default.so HMI
+linker: Warning: "/vendor/lib64/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x24 arg 0xa70) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x24 arg 0xa70) (ignoring)
+linker: Warning: "/vendor/lib64/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+linker: Warning: "/vendor/lib64/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/audio.r_submix.default.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+linker: Warning: "/vendor/lib64/libnbaio_mono.so" unused DT entry: unknown (type 0x24 arg 0x1488) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libnbaio_mono.so" unused DT entry: unknown (type 0x24 arg 0x1488) (ignoring)
+linker: Warning: "/vendor/lib64/libnbaio_mono.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libnbaio_mono.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+linker: Warning: "/vendor/lib64/libnbaio_mono.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libnbaio_mono.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android23sp_report_stack_pointerEv" referenced by "/vendor/lib64/hw/audio.r_submix.default.so"...
+exit=2
+TEST 64 hw/libwifi-hal-unisoc.so init_wifi_vendor_hal_func_table
+linker: Warning: "/vendor/lib64/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x24 arg 0xa378) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x24 arg 0xa378) (ignoring)
+linker: Warning: "/vendor/lib64/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x23 arg 0x48) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x23 arg 0x48) (ignoring)
+linker: Warning: "/vendor/lib64/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/libwifi-hal-unisoc.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+libc: Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x3b5d0 in tid 236 (probe64), pid 236 (probe64)
+Segmentation fault
+exit=139
+TEST 64 hw/android.hardware.graphics.mapper@4.0-impl-arm.so HIDL_FETCH_IMapper
+DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+exit=2
+TEST 64 android.hardware.sensors@2.X-sprd_subhal.so sensorsHalGetSubHal_2_1
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x24 arg 0x3a78) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x24 arg 0x3a78) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x23 arg 0x18) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.X-sprd_subhal.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0xa4e8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0xa4e8) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0xa0) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0xa0) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x24 arg 0x8c0) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x24 arg 0x8c0) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x23 arg 0x10) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x23 arg 0x10) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0-ScopedWakelock.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x24 arg 0xbd40) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x24 arg 0xbd40) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x23 arg 0xb8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x23 arg 0xb8) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0xa4e8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0xa4e8) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0xa0) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0xa0) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x24 arg 0xbd40) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x24 arg 0xbd40) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x23 arg 0xb8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x23 arg 0xb8) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.1.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0xa4e8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x24 arg 0xa4e8) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0xa0) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x23 arg 0xa0) (ignoring)
+linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/android.hardware.sensors@2.0.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZNK7android4hidl4base4V1_08BnHwBase13checkSubclassEPKv" referenced by "/vendor/lib64/android.hardware.sensors@2.0.so"...
+exit=2
+TEST 64 hw/android.hardware.camera.provider@2.4-impl-sprd.so HIDL_FETCH_ICameraProvider
+DLOPEN_ERROR dlopen failed: library "android.hardware.graphics.mapper@3.0.so" not found
+exit=2
+TEST 64 hw/sensors.unisoc.so HMI
+linker: Warning: "/vendor/lib64/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x24 arg 0x25f0) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x24 arg 0x25f0) (ignoring)
+linker: Warning: "/vendor/lib64/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x23 arg 0x20) (ignoring)
+linker: Warning: "/vendor/lib64/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/hw/sensors.unisoc.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+linker: Warning: "/vendor/lib64/libsensorlistcfg.so" unused DT entry: unknown (type 0x24 arg 0x3d0) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libsensorlistcfg.so" unused DT entry: unknown (type 0x24 arg 0x3d0) (ignoring)
+linker: Warning: "/vendor/lib64/libsensorlistcfg.so" unused DT entry: unknown (type 0x23 arg 0xa0) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libsensorlistcfg.so" unused DT entry: unknown (type 0x23 arg 0xa0) (ignoring)
+linker: Warning: "/vendor/lib64/libsensorlistcfg.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libsensorlistcfg.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+HMI in-module id=0 methods=0
+exit=4
+TEST 64 libbt-vendor.so BLUETOOTH_VENDOR_LIB_INTERFACE
+linker: Warning: "/vendor/lib64/libbt-vendor.so" unused DT entry: unknown (type 0x24 arg 0x18a8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libbt-vendor.so" unused DT entry: unknown (type 0x24 arg 0x18a8) (ignoring)
+linker: Warning: "/vendor/lib64/libbt-vendor.so" unused DT entry: unknown (type 0x23 arg 0x40) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libbt-vendor.so" unused DT entry: unknown (type 0x23 arg 0x40) (ignoring)
+linker: Warning: "/vendor/lib64/libbt-vendor.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+WARNING: linker: Warning: "/vendor/lib64/libbt-vendor.so" unused DT entry: unknown (type 0x25 arg 0x8) (ignoring)
+BT size=32 in-module callbacks=0
+exit=4
+BOARD DONE
+[   25.852307] reboot: Power down

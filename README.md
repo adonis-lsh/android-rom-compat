@@ -110,3 +110,5 @@ adb shell sh < vendor-probe.sh > ms-st03.txt
 [晓星 ST03 实际取件和设备树分析](ST03.md) 更新了前期固件获取状态。
 
 [Android 11 音频和显示 HAL 在 Android 9 的动态加载实测](HAL-PIE.md)
+
+[设备树、硬件复用和 V39 原生库加载对照](BOARD.md)

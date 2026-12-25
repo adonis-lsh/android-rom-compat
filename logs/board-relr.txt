@@ -1,0 +1,119 @@
+CONTROL 32
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+CONTROL 64
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 32 hw/vibrator.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 32 hw/thermal.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 32 hw/power.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 32 hw/gralloc.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 32 hw/gps.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 32 hw/audio.usb.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 32 hw/camera.unisoc.so HMI
+DLOPEN_ERROR dlopen failed: library "libjsoncpp.so" not found
+exit=2
+TEST 32 hw/hwcomposer.unisoc.so HMI
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 32 hw/audio.r_submix.default.so HMI
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android23sp_report_stack_pointerEv" referenced by "/vendor/lib/hw/audio.r_submix.default.so"...
+exit=2
+TEST 32 hw/audio.primary.ums9230.so HMI
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 32 hw/libwifi-hal-unisoc.so init_wifi_vendor_hal_func_table
+OK dlopen + dlsym init_wifi_vendor_hal_func_table
+exit=0
+TEST 32 hw/android.hardware.graphics.mapper@4.0-impl-arm.so HIDL_FETCH_IMapper
+DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+exit=2
+TEST 32 android.hardware.sensors@2.X-sprd_subhal.so sensorsHalGetSubHal_2_1
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZNK7android4hidl4base4V1_08BnHwBase13checkSubclassEPKv" referenced by "/vendor/lib/android.hardware.sensors@2.0.so"...
+exit=2
+TEST 32 hw/android.hardware.camera.provider@2.4-impl-sprd.so HIDL_FETCH_ICameraProvider
+DLOPEN_ERROR dlopen failed: library "android.hardware.graphics.mapper@3.0.so" not found
+exit=2
+TEST 32 hw/sensors.unisoc.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 32 libbt-vendor.so BLUETOOTH_VENDOR_LIB_INTERFACE
+BT size=16 in-module callbacks=1
+OK dlopen + dlsym BLUETOOTH_VENDOR_LIB_INTERFACE
+exit=0
+TEST 64 hw/vibrator.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 64 hw/thermal.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 64 hw/power.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 64 hw/gralloc.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 64 hw/gps.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 64 hw/audio.usb.default.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 64 hw/camera.unisoc.so HMI
+DLOPEN_ERROR dlopen failed: library "libjsoncpp.so" not found
+exit=2
+TEST 64 hw/hwcomposer.unisoc.so HMI
+DLOPEN_ERROR dlopen failed: library "libbinder_ndk.so" not found
+exit=2
+TEST 64 hw/audio.r_submix.default.so HMI
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZN7android23sp_report_stack_pointerEv" referenced by "/vendor/lib64/hw/audio.r_submix.default.so"...
+exit=2
+TEST 64 hw/libwifi-hal-unisoc.so init_wifi_vendor_hal_func_table
+OK dlopen + dlsym init_wifi_vendor_hal_func_table
+exit=0
+TEST 64 hw/android.hardware.graphics.mapper@4.0-impl-arm.so HIDL_FETCH_IMapper
+DLOPEN_ERROR dlopen failed: library "libdmabufheap.so" not found
+exit=2
+TEST 64 android.hardware.sensors@2.X-sprd_subhal.so sensorsHalGetSubHal_2_1
+DLOPEN_ERROR dlopen failed: cannot locate symbol "_ZNK7android4hidl4base4V1_08BnHwBase13checkSubclassEPKv" referenced by "/vendor/lib64/android.hardware.sensors@2.0.so"...
+exit=2
+TEST 64 hw/android.hardware.camera.provider@2.4-impl-sprd.so HIDL_FETCH_ICameraProvider
+DLOPEN_ERROR dlopen failed: library "android.hardware.graphics.mapper@3.0.so" not found
+exit=2
+TEST 64 hw/sensors.unisoc.so HMI
+HMI in-module id=1 methods=1
+OK dlopen + dlsym HMI
+exit=0
+TEST 64 libbt-vendor.so BLUETOOTH_VENDOR_LIB_INTERFACE
+BT size=32 in-module callbacks=1
+OK dlopen + dlsym BLUETOOTH_VENDOR_LIB_INTERFACE
+exit=0
+BOARD DONE
+[   17.281549] reboot: Power down

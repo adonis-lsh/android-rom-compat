@@ -1,0 +1,64 @@
+sha256 1edd1a27f03f943eec320ef7feaae5f179d01460bc75456d59e829399b3c4241
+sha256 c200353a505a270a40e9cf40e574c3ced7b11840da1f0813dde480b49343ae3e
+vendor boot 4 dtb offset 27652096 size 133407 magic d7b7ab1e0002091f
+base DTB bytes 133343 offset in table 64
+0 0x690300 ['Spreadtrum UMS9230 1H10 SoC'] []
+1 0x190000 ['Spreadtrum UMS9230 1H10 SoC'] []
+2 0x110000 ['Spreadtrum UMS9230 1H10 SoC'] []
+3 0x490000 ['Spreadtrum UMS9230 1H10 SoC'] []
+4 0x410000 ['Spreadtrum UMS9230 1H10 SoC'] []
+5 0x610500 ['Spreadtrum UMS9230 1H10 SoC'] []
+6 0x690000 ['Spreadtrum UMS9230 1H10 SoC'] ['GSL3670_FM961L6_CD634']
+7 0x610000 ['Spreadtrum UMS9230 1H10 SoC'] []
+8 0x610400 ['Spreadtrum UMS9230 1H10 SoC'] []
+ro.board.platform=ums9230
+ro.soc.model=T616
+ro.soc.manufacturer=Spreadtrum
+ro.product.odm.model=Hi10_XPro_Pad
+ro.product.board=ums9230_6h10
+ro.vendor.wcn.hardware.product=marlin3_internal
+Candidate 6 only. Ancestor status is inherited. Alias and boot list are static evidence.
+gpio-keys gpio-keys enabled-by-DT - -
+voice_wakeup@0 sprd,voice_wakeup enabled-by-DT - -
+sprd-wlan sprd,sc2355-sipc-wifi enabled-by-DT sprd_wlan_combo listed
+cpwcn-btwf unisoc,integrate_marlin enabled-by-DT - -
+pdm-dmic@56401000 unisoc,pdm enabled-by-DT snd_soc_sprd_pdm_r2p0 listed
+sensor-sub@5a sprd,sensor-sub enabled-by-DT - -
+sensor-main@20 sprd,sensor-main enabled-by-DT - -
+sensor-main3@2a sprd,sensor-main3 enabled-by-DT - -
+gslx680_ts@40 gslX680,gslX680_ts enabled-by-DT gsl3670_ts listed
+sensor-main2@20 sprd,sensor-main2 enabled-by-DT - -
+sensor-sub2@6e sprd,sensor-sub2 enabled-by-DT - -
+gpu@23100000 sprd,mali-natt enabled-by-DT mali_kbase listed
+dpu@31000000 sprd,qogirl6-dpu enabled-by-DT - -
+sw-dispc sprd,sw-dpu unavailable - -
+typec@380 sprd,sc2730-typec enabled-by-DT sc27xx_typec listed
+fgu@c00 sprd,sc27xx-fgu enabled-by-DT sc27xx_fuel_gauge listed
+vibrator@1b90 sprd,sc2730-vibrator enabled-by-DT sc27xx_vibra listed
+audio-codec@1000 unisoc,sc2730-audio-codec enabled-by-DT snd_soc_sprd_codec_sc2730 listed
+sprd_backlight sprd,sharkl6-backlight enabled-by-DT - -
+dpu-dvfs sprd,hwdvfs-dpu-qogirl6 enabled-by-DT apsys_dvfs listed
+sensorhub sprd,qogirl6-sensorhub enabled-by-DT - -
+sensorhub sprd,sensor-hub enabled-by-DT - -
+linux,code = <0x247>;
+linux,code = <0x74>;
+linux,code = <0x73>;
+linux,code = <0x72>;
+gsl_name = "GSL3670_FM961L6_CD634";
+max_y = <0x500>;
+max_x = <0x320>;
+y_reverse = <0x01>;
+x_reverse = <0x01>;
+xy_swap = <0x00>;
+TP_MAX_Y = <0x5a0>;
+TP_MAX_X = <0x2d0>;
+sprd,max-brightness-level = <0x39c>;
+cache/st03/vendor/usr/keylayout/gpio-keys.kl
+key 114     VOLUME_DOWN
+key 115     VOLUME_UP
+key 116     POWER           WAKE
+cache/tree/system/usr/keylayout/Generic.kl
+key 114   VOLUME_DOWN
+key 115   VOLUME_UP
+key 116   POWER
+key 582   VOICE_ASSIST
